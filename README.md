@@ -118,7 +118,7 @@ This is for maintainers. Ask Distill to publish, from a git clone of this reposi
 
 > Use remix-distill. Read the attached clip and publish the product design decisions to the shared library.
 
-Distill writes each decision in the shared format, updates the index, rebuilds the chat file, runs the tests and opens a pull request. Nothing reaches the main branch until you merge it. If a decision belongs to Remix Brand or Remix Design Systems, Distill says so and continues there when you have a clone of it.
+Distill writes each decision in the shared format, updates the index, rebuilds the chat file, runs the tests and opens a pull request. Nothing reaches the main branch until you merge it, unless you have set up automatic publishing. Then Distill merges once the tests pass. If a decision belongs to Remix Brand or Remix Design Systems, Distill says so and continues there when you have a clone of it.
 
 ## Where things live
 
