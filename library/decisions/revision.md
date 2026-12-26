@@ -57,3 +57,11 @@ These notes paraphrase published accounts. Timestamps refer to transcripts. We d
 **Remix’s take** When an upload fails, preserving the work someone already did may be the most valuable way to make amends.
 
 **Try** restoring the image order, crops and captions when one upload fails. Let the customer replace just that image. If a publication request timed out, check whether it succeeded before offering another send. A duplicate post would make the recovery worse.
+
+## Put the hidden values on dials
+
+**Source summary** Schwaibold rebuilt a field of grass as a shader with an agent. A colleague suggested looking at blade length. The agent reported about 217,000 blades that barely differed, so they added a control panel instead of discussing it in chat. The exposed controls also showed that his terrain map had been wrong since several prompts earlier. On a carousel that took 91 prompts, a panel let him tune how hard a fast drag pushes its neighbors. He said he knows when it feels off, and chat alone could not get him there. [Marvin Schwaibold · 24:17](https://www.youtube.com/watch?v=eojywvxqoLc&t=1457s) [Marvin Schwaibold · 24:46](https://www.youtube.com/watch?v=eojywvxqoLc&t=1486s) [Marvin Schwaibold · 27:36](https://www.youtube.com/watch?v=eojywvxqoLc&t=1656s) [Marvin Schwaibold · 27:58](https://www.youtube.com/watch?v=eojywvxqoLc&t=1678s)
+
+**Remix’s take** When a correction is a matter of feel, asking for it in words is slow and hides earlier mistakes. Controls let the person who can judge the result make the change directly. They also show which earlier assumption is still in the build.
+
+**Try** naming the two or three values you keep asking an AI to nudge. Expose them as sliders in the prototype. Check whether you reach a result you accept in fewer rounds, and whether a slider reveals a setting you never chose. Remove the panel before you ship.
