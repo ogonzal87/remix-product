@@ -4,7 +4,7 @@ Resolve this file relative to the real path of the invoked `SKILL.md`. Use [libr
 
 ## Choose the scope before retrieving anything
 
-A public demo, reproducible baseline or explicit shared-only request means **Standard**. Append `--standard` to **every** command for that task, including `show`, `find` and tool lookups. Use only the shared library and the brief. Do not use personal guidance, private examples or connections from earlier turns. For a blind comparison use a fresh conversation per run. A request to use the personal collection permits `--personal` for that run. Otherwise respect the installed default. These flags never change saved settings.
+A public demo, reproducible baseline or explicit shared-only request means **Standard**. Append `--standard` to **every** command for that task, including `show` and `find`. Use only the shared library and the brief. Do not use personal guidance, private examples or connections from earlier turns. For a blind comparison use a fresh conversation per run. A request to use the personal collection permits `--personal` for that run. Otherwise respect the installed default. These flags never change saved settings.
 
 Start with `status` in that scope. If a connection is missing, say so when it affects the result. Never widen scope to work around an error. If Python or the index fails, read the relevant [shared decisions](../library/decisions/) directly. If nothing helps, continue from the brief.
 

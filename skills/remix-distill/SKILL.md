@@ -18,7 +18,7 @@ Resolve [the lookup](../../core/library.py) from this skill’s real directory. 
 
 ## Browse and test
 
-Use the shared lookup for all three design skills. For comparisons keep mode flags consistent. In Standard mode use `index --standard` and `show ID --standard`. For authorized personal comparisons use `index --personal` and `show ID --personal`. `check` validates source references. The agent must verify meaning and attribution.
+Use the same lookup the product skill uses. For comparisons keep mode flags consistent. In Standard mode use `index --standard` and `show ID --standard`. For authorized personal comparisons use `index --personal` and `show ID --personal`. `check` validates source references. The agent must verify meaning and attribution.
 
 For a comparison, write down the simplest credible solution and what would beat it before reading the index. Describe what the people need to accomplish and what could stop them. Look for a similar constraint in another field. For each promising decision ask why its mechanism would transfer, then check its strongest counterexample. Discard a match if only the subject or terminology is shared. If none fit, continue from the brief.
 
