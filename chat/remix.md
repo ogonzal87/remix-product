@@ -76,6 +76,17 @@ Test a paraphrase and one changed constraint. The first should preserve useful c
 
 Show the concrete options first. In a blind review, stop for a choice before revealing the recommendation, sources or method behind each option. At the reveal, explain which choice changed, one discarded connection and what would reverse the recommendation. Separate your adaptation from the original account. Say what you tested and what still needs people.
 
+### Publish to the shared library
+
+Publish only when the designer asks for it, and only from a git clone of a Remix repository they maintain. A published note is public and carries their name. Everything else stays in the private library.
+
+1. Extract the decisions as above. Decide which Remix library each one belongs to. Ideas for products and features go to `remix-product`. Identity, campaigns and art direction go to `remix-brand`. Components, tokens and system rules go to `remix-ds`. One source can feed more than one library.
+2. Work in the matching repository. If the designer has no clone of it, save the decision privately and say which repository it belongs to.
+3. Add each decision to the question file in `library/decisions/` that fits, or start a new question file with a first-level heading. Use a second-level heading that names the move, then three paragraphs that begin with **Source summary**, **Remix’s take** and **Try**, in that order. Paraphrase the account in the summary and link the source with its timestamp or section. Quote no more than a short phrase.
+4. Add the new ID and one or two disciplines to `library/decisions/disciplines.json`. The ID is the filename without `.md`, a slash and the heading in lowercase with hyphens.
+5. Update the note counts in `README.md` and `library/README.md`. Run `python3 -B core/chat.py`, then `python3 -B -m unittest discover -s tests`. Fix what fails.
+6. Create a branch, commit, push it and open a pull request. Never push to the main branch. Give the designer the link and leave the merge to them.
+
 ## Evidence guide
 
 Resolve this file relative to the real path of the invoked `SKILL.md`. Use library.py next to this guide. Run it with `python3 -B` from any project. Never guess a designer's folder layout.

@@ -12,6 +12,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILLS = ("remix-product", "remix-distill")
+COUNT = len(json.loads((ROOT/"library/decisions/disciplines.json").read_text(encoding="utf-8")))
 ID = "revision/give-people-something-back-after-a-failure"
 CLIP = "# Counter service\nhttps://example.org/window\n## Queue\nGuests can see the tray.\n"
 DRAFT = f"""---
@@ -100,9 +101,9 @@ class Install(unittest.TestCase):
             self.assertIn("$" + name, (skill.parent/"agents/openai.yaml").read_text())
             for link in re.findall(r"\]\((\.\./[^)]+)\)", skill.read_text()):
                 self.assertTrue((skill.resolve().parent/link).exists(), link)
-        self.assertIn("standard | 57 shared | 0 private", self.lookup("status"))
+        self.assertIn(f"standard | {COUNT} shared | 0 private", self.lookup("status"))
         public = self.lookup("index").splitlines()
-        self.assertEqual(len(public), 57)
+        self.assertEqual(len(public), COUNT)
         self.assertTrue(all(line.endswith(" | shared") for line in public))
         ids = {line.split(" | ")[0] for line in public}
         tags = json.loads((self.root/"library/decisions/disciplines.json").read_text())
@@ -178,7 +179,7 @@ class Install(unittest.TestCase):
         self.install("--personal")
         (self.private/"library/unreadable.md").write_text("Broken")
         self.lookup("index", ok=False)
-        self.assertIn("57 shared", self.lookup("status", "--standard"))
+        self.assertIn(f"{COUNT} shared", self.lookup("status", "--standard"))
         (self.private/"settings.json").write_text("broken")
         self.assertIn("Danny Meyer", self.lookup("show", ID, "--standard"))
         self.assertIn("shared", self.lookup("find", "approval", "--standard"))
@@ -227,9 +228,9 @@ class Install(unittest.TestCase):
         (self.private/"library/broken.md").write_text("Unfinished draft")
         self.install(ok=False)
         self.install("--standard")
-        self.assertIn("57 shared | 0 private", self.lookup("status"))
+        self.assertIn(f"{COUNT} shared | 0 private", self.lookup("status"))
         self.install("--personal", ok=False)
-        self.assertIn("57 shared | 0 private", self.lookup("status"))
+        self.assertIn(f"{COUNT} shared | 0 private", self.lookup("status"))
 
     def test_time_locators_and_missing_connections(self):
         self.install("--personal", "--judgment", self.clip)
