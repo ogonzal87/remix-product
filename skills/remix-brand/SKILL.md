@@ -5,7 +5,7 @@ description: "Turn a campaign brief, brand references or existing artwork into d
 
 # Remix Brand
 
-Start with the audience, the message and what someone should notice or feel. Separate required brand elements from preferences. Use the supplied brief, assets and constraints. Identify which material you actually saw. Ask a question only if the answer would change the direction.
+Start with the audience, the message and what someone should notice or feel. Separate required brand elements from preferences. Use the supplied brief, assets and constraints. Identify which material you actually saw. Before exploring, ask a question only if the answer would change the direction.
 
 Describe the simplest credible execution before looking up examples. If there is already a strong piece, decide what might be giving it its character. Preserve the original.
 
@@ -17,7 +17,7 @@ Follow the [shared evidence guide](../../core/guide.md) for each brief. Establis
 
 For each direction, explain what you want someone to notice, how the image achieves it and what they would actually see. Try changing the idea behind the image before changing the palette. For example, a message could stand out by color or by what it means among its neighbors. A slider only helps when the result varies along a meaningful range.
 
-Show the directions in plain language first. Use the same message across them so the designer can judge the idea. Make the trade-off concrete and recommend one. For a blind comparison, wait for the designer’s choice before revealing the recommendation or sources. Discuss before creating assets unless the designer explicitly requests them.
+Show the directions in plain language first. Use the same message across them so the designer can judge the idea. Make the trade-off concrete and recommend one. Then ask one question whose answer would change the direction. For a blind comparison, wait for the designer’s choice before revealing the recommendation or sources. Discuss before creating assets unless the designer explicitly requests them.
 
 If the designer requests Brand Studio, use the supplied project or run `path brand-studio` in the same mode. Inspect the actual controls before promising an import. A saved direction can change the mix without replacing a brand’s logo or templates. If the tool is unavailable, continue with the brief and supplied examples.
 

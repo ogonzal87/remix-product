@@ -4,13 +4,11 @@
 
 It connects ideas from a [curated library of real design decisions](library/README.md) to the problems you're solving. Explore different approaches, challenge assumptions, and discover possibilities you might otherwise overlook.
 
-> My Second Brain is getting smarter. Am I?
-
 I kept saving interviews, articles and examples from designers I admired. I rarely went back to them when I had a design decision to make. The AI agents I worked with had no way to use them either.
 
 I built [Remix Product Design](skills/remix-product/SKILL.md) to bring those ideas into the conversation while I work. It draws on decisions from people who faced similar constraints, sometimes in a different field. Ask what inspired an idea and where the analogy breaks.
 
-Give `remix-product` an open-ended problem. By default, it explores **three possible explanations** and shows what using each proposed product would feel like. If research has settled the problem or you’ve chosen a direction, Remix skips reframing unless you ask.
+Give `remix-product` an open-ended problem. By default, it explores **three possible explanations** and shows what using each proposed product would feel like. It borrows from fields far from the problem, then asks one question before refining an idea with you. If research has settled the problem or you’ve chosen a direction, Remix skips reframing unless you ask.
 
 ## Try Remix before installing
 
@@ -148,7 +146,7 @@ Run `python3 -B -m unittest discover -s tests -v` from this folder to exercise a
 
 ## What earns the Remix name?
 
-**A Remix tool should help you decide which parts of someone else’s solution fit your own problem.** You can question the original choice, try an alternative and compare the results. My hope is that this practice helps designers sharpen their judgment over time.
+**A Remix tool should help you decide which parts of someone else’s solution fit your own problem.** You can question the original choice, try an alternative and shape the result into something you can use.
 
 [Explore six fields](library/README.md#ideas-from-six-fields) · [Who decides what’s good?](experiments/README.md#who-decides-whats-good) · [Design systems example](experiments/README.md#remix-design-systems)
 
