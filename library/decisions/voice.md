@@ -41,3 +41,11 @@ These notes paraphrase published accounts. Timestamps refer to transcripts. We d
 **Remix’s take** Choosing a voice may be easier once someone has heard it say something close to their own message.
 
 **Try** offering one short line in two voices beside an editable result. Watch whether people can find playback, choose and replace the line. A polished sample may hide how a voice handles their own words.
+
+## Draw the motion when words fail
+
+**Source summary** Schwaibold asked a coding agent for a grid of videos that open on tap and close on a drag. The result made him wait for one item to settle before he could tap the next. He said he could not describe the fix in text or by voice. He drew plain colored boxes in Figma that showed one item being swiped away while the next one opened, and gave the agent that sketch. He believed the agent read the image much as he did. [Marvin Schwaibold · 19:50](https://www.youtube.com/watch?v=eojywvxqoLc&t=1190s) [Marvin Schwaibold · 20:23](https://www.youtube.com/watch?v=eojywvxqoLc&t=1223s) [Marvin Schwaibold · 20:51](https://www.youtube.com/watch?v=eojywvxqoLc&t=1251s)
+
+**Remix’s take** Some behavior is easier to show than to say. A rough drawing of the states can carry timing and overlap that a paragraph loses. This is one designer’s account of one agent. He did not compare it with a written description.
+
+**Try** the same request two ways when an AI keeps missing a motion or a sequence. Write it once. Draw it once as three or four labeled boxes. Compare how many rounds each takes to reach the behavior you meant.

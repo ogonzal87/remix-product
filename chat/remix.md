@@ -217,6 +217,14 @@ Omit Terms, Overlap or Compare if absent. Copy existing IDs from `index`. Keep t
 
 **Try** watching which proposals people open, which they return to and what they compare. Ask what made them stop. Someone lingering over two designs may be weighing a real choice or trying to find the price.
 
+### Choose three things and put the rest one layer down
+
+**Source summary** Reviewing a site with a long sidebar of feature tabs, Epstein said visitors rarely open every tab, so a team should assume nobody sees what sits behind them. Schwaibold said he sets limits, such as seven lines on a slide. He would reduce the features to the top three, show those, and let each open into more detail. He called the current page a mile wide and an inch deep. Epstein added that a longer page is fine because people scroll. [Aaron Epstein · 35:57](https://www.youtube.com/watch?v=eojywvxqoLc&t=2157s) [Marvin Schwaibold · 36:40](https://www.youtube.com/watch?v=eojywvxqoLc&t=2200s) [Marvin Schwaibold · 37:08](https://www.youtube.com/watch?v=eojywvxqoLc&t=2228s) [Aaron Epstein · 38:06](https://www.youtube.com/watch?v=eojywvxqoLc&t=2286s)
+
+**Remix’s take** Tabs let a team avoid choosing. A fixed limit forces the choice and gives each chosen item room to explain itself. The limit of three is his habit. He gave no evidence for that number.
+
+**Try** cutting a feature list to the three a new visitor must understand. Give each one a way into more detail. Check whether people can say what the product does after ten seconds, and whether anyone opens the detail.
+
 ## Library: character
 
 ### Carry a first gesture into the next visit
@@ -421,6 +429,14 @@ These notes paraphrase published accounts. Timestamps refer to transcripts. We d
 
 **Try** letting a new reviewer compare two real drafts and keep a detail before touching any settings. Then see if they can make the same choice on a fresh draft. The founder’s story leaves open whether a reviewer who already knows what to change would prefer direct controls.
 
+### Show people their result before asking them to sign up
+
+**Source summary** Schwaibold and Epstein reviewed a site that makes a game from a prompt. They looked at the sample games first and missed the prompt box. When they submitted a prompt, the site asked them to sign in before showing anything. Schwaibold said nobody will do that without seeing the game, and that the company has to spend enough credits to let a visitor try once or twice. Epstein proposed asking for an account when someone wants to save or share. [Aaron Epstein · 41:38](https://www.youtube.com/watch?v=eojywvxqoLc&t=2498s) [Marvin Schwaibold · 42:24](https://www.youtube.com/watch?v=eojywvxqoLc&t=2544s) [Marvin Schwaibold · 42:45](https://www.youtube.com/watch?v=eojywvxqoLc&t=2565s) [Aaron Epstein · 43:42](https://www.youtube.com/watch?v=eojywvxqoLc&t=2622s)
+
+**Remix’s take** A sign-up wall in front of the first result asks for trust before the product has earned any. Moving the wall to the moment someone wants to keep the result puts the request after the proof. This was a critique of one site. Neither reviewer saw its sign-up numbers.
+
+**Try** letting a first-time visitor finish one real result with no account. Ask for the account when they save, share or return. Compare how many reach a result and how many sign up. Count what each free result costs you.
+
 ## Library: revision
 
 These notes paraphrase published accounts. Timestamps refer to transcripts. We did not verify video playback.
@@ -480,6 +496,14 @@ These notes paraphrase published accounts. Timestamps refer to transcripts. We d
 **Remix’s take** When an upload fails, preserving the work someone already did may be the most valuable way to make amends.
 
 **Try** restoring the image order, crops and captions when one upload fails. Let the customer replace just that image. If a publication request timed out, check whether it succeeded before offering another send. A duplicate post would make the recovery worse.
+
+### Put the hidden values on dials
+
+**Source summary** Schwaibold rebuilt a field of grass as a shader with an agent. A colleague suggested looking at blade length. The agent reported about 217,000 blades that barely differed, so they added a control panel instead of discussing it in chat. The exposed controls also showed that his terrain map had been wrong since several prompts earlier. On a carousel that took 91 prompts, a panel let him tune how hard a fast drag pushes its neighbors. He said he knows when it feels off, and chat alone could not get him there. [Marvin Schwaibold · 24:17](https://www.youtube.com/watch?v=eojywvxqoLc&t=1457s) [Marvin Schwaibold · 24:46](https://www.youtube.com/watch?v=eojywvxqoLc&t=1486s) [Marvin Schwaibold · 27:36](https://www.youtube.com/watch?v=eojywvxqoLc&t=1656s) [Marvin Schwaibold · 27:58](https://www.youtube.com/watch?v=eojywvxqoLc&t=1678s)
+
+**Remix’s take** When a correction is a matter of feel, asking for it in words is slow and hides earlier mistakes. Controls let the person who can judge the result make the change directly. They also show which earlier assumption is still in the build.
+
+**Try** naming the two or three values you keep asking an AI to nudge. Expose them as sliders in the prototype. Check whether you reach a result you accept in fewer rounds, and whether a slider reveals a setting you never chose. Remove the panel before you ship.
 
 ## Library: systems
 
@@ -652,3 +676,11 @@ These notes paraphrase published accounts. Timestamps refer to transcripts. We d
 **Remix’s take** Choosing a voice may be easier once someone has heard it say something close to their own message.
 
 **Try** offering one short line in two voices beside an editable result. Watch whether people can find playback, choose and replace the line. A polished sample may hide how a voice handles their own words.
+
+### Draw the motion when words fail
+
+**Source summary** Schwaibold asked a coding agent for a grid of videos that open on tap and close on a drag. The result made him wait for one item to settle before he could tap the next. He said he could not describe the fix in text or by voice. He drew plain colored boxes in Figma that showed one item being swiped away while the next one opened, and gave the agent that sketch. He believed the agent read the image much as he did. [Marvin Schwaibold · 19:50](https://www.youtube.com/watch?v=eojywvxqoLc&t=1190s) [Marvin Schwaibold · 20:23](https://www.youtube.com/watch?v=eojywvxqoLc&t=1223s) [Marvin Schwaibold · 20:51](https://www.youtube.com/watch?v=eojywvxqoLc&t=1251s)
+
+**Remix’s take** Some behavior is easier to show than to say. A rough drawing of the states can carry timing and overlap that a paragraph loses. This is one designer’s account of one agent. He did not compare it with a written description.
+
+**Try** the same request two ways when an AI keeps missing a motion or a sequence. Write it once. Draw it once as three or four labeled boxes. Compare how many rounds each takes to reach the behavior you meant.

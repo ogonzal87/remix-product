@@ -12,7 +12,7 @@ I built [Remix Product Design](skills/remix-product/SKILL.md) to bring those ide
 
 ## How it works
 
-Remix is two skills and a library of notes. A skill is a plain text file of instructions for your AI. The library holds 57 design decisions distilled from interviews and articles, and you can add your own.
+Remix is two skills and a library of notes. A skill is a plain text file of instructions for your AI. The library holds 61 design decisions distilled from interviews and articles, and you can add your own.
 
 1. **Get Remix.** Download this repository. Attach one file to a chat app, or run one command for a coding agent. Both are described below.
 2. **Bring a problem.** Type “Use remix-product” and describe who is stuck and what they do today.
@@ -46,7 +46,7 @@ python3 -B install.py
 python3 -B core/library.py status
 ```
 
-On a new installation expect `standard | 57 shared | 0 private | 57 total`. Open a fresh conversation in your agent. If your current session still shows the old list, restart the client.
+On a new installation expect `standard | 61 shared | 0 private | 61 total`. Open a fresh conversation in your agent. If your current session still shows the old list, restart the client.
 
 ## Try it
 

@@ -47,3 +47,11 @@
 **Remix’s take** Recognizing a good draft and knowing how to adjust it may be two skills a reviewer can learn separately.
 
 **Try** letting a new reviewer compare two real drafts and keep a detail before touching any settings. Then see if they can make the same choice on a fresh draft. The founder’s story leaves open whether a reviewer who already knows what to change would prefer direct controls.
+
+## Show people their result before asking them to sign up
+
+**Source summary** Schwaibold and Epstein reviewed a site that makes a game from a prompt. They looked at the sample games first and missed the prompt box. When they submitted a prompt, the site asked them to sign in before showing anything. Schwaibold said nobody will do that without seeing the game, and that the company has to spend enough credits to let a visitor try once or twice. Epstein proposed asking for an account when someone wants to save or share. [Aaron Epstein · 41:38](https://www.youtube.com/watch?v=eojywvxqoLc&t=2498s) [Marvin Schwaibold · 42:24](https://www.youtube.com/watch?v=eojywvxqoLc&t=2544s) [Marvin Schwaibold · 42:45](https://www.youtube.com/watch?v=eojywvxqoLc&t=2565s) [Aaron Epstein · 43:42](https://www.youtube.com/watch?v=eojywvxqoLc&t=2622s)
+
+**Remix’s take** A sign-up wall in front of the first result asks for trust before the product has earned any. Moving the wall to the moment someone wants to keep the result puts the request after the proof. This was a critique of one site. Neither reviewer saw its sign-up numbers.
+
+**Try** letting a first-time visitor finish one real result with no account. Ask for the account when they save, share or return. Compare how many reach a result and how many sign up. Count what each free result costs you.

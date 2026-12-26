@@ -55,5 +55,9 @@
   "voice/make-the-start-of-a-voice-turn-obvious": ["interaction", "voice"],
   "voice/give-an-ordinary-word-several-visible-meanings": ["brand", "interaction"],
   "voice/show-whether-the-agent-is-proposing-or-acting": ["product", "interaction"],
-  "voice/let-someone-hear-the-difference-before-asking-for-a-script": ["voice", "interaction"]
+  "voice/let-someone-hear-the-difference-before-asking-for-a-script": ["voice", "interaction"],
+  "voice/draw-the-motion-when-words-fail": ["interaction", "motion"],
+  "revision/put-the-hidden-values-on-dials": ["interaction", "engineering"],
+  "first-test/show-people-their-result-before-asking-them-to-sign-up": ["product"],
+  "attention/choose-three-things-and-put-the-rest-one-layer-down": ["content", "product"]
 }

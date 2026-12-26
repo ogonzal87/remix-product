@@ -47,3 +47,11 @@
 **Remix’s take** Opening a proposal and returning to compare it are different actions. Counting both as views hides that difference.
 
 **Try** watching which proposals people open, which they return to and what they compare. Ask what made them stop. Someone lingering over two designs may be weighing a real choice or trying to find the price.
+
+## Choose three things and put the rest one layer down
+
+**Source summary** Reviewing a site with a long sidebar of feature tabs, Epstein said visitors rarely open every tab, so a team should assume nobody sees what sits behind them. Schwaibold said he sets limits, such as seven lines on a slide. He would reduce the features to the top three, show those, and let each open into more detail. He called the current page a mile wide and an inch deep. Epstein added that a longer page is fine because people scroll. [Aaron Epstein · 35:57](https://www.youtube.com/watch?v=eojywvxqoLc&t=2157s) [Marvin Schwaibold · 36:40](https://www.youtube.com/watch?v=eojywvxqoLc&t=2200s) [Marvin Schwaibold · 37:08](https://www.youtube.com/watch?v=eojywvxqoLc&t=2228s) [Aaron Epstein · 38:06](https://www.youtube.com/watch?v=eojywvxqoLc&t=2286s)
+
+**Remix’s take** Tabs let a team avoid choosing. A fixed limit forces the choice and gives each chosen item room to explain itself. The limit of three is his habit. He gave no evidence for that number.
+
+**Try** cutting a feature list to the three a new visitor must understand. Give each one a way into more detail. Check whether people can say what the product does after ten seconds, and whether anyone opens the detail.
