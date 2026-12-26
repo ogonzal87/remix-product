@@ -1,6 +1,6 @@
 # Design Precedents
 
-All three design skills read the same index. The shared lookup builds it on demand from the **57 shared notes** in [decisions](decisions/). Personal mode adds private digests from a separate workspace. The index is built in memory for each lookup. A row ends in `shared` or `private`.
+The product skill and Distill read the same index. The shared lookup builds it on demand from the **57 shared notes** in [decisions](decisions/). Personal mode adds private digests from a separate workspace. The index is built in memory for each lookup. A row ends in `shared` or `private`.
 
 ## Whose idea is it?
 

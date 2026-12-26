@@ -87,6 +87,12 @@ def main():
             link = old / name
             if old not in folders and link.is_symlink() and link.resolve() == src:
                 retired.append(link)
+        # Skills that left this checkout would otherwise stay listed as broken links.
+        for name in ws.RETIRED:
+            for folder in folders + [old]:
+                link = folder / name
+                if link.is_symlink() and link.resolve() == ws.ROOT / "skills" / name:
+                    retired.append(link)
         if profile["mode"] == "personal":
             ws.ensure_library()
         for folder in folders:

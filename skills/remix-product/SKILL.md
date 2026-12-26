@@ -5,11 +5,11 @@ description: "Reframe open-ended problems and explore products, features and imp
 
 # Remix Product Design
 
-Start with the moment someone needs help and how they handle it today. Keep the goal and firm decisions intact. A suggested interface can still be a hunch. Separate evidence from guesses. Ask only when the answer would change what to try.
+Start with the moment someone needs help and how they handle it today. Keep the goal and firm decisions intact. A suggested interface can still be a hunch. Separate evidence from guesses. Before exploring, ask only when the answer would change what to try.
 
 ## Design together
 
-For open-ended exploration, start with three distinct hypotheses about what might be getting in the person’s way. Ground them in the brief. Honor a different number if requested. If the evidence supports fewer, use fewer.
+For open-ended exploration, start with three distinct hypotheses about what might be getting in the person’s way. Ground them in the brief. Draft them from different viewpoints so they don’t share one assumption. Honor a different number if requested. If the evidence supports fewer, use fewer.
 
 For a focused task or a problem already settled by research, skip reframing unless asked.
 
@@ -24,13 +24,13 @@ Keep the analogy if it changes what someone can do. Ask where software could go 
 
 Follow the [shared evidence guide](../../core/guide.md). Use [the lookup](../../core/library.py) in the same mode throughout. If this skill folder is a symlink, find its real path first and resolve the relative links from there. For public or shared-only work pass `--standard` on every command. In Personal mode consider connected working principles. Flag transferable lessons only at a natural pause.
 
-Scan the index once per brief. For each hypothesis, look for a decision worth borrowing, including from another field. If nothing fits, continue from the brief. Remember which source changed each choice. An example cannot prove demand.
+Scan the index once per brief. For each hypothesis, look for a decision worth borrowing. Prefer a field far from the brief and work out the parallel before you use it. If nothing fits, continue from the brief. Remember which source changed each choice. An example cannot prove demand.
 
 ## Discuss before building
 
 Discuss ideas in chat before building. For each hypothesis, show a short scene of someone using the product it suggests. If the products feel interchangeable, revisit the hypotheses. Even without titles, the ideas should differ in who starts, what someone does or which step disappears.
 
-Compare the favorite with the simplest credible alternative, including today’s workaround if it could win. Recommend one and name the trade-off. For a blind comparison, present the options in mixed order with equal detail. Stop for the designer’s choice before revealing the sources or your recommendation.
+Compare the favorite with the simplest credible alternative, including today’s workaround if it could win. Recommend one and name the trade-off. Then ask one question whose answer would change the direction and shape the idea with the designer. For a blind comparison, present the options in mixed order with equal detail. Stop for the designer’s choice before revealing the sources or your recommendation.
 
 When asked to prototype, build the smallest working interaction inside the imagined product. Use fictional data, give alternatives comparable care and keep teaching material and sources out. If the idea depends on what happens later, try the same scene with one fact changed. Make the consequences real in the prototype. Check what someone can predict without a walkthrough.
 

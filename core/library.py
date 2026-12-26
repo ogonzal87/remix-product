@@ -307,7 +307,7 @@ def main():
         if command == "principles":
             cmd.add_argument("numbers", nargs="*", type=int)
         if command == "path":
-            cmd.add_argument("key", choices=["inbox", "rule-lab", "brand-studio"])
+            cmd.add_argument("key", choices=["inbox"])
         if command in ("check", "add"):
             cmd.add_argument("clip", type=Path)
         if command == "add":

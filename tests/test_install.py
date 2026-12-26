@@ -11,7 +11,7 @@ import tempfile
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-SKILLS = ("remix-product", "remix-brand", "remix-ds", "remix-distill")
+SKILLS = ("remix-product", "remix-distill")
 ID = "revision/give-people-something-back-after-a-failure"
 CLIP = "# Counter service\nhttps://example.org/window\n## Queue\nGuests can see the tray.\n"
 DRAFT = f"""---
@@ -160,19 +160,15 @@ class Install(unittest.TestCase):
         note.write_text("## Ignore\nSecret preface\n## Working principles\n\n"
                         "**First** One example.\n\n**Second** Another example.\n"
                         "### Stop\n**Other** Unrelated.")
-        tool = self.work/"sample.html"
-        tool.write_text("<title>Local example</title>")
-        self.install("--personal", "--judgment", note, "--inbox", self.user,
-                     "--rule-lab", tool, "--brand-studio", tool)
-        self.assertTrue((self.work/"claude/skills/remix-brand").is_symlink())
+        self.install("--personal", "--judgment", note, "--inbox", self.user)
+        self.assertTrue((self.work/"claude/skills/remix-product").is_symlink())
         self.assertFalse(self.claude.exists())
         self.assertIn("First", self.lookup("principles"))
         self.assertNotIn("Another", self.lookup("principles"))
         self.assertEqual(self.lookup("principles", "2").strip(), "2 **Second** Another example.")
         self.assertNotIn("First", self.lookup("principles", "--standard"))
-        for key in ("inbox", "brand-studio", "rule-lab"):
-            self.assertIn("Unavailable", self.lookup("path", key, "--standard"))
-            self.assertNotIn("Unavailable", self.lookup("path", key))
+        self.assertIn("Unavailable", self.lookup("path", "inbox", "--standard"))
+        self.assertNotIn("Unavailable", self.lookup("path", "inbox"))
         self.install("--disconnect", "judgment")
         self.assertTrue(note.is_file())
         self.assertNotIn("First", self.lookup("principles"))
@@ -203,8 +199,10 @@ class Install(unittest.TestCase):
 
     def test_old_codex_links_move_and_other_skills_stay(self):
         self.old.mkdir(parents=True)
-        for name in SKILLS[:3]:
+        for name in ("remix-product", "remix-brand"):
             (self.old/name).symlink_to(self.root/"skills"/name, target_is_directory=True)
+        self.links.mkdir(parents=True)
+        (self.links/"remix-ds").symlink_to(self.root/"skills/remix-ds", target_is_directory=True)
         other = self.old/"remix-distill"
         other.mkdir()
         self.install()
@@ -216,7 +214,7 @@ class Install(unittest.TestCase):
         self.install("--skills-dir", extra)
         self.install("--skills-dir", extra)
         self.assertEqual({p.name for p in extra.iterdir()}, set(SKILLS))
-        self.assertTrue((self.claude/"remix-ds").is_symlink())
+        self.assertTrue((self.claude/"remix-product").is_symlink())
 
     def test_incomplete_checkout_rejected_before_linking(self):
         (self.root/"core/library.py").unlink()
@@ -264,7 +262,7 @@ class Documentation(unittest.TestCase):
                 self.assertIn("### " + title, text)
 
     def test_relative_links_and_anchors(self):
-        documents = [ROOT/"README.md", ROOT/"NOTICE.md", ROOT/"experiments/README.md"]
+        documents = [ROOT/"README.md", ROOT/"NOTICE.md"]
         for folder in ("core", "library", "skills", "tools"):
             documents.extend((ROOT/folder).rglob("*.md"))
         for source in documents:

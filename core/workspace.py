@@ -6,8 +6,10 @@ import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 SHARED = ROOT / "library" / "decisions"
-SKILLS = ("remix-product", "remix-brand", "remix-ds", "remix-distill")
-CONNECTIONS = ("judgment", "inbox", "rule_lab", "brand_studio")
+SKILLS = ("remix-product", "remix-distill")
+# Skills that earlier versions installed from this checkout. The installer removes their links.
+RETIRED = ("remix-brand", "remix-ds")
+CONNECTIONS = ("judgment", "inbox")
 
 
 def outside(root):
@@ -80,10 +82,6 @@ def connection(config, key):
         path = Path(config[key])
         available = path.is_dir() if key == "inbox" else path.is_file()
         if available:
-            return path
-    if key in ("brand_studio", "rule_lab"):
-        path = ROOT / "tools" / key.replace("_", "-") / "index.html"
-        if path.is_file() and not path.is_symlink() and ROOT in path.resolve().parents:
             return path
     return None
 
