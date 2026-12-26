@@ -4,6 +4,8 @@
 
 It connects ideas from a [curated library of real design decisions](library/README.md) to the problems you're solving. Explore different approaches, challenge assumptions, and discover possibilities you might otherwise overlook.
 
+Remix is a small family of AI design partners. This repository, Remix Product, explores product ideas. [Remix Brand](https://github.com/ogonzal87/remix-brand) explores visual directions and [Remix Design Systems](https://github.com/ogonzal87/remix-ds) tests component rules. Each one is a separate download with its own library.
+
 I kept saving interviews, articles and examples from designers I admired. I rarely went back to them when I had a design decision to make. The AI agents I worked with had no way to use them either.
 
 I built [Remix Product Design](skills/remix-product/SKILL.md) to bring those ideas into the conversation while I work. It draws on decisions from people who faced similar constraints, sometimes in a different field. You get ideas you can question, then shape one with the AI until it fits. If research has settled the problem or you’ve chosen a direction, Remix skips reframing unless you ask.
@@ -35,7 +37,7 @@ The chat file holds both skills and the shared library in one document. A chat a
 
 ### Install for coding agents
 
-Keep the complete Remix folder where you want the installation to live. The installer links both skills to this copy, so they stay next to the library they read. Use Python 3.9 or newer on a system that supports directory symlinks. The installation has been tested on macOS. Remix needs no package download, API key or server. You still need an AI agent to use the skills in conversation.
+Keep the complete Remix folder where you want the installation to live. The installer links both skills to this copy, so they stay next to the library they read. Use Python 3.9 or newer on a system that supports directory symlinks. The installation has been tested on macOS and Linux. Remix needs no package download, API key or server. You still need an AI agent to use the skills in conversation.
 
 From the folder containing `install.py`, run these commands.
 
@@ -75,7 +77,7 @@ Then hand Distill a source you saved.
 
 > Use remix-distill. Read the attached interview. Save useful decisions in my private library. Tell me which ones could change my next design and where they might fail.
 
-Provide a source file with its original URL and labeled timestamps or Markdown headings. Distill checks each [note](library/schema/decision.md) against that file before saving, so every claim points to a passage you can open. Your notes live in `~/.remix/library/`, outside the Remix folder, and are never uploaded or added to the shared library. A new decision appears on the next lookup. If you supply only an image or a link without verifiable passages, you can still discuss it. Saving a clip never means you endorse it.
+Provide a source file with its original URL and labeled timestamps or Markdown headings. Distill checks each [note](library/schema/decision.md) against that file before saving, so every claim points to a passage you can open. Your notes live in `~/.remix/library/`, outside the Remix folder, and are never uploaded or added to the shared library. If you install more than one Remix repository, they share that private library. A new decision appears on the next lookup. If you supply only an image or a link without verifiable passages, you can still discuss it. Saving a clip never means you endorse it.
 
 Remix has two modes. **Standard** uses the [shared library](library/README.md) alone. **Personal** adds your notes and optional design principles. Ask “Use only the public Remix library for this brief” whenever you want a Standard run.
 
@@ -109,6 +111,14 @@ python3 -B core/library.py find "approval" --standard
 ```
 
 Pass `--standard` or `--personal` after a command for one lookup. Run `python3 -B install.py --standard` to change the default without deleting your library. Run `python3 -B install.py --personal` to switch back. Standard skips personal notes and inboxes. It cannot erase information already shared with an agent.
+
+## Publish a note to this library
+
+This is for maintainers. Ask Distill to publish, from a git clone of this repository.
+
+> Use remix-distill. Read the attached clip and publish the product design decisions to the shared library.
+
+Distill writes each decision in the shared format, updates the index, rebuilds the chat file, runs the tests and opens a pull request. Nothing reaches the main branch until you merge it. If a decision belongs to Remix Brand or Remix Design Systems, Distill says so and continues there when you have a clone of it.
 
 ## Where things live
 
