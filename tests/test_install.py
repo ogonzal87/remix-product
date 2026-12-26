@@ -264,7 +264,7 @@ class Documentation(unittest.TestCase):
                 self.assertIn("### " + title, text)
 
     def test_relative_links_and_anchors(self):
-        documents = [ROOT/"README.md", ROOT/"NOTICE.md", ROOT/"experiments/README.md"]
+        documents = [ROOT/"README.md", ROOT/"NOTICE.md"]
         for folder in ("core", "library", "skills", "tools"):
             documents.extend((ROOT/folder).rglob("*.md"))
         for source in documents:

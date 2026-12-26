@@ -10,18 +10,6 @@ I built [Remix Product Design](skills/remix-product/SKILL.md) to bring those ide
 
 Give `remix-product` an open-ended problem. By default, it explores **three possible explanations** and shows what using each proposed product would feel like. It borrows from fields far from the problem, then asks one question before refining an idea with you. If research has settled the problem or you’ve chosen a direction, Remix skips reframing unless you ask.
 
-## Try Remix before installing
-
-[Open the demo gallery](https://ogonzal87.github.io/Remix/) or choose a demo below. All three run in your browser without an account. They use fictional campaigns for **Postpetal** and **Odd Cup Studio**. You can try approvals without publishing anything. For offline use, open the HTML files from a local copy of the repository.
-
-| Live demo | What to try | Local file |
-| --- | --- | --- |
-| [Pottery Studio](https://ogonzal87.github.io/Remix/pottery-studio/) | Open **Mixing Desk**, pin the photo and move the slider. See what carries into a second campaign. | [HTML](experiments/pottery-studio/index.html) |
-| [Brand Studio](https://ogonzal87.github.io/Remix/brand-studio/) | Adjust a dial and see the same direction across six formats. Try it on a seventh. | [HTML](tools/brand-studio/index.html) |
-| [Rule Lab](https://ogonzal87.github.io/Remix/rule-lab/#button) | Open **Review queue**. Compare the number of highlighted actions on screen with the file check. | [HTML](tools/rule-lab/index.html) |
-
-For a private project, work in a separate folder. Keep client examples and exports out of the Remix checkout. The [design notes](experiments/README.md) explain which decisions inspired these examples.
-
 ## Use it with your AI
 
 Remix isn’t tied to one provider. Pick the row that matches how you work.
@@ -69,7 +57,7 @@ Try asking “Where did the second idea come from?” or narrow the task with �
 | [Design Systems](skills/remix-ds/SKILL.md) · `remix-ds` | Inspect a component in use and test where its rule holds or needs an exception. | Should every draft in the queue have a prominent Approve button? |
 | [Distill](skills/remix-distill/SKILL.md) · `remix-distill` | Add transferable decisions from a source you select to the [knowledge library](library/README.md). | What did this designer try, why did they change it and where would it fail? |
 
-The [optional tools](tools/README.md) let you try a visual direction or a component rule. The skills work without them. [Design experiments](experiments/README.md) explain how an interview influenced a decision.
+The [optional tools](tools/README.md) let you try a visual direction or a component rule. The skills work without them.
 
 ## Make it yours
 
@@ -127,7 +115,6 @@ Pass `--standard` or `--personal` after a command for one lookup. Run `python3 -
 | [skills/](skills/) | Product Design, Brand, Design Systems and Distill. |
 | [chat/](chat/remix.md) | One generated file for chat apps. |
 | [tools/](tools/README.md) | Brand Studio and Rule Lab, plus instructions for connecting your own copies. |
-| [experiments/](experiments/README.md) | Examples of how we test the idea. |
 | `~/.remix/` | Your own `library/` and `settings.json`. This workspace lives outside the checkout. |
 
 The installer links the skills into `~/.agents/skills/`, which Codex, Grok Build and Gemini CLI read, and `~/.claude/skills/` for Claude Code. You can set `CLAUDE_CONFIG_DIR` and `REMIX_HOME` to absolute paths before installing. Keep those environment variables consistent when you run Remix. A different person can use the same checkout with their own home directory.
@@ -148,8 +135,8 @@ Run `python3 -B -m unittest discover -s tests -v` from this folder to exercise a
 
 **A Remix tool should help you decide which parts of someone else’s solution fit your own problem.** You can question the original choice, try an alternative and shape the result into something you can use.
 
-[Explore six fields](library/README.md#ideas-from-six-fields) · [Who decides what’s good?](experiments/README.md#who-decides-whats-good) · [Design systems example](experiments/README.md#remix-design-systems)
+[Explore six fields](library/README.md#ideas-from-six-fields)
 
 ## Reuse
 
-The original software, skills and demo code use the [MIT license](LICENSE). The shared decision notes, their index metadata and the four READMEs use [CC BY 4.0](LICENSES/CC-BY-4.0.txt). See [credits and scope](NOTICE.md) for attribution, font and photograph licenses, and third-party exclusions.
+The original software, skills and bundled tools use the [MIT license](LICENSE). The shared decision notes, their index metadata and the three READMEs use [CC BY 4.0](LICENSES/CC-BY-4.0.txt). See [credits and scope](NOTICE.md) for attribution, font and photograph licenses, and third-party exclusions.

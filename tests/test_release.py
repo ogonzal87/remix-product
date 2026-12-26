@@ -11,7 +11,6 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 STUDIO = ROOT / "tools/brand-studio"
 LAB = ROOT / "tools/rule-lab/index.html"
-POTTERY = ROOT / "experiments/pottery-studio/index.html"
 
 
 class Release(unittest.TestCase):
@@ -44,7 +43,7 @@ class Release(unittest.TestCase):
                     self.assertTrue(interpretation.strip() and experiment.strip())
 
     def test_demo_assets_are_local(self):
-        for path in (STUDIO/"index.html", LAB, POTTERY):
+        for path in (STUDIO/"index.html", LAB):
             html = path.read_text(encoding="utf-8")
             for target in re.findall(r'<(?:script|link|img)\b[^>]*?\b(?:src|href)="([^"]+)"', html):
                 if target.startswith("data:"):
@@ -53,7 +52,7 @@ class Release(unittest.TestCase):
                 self.assertIn(ROOT, asset.parents)
                 self.assertTrue(asset.is_file(), target)
         signatures = {"font/woff2": b"wOF2", "image/jpeg": b"\xff\xd8\xff"}
-        for path in (LAB, POTTERY, STUDIO/"brand.js"):
+        for path in (LAB, STUDIO/"brand.js"):
             content = path.read_text(encoding="utf-8")
             assets = re.findall(r"data:([^;,]+);base64,([a-zA-Z0-9+/=]+)", content)
             self.assertTrue(assets, path.name)
@@ -66,7 +65,6 @@ class Release(unittest.TestCase):
         for path, phrase in (
             (ROOT/"LICENSE", "MIT License"),
             (ROOT/"LICENSES/CC-BY-4.0.txt", "Attribution 4.0 International"),
-            (ROOT/"LICENSES/Fraunces-OFL.txt", "SIL OPEN FONT LICENSE"),
             (STUDIO/"fonts/DM-Sans-LICENSE.txt", "SIL OPEN FONT LICENSE"),
             (STUDIO/"fonts/Instrument-Serif-LICENSE.txt", "SIL OPEN FONT LICENSE"),
         ):
