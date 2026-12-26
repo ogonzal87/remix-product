@@ -11,7 +11,7 @@ You have the Remix skills, the evidence guide and the shared library in this one
 
 This is a Standard session. You have no Remix scripts or private library here. Wherever a skill tells you to run a lookup, read the matching section below. Wherever it saves to a private library, show the result in chat and say it was not saved. If you cannot build a working prototype here, describe the interaction instead.
 
-The skills and guide use the MIT license. The library uses [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit Remix contributors and link to the [project](https://github.com/ogonzal87/Remix) when you share it.
+The skills and guide use the MIT license. The library uses [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit Remix contributors and link to the [project](https://github.com/ogonzal87/remix-product) when you share it.
 """
 
 
