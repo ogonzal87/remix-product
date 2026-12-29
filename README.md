@@ -106,7 +106,7 @@ To see the headings Remix can use, run `python3 -B core/library.py principles`. 
 ```sh
 python3 -B core/library.py status
 python3 -B core/library.py index --standard
-python3 -B core/library.py show revision/give-people-something-back-after-a-failure --standard
+python3 -B core/library.py show revision/after-a-failure-fix-it-and-save-the-work-people-already-did --standard
 python3 -B core/library.py find "approval" --standard
 ```
 

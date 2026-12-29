@@ -2,50 +2,80 @@
 
 These notes paraphrase published accounts. Timestamps refer to transcripts. We did not verify video playback.
 
-## Let both sides point
+## Let people point at things while they talk to AI
 
-**Source summary** Litt imagined asking a question aloud while pointing at shared work. An answer could take the form of a chart the person could adjust. He was describing a possibility. [Geoffrey Litt · 17:00–18:22](https://www.dive.club/deep-dives/geoffrey-litt)
+**Use when:** people work with AI by voice on a canvas, page or chart.
 
-**Remix’s take** When people can point to an object, a short spoken question may give the agent enough context to answer on the same canvas.
+**Do:** let them select something and say “make this more like that”. Have the AI highlight what it understood before it changes anything.
 
-**Try** selecting a headline and saying “Make this sound more like that one.” Have the agent highlight both the target and reference before showing the revision. Count how often someone still has to describe where they meant.
+**Why:** “this” and “that” are quicker than describing where something is.
 
-## Make the start of a voice turn obvious
+**Example:** Geoffrey Litt imagined asking a question aloud while pointing at shared work and getting back a chart you can adjust. It was an idea and hadn’t been built.
 
-**Source summary** Perplexity built two ways to begin speaking. Modisett preferred tapping because a wake phrase introduced delay and another way to mishear the user. He gave no comparative measurements. [Henry Modisett · 27:56–30:09](https://www.dive.club/deep-dives/henry-modisett)
+**Source:** [Geoffrey Litt · 17:00–18:22](https://www.dive.club/deep-dives/geoffrey-litt)
 
-**Remix’s take** The best way to start speaking may depend on what someone is already holding.
+## Use a tap to start talking, not only a wake word
 
-**Try** a tap to talk on the selected object. Watch for lost first words and unintended recordings. Repeat with someone carrying a bag. A clear tap target can still be hard to reach.
+**Use when:** people speak to a product.
 
-## Give an ordinary word several visible meanings
+**Do:** give them a clear button to tap before talking. Check that the first word isn’t cut off and that it never records by accident.
 
-**Source summary** Kumar saw people stitch together technical prompt terms they barely understood. Luma’s Brainstorm could take a red kitchen in different directions and let a person follow the color into brick or terracotta. [Tuhin Kumar · 10:44–14:52](https://www.dive.club/deep-dives/tuhin-kumar)
+**Why:** a wake word adds a delay and can be misheard.
 
-**Remix’s take** A few visible alternatives can help someone explain what they meant by a word like “calmer.”
+**Skip if:** people have their hands full. Then a wake word helps.
 
-**Try** interpreting “calmer” through spacing, motion and contrast in three distinct drafts. Let the person pick a detail for the next pass. If every draft feels alike, the person still has to supply all the vocabulary.
+**Example:** Perplexity built both. Henry Modisett preferred the tap, but gave no measurements.
 
-## Show whether the agent is proposing or acting
+**Source:** [Henry Modisett · 27:56–30:09](https://www.dive.club/deep-dives/henry-modisett)
 
-**Source summary** Choi described how Claude Code showed tool activity when early models could wander. The team explored ways to see and switch modes while preserving familiar keyboard shortcuts. [Meaghan Choi · 03:00–05:00](https://www.dive.club/deep-dives/meaghan-choi)
+## Answer a vague word with three different pictures
 
-**Remix’s take** Someone who gives an instruction aloud may need to know how far the agent got before they interrupted.
+**Use when:** someone asks AI for something like “calmer” or “warmer”.
 
-**Try** showing which draft is affected and whether edits are live during a spoken correction. Pause halfway. Can someone tell what has changed and how to intervene without reading a log?
+**Do:** show three versions that read the word differently, such as more space, slower motion or softer contrast. Let them pick one and continue from it.
 
-## Let someone hear the difference before asking for a script
+**Why:** people know what they mean when they see it. They shouldn’t need to learn technical terms.
 
-**Source summary** In his ElevenLabs walkthrough, Tesliuk moved playable samples ahead of writing text and choosing a voice. He then rebalanced the page when the layout drew attention away from playback. This was a design walkthrough before release. [Roman Tesliuk · 21:10–25:00](https://www.dive.club/deep-dives/roman-tesliuk)
+**Skip if:** the three versions look alike. Then the choice doesn’t help.
 
-**Remix’s take** Choosing a voice may be easier once someone has heard it say something close to their own message.
+**Example:** Tuhin Kumar saw people paste together technical prompt words they barely understood. Luma’s Brainstorm could take a “red kitchen” in several directions, such as brick or terracotta.
 
-**Try** offering one short line in two voices beside an editable result. Watch whether people can find playback, choose and replace the line. A polished sample may hide how a voice handles their own words.
+**Source:** [Tuhin Kumar · 10:44–14:52](https://www.dive.club/deep-dives/tuhin-kumar)
 
-## Draw the motion when words fail
+## Show whether the AI is suggesting or already changing things
 
-**Source summary** Schwaibold asked a coding agent for a grid of videos that open on tap and close on a drag. The result made him wait for one item to settle before he could tap the next. He said he could not describe the fix in text or by voice. He drew plain colored boxes in Figma that showed one item being swiped away while the next one opened, and gave the agent that sketch. He believed the agent read the image much as he did. [Marvin Schwaibold · 19:50](https://www.youtube.com/watch?v=eojywvxqoLc&t=1190s) [Marvin Schwaibold · 20:23](https://www.youtube.com/watch?v=eojywvxqoLc&t=1223s) [Marvin Schwaibold · 20:51](https://www.youtube.com/watch?v=eojywvxqoLc&t=1251s)
+**Use when:** an AI agent can both plan and make changes.
 
-**Remix’s take** Some behavior is easier to show than to say. A rough drawing of the states can carry timing and overlap that a paragraph loses. This is one designer’s account of one agent. He did not compare it with a written description.
+**Do:** keep a label in view that says which mode it is in and what it is changing. When someone interrupts, show what is already done.
 
-**Try** the same request two ways when an AI keeps missing a motion or a sequence. Write it once. Draw it once as three or four labeled boxes. Compare how many rounds each takes to reach the behavior you meant.
+**Why:** people need to know how much has changed before they decide to stop it.
+
+**Example:** Claude Code showed each tool the AI used, because early models could go off track. The team then explored ways to see and switch modes while keeping the usual keyboard shortcuts.
+
+**Source:** [Meaghan Choi · 03:00–05:00](https://www.dive.club/deep-dives/meaghan-choi)
+
+## Play voice samples before asking people to write text
+
+**Use when:** people choose an AI voice for the first time.
+
+**Do:** put playable samples first, then the text box and the voice list. Let them replace the sample line with their own words.
+
+**Why:** people can choose by listening right away. Writing a script first is a lot to ask.
+
+**Skip if:** people already know which voice they want.
+
+**Example:** Roman Tesliuk moved samples ahead of the writing step in a design for ElevenLabs. It was shown before release, so there are no results.
+
+**Source:** [Roman Tesliuk · 21:10–25:00](https://www.dive.club/deep-dives/roman-tesliuk)
+
+## Draw the animation when AI doesn’t understand your words
+
+**Use when:** you have asked an AI for a movement several times and it keeps missing it.
+
+**Do:** draw three or four simple boxes that show the steps, label them and give the AI the picture.
+
+**Why:** a drawing can show that two things happen at once. That is hard to explain in text.
+
+**Example:** Marvin Schwaibold wanted to tap the next video while the last one was still closing. Words didn’t work, so Schwaibold drew colored boxes in Figma and gave that to the AI. It’s one person’s account, and they didn’t compare the two ways.
+
+**Source:** [Marvin Schwaibold · 19:50](https://www.youtube.com/watch?v=eojywvxqoLc&t=1190s), [20:23](https://www.youtube.com/watch?v=eojywvxqoLc&t=1223s), [20:51](https://www.youtube.com/watch?v=eojywvxqoLc&t=1251s)

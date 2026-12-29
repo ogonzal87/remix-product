@@ -1,57 +1,95 @@
 # Where should we start?
 
-## Find the moment a broad promise falls apart
+## Ask users about yesterday, not about their habits
 
-**Source summary** Stephenson recalls that Granola’s founders considered organizing a person’s entire knowledge base. Asking people to walk through yesterday’s calendar exposed a trade-off in meetings. People who transcribed could lose track of the discussion. People who wrote very little sometimes struggled to use those notes later. [Sam Stephenson on Granola · Dive Club transcript, 00:00](https://www.dive.club/deep-dives/sam-stephenson)
+**Use when:** an idea is broad, such as “organize everything you know”, and you need a starting point.
 
-**Remix’s take** A calendar can help someone recall exactly when taking a useful note got in the way of listening.
+**Do:** go through someone’s real calendar or files from yesterday. Ask where they had to give up one thing to get another. Then ask about the last time it went badly.
 
-**Try** walking through the last real occurrence with something the person used. Ask where they had to choose between two things they cared about. A routine day can hide rare, expensive failures. Ask for the last exception too.
+**Why:** people describe habits vaguely. A real day shows where the problem is.
 
-## Resolve the decision that makes other questions easier
+**Example:** Granola’s founders first thought about organizing everything a person knows. Going through yesterday’s calendar showed that people who typed everything lost track of the meeting, and people who wrote little couldn’t use their notes later.
 
-**Source summary** Wen laid out open questions at different scales. How closely should FigJam resemble Figma? How should text editing work? She looked for the few decisions that would settle many others and explored extremes to understand the consequences. [Jenny Wen on FigJam · 15:02](https://www.youtube.com/watch?v=kPQgWd0QCY0&t=902s)
+**Source:** [Sam Stephenson on Granola · Dive Club transcript, 00:00](https://www.dive.club/deep-dives/sam-stephenson)
 
-**Remix’s take** A question deserves an early prototype when changing its answer would change several other decisions.
+## Answer the question that settles the others first
 
-**Try** showing the same task under two opposing assumptions. See which downstream choices actually change. If the answers stay the same, move on. The big strategic question can wait.
+**Use when:** a new project has a long list of open questions.
 
-## Give an intriguing interaction a chance to find its job
+**Do:** write them all down. Find the one whose answer changes most of the others, and prototype two opposite answers to it.
 
-**Source summary** Yuan described exploring folding windows in MercuryOS. In Dot, a related pinch gesture let someone move from individual messages to chapters of their life. [Jason Yuan on Dot · 23:55](https://www.youtube.com/watch?v=heiQlxjQ7qs&t=1435s)
+**Why:** settling that one saves you from redesigning the small things later.
 
-**Remix’s take** A gesture becomes useful when the new view answers a question the old one leaves open.
+**Skip if:** both answers lead to the same design. Then move on.
 
-**Try** taking a movement that feels good and asking what useful change of perspective it could express. Sketch the end state first. If it adds no understanding, keep the motion as an experiment. If it matters, give people a visible way to reach it.
+**Example:** the FigJam team listed questions from “how much should this look like Figma?” to “how does text editing work?” They looked for the few that would settle many others, and tried extremes.
 
-## Make one risky behavior real
+**Source:** [Jenny Wen on FigJam · 15:02](https://www.youtube.com/watch?v=kPQgWd0QCY0&t=902s)
 
-**Source summary** Cornell kept a working native prototype alongside the app. When he doubted whether the tab bar could change without restarting, he tried it there and got an answer in about fifteen minutes. [Alex Cornell on Muse · 41:00](https://www.youtube.com/watch?v=2SXW5PuvoiU&t=2460s) · [How he worked · 54:54](https://www.youtube.com/watch?v=2SXW5PuvoiU&t=3294s)
+## Let people pinch to zoom out from messages to the big picture
 
-**Remix’s take** The smallest useful prototype may be the one that settles a single technical doubt.
+**Use when:** people build up a long history of small items, such as messages, notes or photos.
 
-**Try** isolating the one behavior that depends on the device. A mockup can conceal a platform limit. A successful technical test still leaves open whether people can find the behavior or understand what changed.
+**Do:** let a pinch move from single items to a summary, such as chapters or months. Offer a button that does the same.
 
-## Build a way to explore variations quickly
+**Why:** a long list can’t answer “what has been going on?” An overview can.
 
-**Source summary** Puckett wanted many related wave graphics. Instead of drawing each one, he made a small tool for manipulating the underlying parameters and used it to discover promising patterns. [Josh Puckett on Interface Craft · 09:02](https://www.youtube.com/watch?v=wym3V9FycTk&t=542s)
+**Skip if:** the overview tells people nothing the list didn’t.
 
-**Remix’s take** Making variations cheap helps once the designer knows which qualities are worth varying.
+**Example:** in Dot, an AI companion, a pinch moves from single messages to chapters of a person’s life. The idea grew out of an earlier experiment with folding windows.
 
-**Try** making one adjustable example when the alternatives differ along the same dimensions. Keep the controls for yourself at first. If the alternatives solve different problems, a shared tool will likely narrow the search too soon.
+**Source:** [Jason Yuan on Dot · 23:55](https://www.youtube.com/watch?v=heiQlxjQ7qs&t=1435s)
 
-## Separate the first skill from the next one
+## Build only the part you doubt is possible
 
-**Source summary** McFarland describes stripping down a bike for his young son. The lighter bike let a child work on balancing before learning to pedal. [Ryan McFarland · FounderAT, the first Strider and the question about the breakthrough](https://www.founderat.com/ryan-mcfarland/)
+**Use when:** a design depends on something the phone or browser may not allow.
 
-**Remix’s take** Recognizing a good draft and knowing how to adjust it may be two skills a reviewer can learn separately.
+**Do:** build that one behavior by itself on a real device. Leave everything else as a mockup.
 
-**Try** letting a new reviewer compare two real drafts and keep a detail before touching any settings. Then see if they can make the same choice on a fresh draft. The founder’s story leaves open whether a reviewer who already knows what to change would prefer direct controls.
+**Why:** a mockup can’t show a platform limit. A tiny real test can, sometimes in minutes.
 
-## Show people their result before asking them to sign up
+**Example:** Alex Cornell wasn’t sure the tab bar in Muse could change without restarting the app. A test in a small working prototype gave the answer in about fifteen minutes. It doesn’t show whether people will understand the change.
 
-**Source summary** Schwaibold and Epstein reviewed a site that makes a game from a prompt. They looked at the sample games first and missed the prompt box. When they submitted a prompt, the site asked them to sign in before showing anything. Schwaibold said nobody will do that without seeing the game, and that the company has to spend enough credits to let a visitor try once or twice. Epstein proposed asking for an account when someone wants to save or share. [Aaron Epstein · 41:38](https://www.youtube.com/watch?v=eojywvxqoLc&t=2498s) [Marvin Schwaibold · 42:24](https://www.youtube.com/watch?v=eojywvxqoLc&t=2544s) [Marvin Schwaibold · 42:45](https://www.youtube.com/watch?v=eojywvxqoLc&t=2565s) [Aaron Epstein · 43:42](https://www.youtube.com/watch?v=eojywvxqoLc&t=2622s)
+**Source:** [Alex Cornell on Muse · 41:00](https://www.youtube.com/watch?v=2SXW5PuvoiU&t=2460s), [How he worked · 54:54](https://www.youtube.com/watch?v=2SXW5PuvoiU&t=3294s)
 
-**Remix’s take** A sign-up wall in front of the first result asks for trust before the product has earned any. Moving the wall to the moment someone wants to keep the result puts the request after the proof. This was a critique of one site. Neither reviewer saw its sign-up numbers.
+## Build a small tool when you need many versions of one graphic
 
-**Try** letting a first-time visitor finish one real result with no account. Ask for the account when they save, share or return. Compare how many reach a result and how many sign up. Count what each free result costs you.
+**Use when:** you need many versions that differ in the same few ways, such as size, curve and color.
+
+**Do:** make one adjustable version with sliders for those things. Use it to find the good ones.
+
+**Why:** moving a slider is faster than drawing each version, and you find ones you wouldn’t have drawn.
+
+**Skip if:** the versions are different ideas. A tool would lock you into one of them too early.
+
+**Example:** Josh Puckett needed many related wave graphics, so they built a small tool to adjust the wave and picked the best results.
+
+**Source:** [Josh Puckett on Interface Craft · 09:02](https://www.youtube.com/watch?v=wym3V9FycTk&t=542s)
+
+## Teach one skill at a time
+
+**Use when:** beginners have to learn two things at once to use a product.
+
+**Do:** remove the second skill from the first try. For example, let a new user choose between two finished drafts before showing any settings.
+
+**Why:** people get one thing right sooner and then have less left to learn.
+
+**Skip if:** people already have the first skill. Give them the full controls.
+
+**Example:** Ryan McFarland stripped parts off a bike for a young son. The lighter bike let a child work on balance before learning to pedal. Using this for software is our idea.
+
+**Source:** [Ryan McFarland · FounderAT, the first Strider and the question about the breakthrough](https://www.founderat.com/ryan-mcfarland/)
+
+## Don’t ask for sign-up before showing a result
+
+**Use when:** a new visitor can try the product.
+
+**Do:** let them finish one real result, then ask for an account when they save or share.
+
+**Why:** people don’t trust the product yet. Seeing the result gives them a reason to sign up.
+
+**Skip if:** each free result costs too much.
+
+**Example:** two designers reviewed an AI game maker that asked for sign-in before showing the game. That is their opinion. They had no sign-up data.
+
+**Source:** [Aaron Epstein · 41:38](https://www.youtube.com/watch?v=eojywvxqoLc&t=2498s), [Marvin Schwaibold · 42:24](https://www.youtube.com/watch?v=eojywvxqoLc&t=2544s), [42:45](https://www.youtube.com/watch?v=eojywvxqoLc&t=2565s), [Aaron Epstein · 43:42](https://www.youtube.com/watch?v=eojywvxqoLc&t=2622s)

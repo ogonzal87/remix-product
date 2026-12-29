@@ -7,18 +7,20 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class Release(unittest.TestCase):
-    def test_shared_notes_distinguish_sources_from_suggestions(self):
+    def test_shared_notes_follow_the_format(self):
         for path in (ROOT/"library/decisions").glob("*.md"):
             sections = re.split(r"^## ", path.read_text(encoding="utf-8"), flags=re.M)[1:]
             self.assertTrue(sections, path.name)
             for section in sections:
                 with self.subTest(section=section.splitlines()[0]):
                     labels = re.findall(r"^\*\*([^*\n]+)\*\* ", section, re.M)
-                    self.assertEqual(labels, ["Source summary", "Remix’s take", "Try"])
-                    account, rest = section.split("**Remix’s take** ")
-                    interpretation, experiment = rest.split("**Try** ")
-                    self.assertRegex(account, r"\]\(https://[^)\s]+\)")
-                    self.assertTrue(interpretation.strip() and experiment.strip())
+                    self.assertEqual([x for x in labels if x != "Skip if:"],
+                                     ["Use when:", "Do:", "Why:", "Example:", "Source:"])
+                    if "Skip if:" in labels:
+                        self.assertEqual(labels.index("Skip if:"), 3)
+                    self.assertLess(len(re.search(r"^\*\*Use when:\*\* (.+)$", section, re.M)[1]), 160)
+                    source = section.split("**Source:** ")[1]
+                    self.assertRegex(source, r"\]\(https://[^)\s]+\)")
 
     def test_license_notices(self):
         notice = (ROOT/"NOTICE.md").read_text(encoding="utf-8")
