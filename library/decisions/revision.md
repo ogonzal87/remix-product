@@ -2,66 +2,98 @@
 
 These notes paraphrase published accounts. Timestamps refer to transcripts. We did not verify video playback.
 
-## Change the part that is wrong
+## Let people change one part of an AI answer and keep the rest
 
-**Source summary** The interviewer wanted to swap one missing ingredient without rereading the whole recipe. Friedman proposed exposing parts of an answer as separate controls. They were exploring an idea. [Vitaly Friedman · 34:43 and 35:00](https://www.dive.club/deep-dives/vitaly-friedman)
+**Use when:** most of an AI answer is right and one detail is wrong.
 
-**Remix’s take** Someone may be happy with most of a draft and hesitate to ask for a correction if it puts the rest at risk.
+**Do:** make each part editable on its own, such as one ingredient or one photo. Flag other parts the change affects.
 
-**Try** letting someone keep the photo and replace only the line that feels off. Check any connected claims too. A substitution in a recipe can also change the cooking time.
+**Why:** if fixing one thing rewrites everything, people have to check it all again.
 
-## Test a new preference against an old success
+**Example:** Vitaly Friedman and an interviewer discussed swapping one missing ingredient without rereading the whole recipe. It was an idea, not a finished product. A swap can also change the cooking time, which is why related parts need a flag.
 
-**Source summary** Connolly described customers changing Fin’s instructions and inadvertently reducing resolution rates. Intercom built a way to find gaps, teach a response, test it and deploy it. Some controls still needed help. [Emmet Connolly · 06:00–08:00 and 09:24](https://www.dive.club/deep-dives/emmet-connolly)
+**Source:** [Vitaly Friedman · 34:43 and 35:00](https://www.dive.club/deep-dives/vitaly-friedman)
 
-**Remix’s take** A preference that fixes one awkward reply can make a previously good reply worse.
+## Test a new AI instruction on an answer that was already good
 
-**Try** the new instruction on one problem case and one old success. If “skip jokes” improves an apology and flattens a birthday note, narrow the instruction before reusing it.
+**Use when:** someone changes the instructions of an AI assistant to fix one bad reply.
 
-## Say which decision a review will settle
+**Do:** run the new instruction on the bad reply and on a good one from before. If the good one gets worse, make the instruction narrower.
 
-**Source summary** Scott described asking reviewers for different kinds of help depending on whether he needed to identify risks, break a tie or secure approval. [Ryan Scott · 03:39–06:14](https://www.dive.club/deep-dives/ryan-scott)
+**Why:** “no jokes” fixes an apology and can ruin a birthday message.
 
-**Remix’s take** Approving one post gives the team little reason to assume the owner wants every future post to look like it.
+**Example:** customers of Fin, Intercom’s support AI, changed its instructions and by accident it solved fewer cases. Intercom added a step to test changes before they go live.
 
-**Try** separating “use this photo today” from “try this style next time.” Ask the reviewer what their choice will do. A review habit alone tells us little about how stable someone’s preferences are.
+**Source:** [Emmet Connolly · 06:00–08:00 and 09:24](https://www.dive.club/deep-dives/emmet-connolly)
 
-## Give a collaborator room to challenge the fix
+## Tell reviewers what kind of help you need
 
-**Source summary** At Amie, Müller and his engineering partner agreed on a rough layout. The engineer built independently and could challenge individual points of critique. This depended on trust and repeated exchanges. [Dennis Müller · 23:43](https://www.dive.club/deep-dives/dennis-muller)
+**Use when:** you are about to ask people for feedback on a design.
 
-**Remix’s take** A proposed fix can be a useful clue about the problem even when another fix would work better.
+**Do:** say whether you want them to find risks, choose between two options or approve it. Also say how far the answer goes, such as “this photo today” or “this style from now on”.
 
-**Try** treating one critique as a symptom. If “make the button bigger” means people miss it, compare a larger target with a better location. Drop the extra version if both have the same effect.
+**Why:** without that, people comment on everything and you can misread a small yes as a big one.
 
-## Show how one decision travels
+**Example:** Ryan Scott asks reviewers for different help depending on whether the goal is to find risks, break a tie or get approval.
 
-**Source summary** Wang showed leadership how proposed layouts for Twitter threads would affect other parts of the product, including direct messages. The account leaves the specific issue open. [Yuan Wang · 27:42–29:08](https://www.dive.club/deep-dives/yuan-wang)
+**Source:** [Ryan Scott · 03:39–06:14](https://www.dive.club/deep-dives/ryan-scott)
 
-**Remix’s take** Showing the same decision in a second setting can expose a cost that stays hidden in the first.
+## Ask what problem the feedback is trying to solve
 
-**Try** opening the same editing controls beside a poster on desktop and below it on a phone. Can the person still see the part that changes while dragging? Keep the user’s goal the same.
+**Use when:** feedback arrives as a solution, such as “make the button bigger”.
 
-## Preserve the first reaction before the group weighs in
+**Do:** ask what went wrong. Try the suggested fix next to another one that solves the same problem, such as moving the button.
 
-**Source summary** Loftus explains how another witness’s account or an interviewer’s suggestion can alter a person’s later recollection of an event. [Elizabeth Loftus · APA, Speaking of Psychology, question about witness discussions](https://www.apa.org/news/podcasts/speaking-of-psychology/memory-manipulated)
+**Why:** the person noticed something real, but their fix may not be the best one.
 
-**Remix’s take** Capturing individual reactions before a group discussion gives the team a record of what each person noticed independently.
+**Example:** at Amie, designer Dennis Müller and an engineer agreed on a rough layout. The engineer then built it and could argue with single points of feedback. It worked because they trusted each other and talked often.
 
-**Try** letting each founder mark one detail they would keep before anyone sees the others’ picks. Preserve those first reactions alongside the discussion. The research concerns memory. It cannot tell us whether the group ultimately makes a better design decision.
+**Source:** [Dennis Müller · 23:43](https://www.dive.club/deep-dives/dennis-muller)
 
-## Give people something back after a failure
+## Show a design change everywhere it will appear before approving it
 
-**Source summary** Meyer describes staff noticing a problem, owning it, apologizing, fixing it and offering something extra to the guest. [Danny Meyer · Inc. interview with Scott Gerber, answers at 00:31 and 01:16](https://www.inc.com/scott-gerber/danny-meyer-five-step-plan-for-fixing-mistakes.html)
+**Use when:** a change to one screen also affects other screens or sizes.
 
-**Remix’s take** When an upload fails, preserving the work someone already did may be the most valuable way to make amends.
+**Do:** put the change side by side in each place, such as desktop, phone and messages. Check the same task in each.
 
-**Try** restoring the image order, crops and captions when one upload fails. Let the customer replace just that image. If a publication request timed out, check whether it succeeded before offering another send. A duplicate post would make the recovery worse.
+**Why:** a change can look good on one screen and break another.
 
-## Put the hidden values on dials
+**Example:** Yuan Wang showed Twitter’s leaders how new thread layouts would affect other parts of the product, including direct messages.
 
-**Source summary** Schwaibold rebuilt a field of grass as a shader with an agent. A colleague suggested looking at blade length. The agent reported about 217,000 blades that barely differed, so they added a control panel instead of discussing it in chat. The exposed controls also showed that his terrain map had been wrong since several prompts earlier. On a carousel that took 91 prompts, a panel let him tune how hard a fast drag pushes its neighbors. He said he knows when it feels off, and chat alone could not get him there. [Marvin Schwaibold · 24:17](https://www.youtube.com/watch?v=eojywvxqoLc&t=1457s) [Marvin Schwaibold · 24:46](https://www.youtube.com/watch?v=eojywvxqoLc&t=1486s) [Marvin Schwaibold · 27:36](https://www.youtube.com/watch?v=eojywvxqoLc&t=1656s) [Marvin Schwaibold · 27:58](https://www.youtube.com/watch?v=eojywvxqoLc&t=1678s)
+**Source:** [Yuan Wang · 27:42–29:08](https://www.dive.club/deep-dives/yuan-wang)
 
-**Remix’s take** When a correction is a matter of feel, asking for it in words is slow and hides earlier mistakes. Controls let the person who can judge the result make the change directly. They also show which earlier assumption is still in the build.
+## Write down everyone’s opinion before the group talks
 
-**Try** naming the two or three values you keep asking an AI to nudge. Expose them as sliders in the prototype. Check whether you reach a result you accept in fewer rounds, and whether a slider reveals a setting you never chose. Remove the panel before you ship.
+**Use when:** several people will review a design together.
+
+**Do:** have each person write what they would keep and what bothers them, alone. Then discuss. Keep the first answers.
+
+**Why:** once someone speaks, others start to remember and see things their way.
+
+**Example:** Elizabeth Loftus studies memory and explains that hearing another witness can change what a person remembers. That research is about memory. It doesn’t prove that design decisions get better.
+
+**Source:** [Elizabeth Loftus · APA, Speaking of Psychology, question about witness discussions](https://www.apa.org/news/podcasts/speaking-of-psychology/memory-manipulated)
+
+## After a failure, fix it and save the work people already did
+
+**Use when:** something breaks in the middle of a task, such as an upload or a payment.
+
+**Do:** say what went wrong, keep everything the person already did and let them redo only the broken part. Consider a small extra, such as a credit. Before offering “send again”, check that it didn’t already go through.
+
+**Why:** losing work can hurt more than the error itself. A good repair can win back trust.
+
+**Example:** Danny Meyer’s restaurant staff notice a mistake, admit it, apologize, fix it and give the guest something extra. In software, saved work is the first thing to give back. That link is our idea.
+
+**Source:** [Danny Meyer · Inc. interview with Scott Gerber, answers at 00:31 and 01:16](https://www.inc.com/scott-gerber/danny-meyer-five-step-plan-for-fixing-mistakes.html)
+
+## Use sliders when you keep asking AI for “a bit more”
+
+**Use when:** you are fixing how something feels, such as speed or spacing, and chat isn’t getting there.
+
+**Do:** ask the AI to add sliders for the two or three values you keep changing. Adjust them yourself. Remove the sliders before launch.
+
+**Why:** you can feel when it is right but can’t say it in numbers. Sliders also reveal wrong settings nobody mentioned.
+
+**Example:** Marvin Schwaibold took 91 prompts on a carousel and used sliders to tune how a fast drag pushes its neighbors. On a field of grass, the sliders showed that a map had been wrong for several prompts.
+
+**Source:** [Marvin Schwaibold · 24:17](https://www.youtube.com/watch?v=eojywvxqoLc&t=1457s), [24:46](https://www.youtube.com/watch?v=eojywvxqoLc&t=1486s), [27:36](https://www.youtube.com/watch?v=eojywvxqoLc&t=1656s), [27:58](https://www.youtube.com/watch?v=eojywvxqoLc&t=1678s)

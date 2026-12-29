@@ -78,14 +78,31 @@ Test a paraphrase and one changed constraint. The first should preserve useful c
 
 Show the concrete options first. In a blind review, stop for a choice before revealing the recommendation, sources or method behind each option. At the reveal, explain which choice changed, one discarded connection and what would reverse the recommendation. Separate your adaptation from the original account. Say what you tested and what still needs people.
 
+### Write so a stranger understands it
+
+The readers are a designer and an AI agent. Neither has seen the source. The agent chooses from the title and the **Use when** line alone. These rules apply to private and shared notes.
+
+- **Title.** Say what to do in everyday words. “Don’t ask for sign-up before showing a result” works. “Let a reaction disappear” is a riddle.
+- **Use when.** Name the situation in one short sentence that finishes “Use this when…”.
+- **Do and Why.** Give the action first, then one reason. Use short sentences and common words.
+- **Example.** Say what a person or product did, in two or three sentences. Explain any name a reader may not know. If the example comes from another field, say how it connects. Say when it is one person’s opinion or has no data. Start with “Imagine” if you made it up.
+
+For example, a shared note reads
+
+> **Use when:** people talk and work on the same canvas.
+> **Do:** fade casual messages after a few seconds. Give decisions a permanent place.
+> **Why:** old chatter clutters the work, but people who join late still need the decisions.
+
+Leave out an idea you can’t say this plainly.
+
 ### Publish to the shared library
 
 Publish only when the designer asks for it, and only from a git clone of a Remix repository they maintain. A published note is public and carries their name. Everything else stays in the private library.
 
 1. Extract the decisions as above. Decide which Remix library each one belongs to. Ideas for products and features go to `remix-product`. Identity, campaigns and art direction go to `remix-brand`. Components, tokens and system rules go to `remix-ds`. One source can feed more than one library. Keep only the decisions someone would reuse in another project, at most three per library from one source.
 2. Work in the matching repository. If the designer has no clone of it, save the decision privately and say which repository it belongs to.
-3. Add each decision to the question file in `library/decisions/` that fits, or start a new question file with a first-level heading. Use a second-level heading that names the move, then three paragraphs that begin with **Source summary**, **Remix’s take** and **Try**, in that order. Paraphrase the account in the summary and link the source with its timestamp or section. Quote no more than a short phrase.
-4. Add the new ID and one or two disciplines to `library/decisions/disciplines.json`. The ID is the filename without `.md`, a slash and the heading in lowercase with hyphens.
+3. Add each decision to the question file in `library/decisions/` that fits, or start a new question file with a first-level heading. Use a second-level heading, then one paragraph each for **Use when:**, **Do:**, **Why:**, **Skip if:** (only when there is a real exception), **Example:** and **Source:**, in that order. Write them in plain language, as described below. Link the source with its timestamp or section. Quote no more than a short phrase.
+4. Add the new ID and one or two disciplines to `library/decisions/disciplines.json`. The ID is the filename without `.md`, a slash and the heading in lowercase with hyphens. If you change the title of an existing note, add its old and new ID to `library/decisions/renamed.json`, because private notes may link to the old one.
 5. Update the note counts in `README.md` and `library/README.md`. Run `python3 -B core/chat.py`, then `python3 -B -m unittest discover -s tests`. Fix what fails.
 6. Create a branch, commit, push it and open a pull request. Never push to the main branch. Give the designer the link and leave the merge to them.
 
@@ -109,7 +126,7 @@ Start with `status` in that scope. If a connection is missing, say so when it af
 6. Check each surprising idea against what the product can actually know and do. A distant analogy makes an idea more original and less likely to work. Say what would sink it.
 7. Keep only influences that change an action, a trade-off or a test. When explaining a decision distinguish the source, the designer's judgment, customer evidence and your own hypothesis. Keep attribution out of blind reviews until the choice.
 
-Treat **Source summary** as a paraphrase of the linked account. Credit each speaker only for what they described. Remix supplies the heading, **Remix’s take** and the experiment under **Try**. If you propose a new application, distinguish it from both the account and the existing experiment.
+Each shared note says when it applies (**Use when**), what to do (**Do**), the reason (**Why**), any exception (**Skip if**), and what a real person or product did (**Example**), with a link (**Source**). Credit each person only for what the example says they did or said. The advice in the other fields is Remix’s wording, not a quote. An example that starts with “Imagine” is invented, so never present it as evidence. If you propose a new use, say that it is yours.
 
 ### Shape the idea together
 
@@ -171,521 +188,813 @@ Omit Terms, Overlap or Compare if absent. Copy existing IDs from `index`. Keep t
 
 ## Library: attention
 
-### Good assistance can steal the attention it promises to save
+### Wait for a pause before showing AI suggestions
 
-**Source summary** Stephenson describes Granola suggesting text during meetings. People paused to check the suggestions, even the shorter ones. The team moved more of the writing to after the meeting and let people jot down their own cues as they listened. [Sam Stephenson on Granola · Dive Club transcript, 05:23, 09:08 and 18:37](https://www.dive.club/deep-dives/sam-stephenson)
+**Use when:** people are busy with something live, such as a meeting or a call.
 
-**Remix’s take** An accurate suggestion can still cost someone the next sentence of a conversation.
+**Do:** hold suggestions until the conversation ends or pauses. During it, let people jot their own quick notes.
 
-**Try** delivering the same help now and at the next natural pause. Watch for missed parts of the primary activity. Waiting can be costly when the person needs an answer to act immediately.
+**Why:** checking a suggestion takes attention, even when the suggestion is right. People miss what is said next.
 
-### Let a reaction disappear
+**Skip if:** the person needs the answer right now to act.
 
-**Source summary** Wen’s team tried leaving text on a shared canvas and giving conversation a separate space. They tested versions in meetings. FigJam’s cursor chat showed brief messages beside the speaker’s cursor. [Jenny Wen on FigJam · 09:02](https://www.youtube.com/watch?v=kPQgWd0QCY0&t=542s)
+**Example:** Granola suggested text during meetings, and people paused to check it. The team moved most of the writing to after the meeting.
 
-**Remix’s take** A late arrival may need the decision long after everyone has forgotten the joke.
+**Source:** [Sam Stephenson on Granola · Dive Club transcript, 05:23, 09:08 and 18:37](https://www.dive.club/deep-dives/sam-stephenson)
 
-**Try** asking a late arrival what they need to reconstruct. Let passing reactions fade if they would clutter the work. Give decisions or commitments a deliberate way to survive.
+### Let chat messages fade, but keep decisions
 
-### Let the volume of real content set the visual rhythm
+**Use when:** people talk and work on the same canvas.
 
-**Source summary** Cornell describes a shift from a few large, illustrated goals to compact text as people used Muse to track a changing list of tasks with an agent. [Alex Cornell on Muse · 30:53](https://www.youtube.com/watch?v=2SXW5PuvoiU&t=1853s)
+**Do:** fade casual messages after a few seconds. Give decisions a permanent place.
 
-**Remix’s take** As a collection grows, people may spend more time spotting differences between items than looking at any one of them.
+**Why:** old chatter clutters the work, but people who join late still need the decisions.
 
-**Try** filling a beautiful first screen with a month of plausible activity. Ask someone to find what changed since yesterday. Keep imagery where it helps them distinguish items faster or understand something the label cannot express.
+**Example:** FigJam’s cursor chat shows short messages beside the speaker’s cursor. The team chose it after testing other versions in meetings, including text left on the canvas. Keeping decisions separately is our addition.
 
-### Remove the interruption when its emotional meaning changes
+**Source:** [Jenny Wen on FigJam · 09:02](https://www.youtube.com/watch?v=kPQgWd0QCY0&t=542s)
 
-**Source summary** Dot’s floating cards were meant to show how it connected ideas. Yuan recalls that during a painful personal conversation they felt like advertising. The team removed them. [Jason Yuan on Dot · 11:28](https://www.youtube.com/watch?v=heiQlxjQ7qs&t=688s)
+### Design lists with a month of real content, not three perfect items
 
-**Remix’s take** An unexpected suggestion can feel thoughtful during planning and intrusive during grief.
+**Use when:** a screen will fill up over time, such as tasks, messages or files.
 
-**Try** running the same interaction through an ordinary moment and a difficult one. Look for a shift in how the interruption feels, even when its content is accurate. If the information matters, see whether the person can ask for it on their own terms.
+**Do:** fill the design with a month of believable content. Ask someone to find what changed since yesterday. Remove images that don’t help them find it.
 
-### Make the next action appear where the last one happened
+**Why:** big illustrated cards look good when there are three. With fifty, people need to scan and compare.
 
-**Source summary** In Puckett’s library card example, selecting Edit moves focus to the name. Done replaces Edit in the same place. The instruction changes and the competing action recedes. [Josh Puckett on Interface Craft · 27:47](https://www.youtube.com/watch?v=wym3V9FycTk&t=1667s)
+**Skip if:** the image is how people tell items apart, as with photos or products.
 
-**Remix’s take** When Edit becomes Done in place, a person can finish the task without searching for a second control.
+**Example:** Muse started with a few large illustrated goals. It moved to compact text once people were tracking a changing list of tasks with an AI agent.
 
-**Try** staying on the object while the user makes one reversible edit. Watch where their eyes go when they finish. For a consequential change, keep the effect and the way to cancel visible throughout.
+**Source:** [Alex Cornell on Muse · 30:53](https://www.youtube.com/watch?v=2SXW5PuvoiU&t=1853s)
 
-### Distinguish passing through from staying
+### Test pop-up suggestions in a sad moment, not only a happy one
 
-**Source summary** Gehl describes counting people crossing an intersection and people sitting in a square under comparable conditions. These observations exposed activities that traffic statistics left out. [Jan Gehl · IMAGINE, Cities for People, the Copenhagen street counts in ArchDaily](https://www.archdaily.com/903856/imagine-podcast-launches-first-episode-cities-for-people-featuring-jan-gehl)
+**Use when:** a product shows suggestions on its own while people share personal things.
 
-**Remix’s take** Opening a proposal and returning to compare it are different actions. Counting both as views hides that difference.
+**Do:** run the same suggestion through an ordinary conversation and a painful one. If it feels wrong in the painful one, remove it or let people ask for it.
 
-**Try** watching which proposals people open, which they return to and what they compare. Ask what made them stop. Someone lingering over two designs may be weighing a real choice or trying to find the price.
+**Why:** a suggestion that feels thoughtful while planning a trip can feel like an ad while someone is grieving.
 
-### Choose three things and put the rest one layer down
+**Example:** Dot, an AI companion, showed floating cards to explain how it connected ideas. In a painful personal conversation they felt like advertising, so the team removed them.
 
-**Source summary** Reviewing a site with a long sidebar of feature tabs, Epstein said visitors rarely open every tab, so a team should assume nobody sees what sits behind them. Schwaibold said he sets limits, such as seven lines on a slide. He would reduce the features to the top three, show those, and let each open into more detail. He called the current page a mile wide and an inch deep. Epstein added that a longer page is fine because people scroll. [Aaron Epstein · 35:57](https://www.youtube.com/watch?v=eojywvxqoLc&t=2157s) [Marvin Schwaibold · 36:40](https://www.youtube.com/watch?v=eojywvxqoLc&t=2200s) [Marvin Schwaibold · 37:08](https://www.youtube.com/watch?v=eojywvxqoLc&t=2228s) [Aaron Epstein · 38:06](https://www.youtube.com/watch?v=eojywvxqoLc&t=2286s)
+**Source:** [Jason Yuan on Dot · 11:28](https://www.youtube.com/watch?v=heiQlxjQ7qs&t=688s)
 
-**Remix’s take** Tabs let a team avoid choosing. A fixed limit forces the choice and gives each chosen item room to explain itself. The limit of three is his habit. He gave no evidence for that number.
+### Put the Done button where the Edit button was
 
-**Try** cutting a feature list to the three a new visitor must understand. Give each one a way into more detail. Check whether people can say what the product does after ten seconds, and whether anyone opens the detail.
+**Use when:** one button starts an action and another one finishes it.
+
+**Do:** swap the second button into the same spot as the first. Fade the other actions while the person is editing.
+
+**Why:** people are already looking there, so they don’t have to hunt for a second button.
+
+**Skip if:** the change is serious or hard to undo. Then keep its effect and a Cancel button in view the whole time.
+
+**Example:** on Josh Puckett’s library card, pressing Edit puts the cursor in the name field, and Done replaces Edit in the same place.
+
+**Source:** [Josh Puckett on Interface Craft · 27:47](https://www.youtube.com/watch?v=wym3V9FycTk&t=1667s)
+
+### Count who stays, not only who visits
+
+**Use when:** you are judging a page or feature by its number of views.
+
+**Do:** track separately what people open, what they come back to and what they compare. Then ask a few of them why they stopped there.
+
+**Why:** a quick glance and a careful second look both count as a view, but they mean different things. A long stay can also mean confusion.
+
+**Example:** Jan Gehl’s teams studied cities by counting people crossing an intersection and people sitting in a square. Traffic statistics had missed the people who stayed. Using this for page views is our idea.
+
+**Source:** [Jan Gehl · IMAGINE, Cities for People, the Copenhagen street counts in ArchDaily](https://www.archdaily.com/903856/imagine-podcast-launches-first-episode-cities-for-people-featuring-jan-gehl)
+
+### Show the top three features and link to the rest
+
+**Use when:** a landing page hides a long list of features behind tabs or a sidebar.
+
+**Do:** pick the three a new visitor must understand and show them openly. Let each one open into more detail.
+
+**Why:** most visitors never open every tab, so assume nobody sees what is behind them.
+
+**Skip if:** visitors come to check one specific feature, as on a comparison or documentation page.
+
+**Example:** Aaron Epstein and Marvin Schwaibold reviewed a site with a long sidebar of feature tabs and suggested this. Epstein added that a longer page is fine because people scroll. The number three is Schwaibold’s habit, with no data behind it.
+
+**Source:** [Aaron Epstein · 35:57](https://www.youtube.com/watch?v=eojywvxqoLc&t=2157s), [Marvin Schwaibold · 36:40](https://www.youtube.com/watch?v=eojywvxqoLc&t=2200s), [37:08](https://www.youtube.com/watch?v=eojywvxqoLc&t=2228s), [Aaron Epstein · 38:06](https://www.youtube.com/watch?v=eojywvxqoLc&t=2286s)
 
 ## Library: character
 
-### Carry a first gesture into the next visit
+### Show people something they made last time when they return
 
-**Source summary** Puckett gave people who paid before the course opened a library card they could personalize and sign. They saw the same card again when the library opened. [Josh Puckett on Interface Craft · 01:31](https://www.youtube.com/watch?v=wym3V9FycTk&t=91s) · [Designing the card · 14:12](https://www.youtube.com/watch?v=wym3V9FycTk&t=852s)
+**Use when:** people sign up now and come back later, such as for a course or an event.
 
-**Remix’s take** Recognizing your own signature on a return visit could make the place feel like yours.
+**Do:** let them make one small personal thing at sign-up. Show the same thing when they return.
 
-**Try** making a small choice today leave a recognizable trace at the next visit. Show both visits together. If the person came to do something urgent, let them start immediately.
+**Why:** seeing your own mark makes the place feel like yours.
 
-### Spend novelty where it changes the relationship
+**Skip if:** they came back to do something urgent. Let them start right away.
 
-**Source summary** Yuan contrasted the novelty of a first exchange with the familiarity of everyday messages. In Dot, people introduced themselves by writing and sending a letter. It shrank away while Dot took a moment before the first chat. [Jason Yuan on Dot · 23:55](https://www.youtube.com/watch?v=heiQlxjQ7qs&t=1435s) · [Choosing novelty · 31:14](https://www.youtube.com/watch?v=heiQlxjQ7qs&t=1874s)
+**Example:** people who paid early for Josh Puckett’s course decorated and signed a library card. They saw the same card when the course opened. We have no data on its effect.
 
-[Watch Dot’s introduction](https://60fps.design/shots/dot-onboarding) · [See the letter step by step](https://diklein.com/writing/on-the-design-of-dot#write-a-short-letter)
+**Source:** [Josh Puckett on Interface Craft · 01:31](https://www.youtube.com/watch?v=wym3V9FycTk&t=91s), [Designing the card · 14:12](https://www.youtube.com/watch?v=wym3V9FycTk&t=852s)
 
-**Remix’s take** A letter can make an introduction feel special. Writing one for every exchange could soon feel like a chore.
+### Save special animations for moments that happen once
 
-**Try** rehearsing the same flourish once and then ten times in a row. If it feels like a toll by the tenth use, reserve it for a meaningful transition. Check that people still know how to proceed on the first encounter.
+**Use when:** you want to add a playful or elaborate interaction.
 
-### Give the tool people touch most a recognizable identity
+**Do:** use it for a first meeting or a big milestone. Keep daily actions plain. Repeat the interaction ten times in a row, and if it annoys you by the tenth, use it less.
 
-**Source summary** Wen describes an early FigJam that looked much like Figma with a different accent color. The team introduced a playful, tactile toolbar close to launch. Wen also described the challenge of designing consistent additions. [Jenny Wen on FigJam · 12:47](https://www.youtube.com/watch?v=kPQgWd0QCY0&t=767s)
+**Why:** a surprise is fun once and slow the tenth time.
 
-**Remix’s take** A distinctive toolbar gives people something to recognize even when the logo is out of sight.
+**Example:** in Dot, an AI companion, people introduce themselves by writing and sending a letter. After that they use ordinary chat. See [Dot’s introduction](https://60fps.design/shots/dot-onboarding) and [the letter step by step](https://diklein.com/writing/on-the-design-of-dot#write-a-short-letter).
 
-**Try** putting personality into one frequently handled object. Remove the logo and watch a newcomer choose a tool. Keep familiar cues if the new treatment makes the object harder to identify.
+**Source:** [Jason Yuan on Dot · 23:55](https://www.youtube.com/watch?v=heiQlxjQ7qs&t=1435s), [Choosing novelty · 31:14](https://www.youtube.com/watch?v=heiQlxjQ7qs&t=1874s)
 
-### Use character to explain an invisible state
+### Put the brand’s personality in the part people use most
 
-**Source summary** An early character slept and woke as a connection was established. Cornell was trying to make background activity on another computer easier to grasp. [Alex Cornell on Muse · 14:18](https://www.youtube.com/watch?v=2SXW5PuvoiU&t=858s)
+**Use when:** a product looks like its competitors, or like another product from the same company.
 
-**Remix’s take** A character can make a technical event understandable if people can tell exactly what woke it up.
+**Do:** pick one thing people use all the time, such as the toolbar, and make it distinctive. Hide the logo and check that a newcomer still knows how to use it.
 
-**Try** showing a state change and asking what the person now believes the system has done. If they mistake a connection for a completed task, make the actual outcome explicit. A reassuring face can overpromise.
+**Why:** people see that part far more often than the logo.
 
-### Anticipate a small problem before celebrating a big win
+**Skip if:** the new look makes the tool harder to recognize. Keep the familiar icons and shapes.
 
-**Source summary** Wen compared thoughtful design to a server replacing a dropped fork before the diner asks. She suggested focusing on frequent interactions and moments of anxiety. She offered advice without reporting a measured effect on FigJam. [Jenny Wen on FigJam and delight · 26:12](https://www.youtube.com/watch?v=kPQgWd0QCY0&t=1572s) · [Beyond confetti · 30:10](https://www.youtube.com/watch?v=kPQgWd0QCY0&t=1810s)
+**Example:** early FigJam looked like Figma with a different accent color. Close to launch, the team gave it a playful toolbar. They also found it hard to keep later additions consistent with it.
 
-**Remix’s take** A small sign that the system caught a mistake may mean more to someone than a celebration after everything goes well.
+**Source:** [Jenny Wen on FigJam · 12:47](https://www.youtube.com/watch?v=kPQgWd0QCY0&t=767s)
 
-**Try** finding a moment when people check twice or prepare a backup. Give them the reassurance or recovery they need there. If anticipation requires guessing their intent, make help easy to decline.
+### Let a character show connection status, then say what finished
 
-### Check who gets credit for a memorable campaign
+**Use when:** work happens out of sight, such as on another computer or in the background.
 
-**Source summary** After other designers copied the theater’s style, Scher changed its typography each season while keeping the logo. In her account, people could remember a hit play and forget which theater produced it. [Paula Scher · The Interval, The Public Theater and Topdog/Underdog](https://www.theintervalny.com/interviews/2017/10/the-woman-behind-the-images-paula-scher-on-creating-brand-identities-for-new-yorks-cultural-institutions/)
+**Do:** use a simple character change, such as asleep and awake, to show the connection. Say in words what is done.
 
-**Remix’s take** People might remember an ad well enough to describe it and still buy from the wrong business.
+**Why:** a character is easier to grasp than a technical message, but a happy face can make people think the task is finished.
 
-**Try** showing six campaign pieces together, then mixing a seventh into a set of competitors’ posts. Ask which came from the same business and what gave it away. Repeat with a different offer. Matching the same photograph says little about brand recognition.
+**Example:** an early character in Muse slept, then woke up when it connected to another computer. The warning about finished tasks is ours.
 
-### Find an identity in a familiar practice
+**Source:** [Alex Cornell on Muse · 14:18](https://www.youtube.com/watch?v=2SXW5PuvoiU&t=858s)
 
-**Source summary** Bierut sat in on editorial meetings and learned how attached staff were to their old offices. Signs for the new building drew on the newspaper’s photographic archive. [Michael Bierut · Fast Company, New York Times signs and the page-one meeting](https://www.fastcompany.com/3052076/michael-bierut-on-how-graphic-design-can-accomplish-close-to-anything)
+### Fix a small worry before adding confetti
 
-**Remix’s take** A habit that people inside a business take for granted may give customers something distinctive to recognize.
+**Use when:** you want a product to feel delightful.
 
-**Try** asking a potter to show how they sign a finished piece. With permission, try the maker’s mark on a campaign beside a generic handmade treatment. Check whether anyone recognizes it at phone size before making it a recurring signature.
+**Do:** find the moment when people double-check or keep a backup, and reassure them there. Make the help easy to dismiss.
+
+**Why:** people remember being helped when they were nervous. A celebration comes after the hard part is over.
+
+**Example:** Jenny Wen, who worked on FigJam, compares good design to a waiter replacing a dropped fork before the guest asks. This is advice. Wen reported no measured effect.
+
+**Source:** [Jenny Wen on FigJam and delight · 26:12](https://www.youtube.com/watch?v=kPQgWd0QCY0&t=1572s), [Beyond confetti · 30:10](https://www.youtube.com/watch?v=kPQgWd0QCY0&t=1810s)
+
+### Check that people remember the brand, not only the ad
+
+**Use when:** a campaign is memorable, or competitors copy your style.
+
+**Do:** show people one of your ads mixed in with competitors’ ads. Ask which business made it and how they can tell. Keep whatever gave it away in every ad.
+
+**Why:** people can remember an ad well and still buy from someone else.
+
+**Example:** Paula Scher found that people remembered a hit play and forgot that The Public Theater made it. When others copied the theater’s style, Scher changed the lettering every season and kept the logo.
+
+**Source:** [Paula Scher · The Interval, The Public Theater and Topdog/Underdog](https://www.theintervalny.com/interviews/2017/10/the-woman-behind-the-images-paula-scher-on-creating-brand-identities-for-new-yorks-cultural-institutions/)
+
+### Build the brand from something the staff already do
+
+**Use when:** a brand needs its own look and generic ideas aren’t working.
+
+**Do:** spend time with the people who do the work. Look for a habit, tool or archive that only they have, and use it in the design. Check that it can be recognized at phone size.
+
+**Why:** staff stop noticing their own habits, but customers may find them distinctive.
+
+**Skip if:** customers can’t tell what it is without an explanation.
+
+**Example:** Michael Bierut sat in on editorial meetings at The New York Times. The signs for its new building used the newspaper’s own photo archive.
+
+**Source:** [Michael Bierut · Fast Company, New York Times signs and the page-one meeting](https://www.fastcompany.com/3052076/michael-bierut-on-how-graphic-design-can-accomplish-close-to-anything)
 
 ## Library: control
 
-### Protect the author’s words
+### Keep people’s own notes visible next to the AI summary
 
-**Source summary** Stephenson describes how people looked for their own notes when Granola moved them aside to show an automatic summary. The team brought both views onto one sheet and kept a way back to the original. [Sam Stephenson on Granola · Dive Club transcript, 21:54](https://www.dive.club/deep-dives/sam-stephenson)
+**Use when:** AI rewrites or summarizes something a person wrote.
 
-**Remix’s take** People may need to check exactly which words they wrote before they trust a summary enough to share it.
+**Do:** show which words are theirs and which are the AI’s, in the same view. Keep the original one click away.
 
-**Try** asking someone to point to what they wrote and what the system inferred. If they cannot tell, show the distinction at the claim itself. Keep an untouched original when wording carries consequences.
+**Why:** people want to check what they wrote before they trust or share a summary.
 
-### Make memory intelligible without turning it into homework
+**Example:** Granola moved people’s notes aside to show its summary, and people went looking for them. The team put both on one page and kept a way back to the original.
 
-**Source summary** Yuan describes the upkeep a catalog of remembered details would require and the difficulty of knowing what Dot understood if its memory stayed hidden. Dot’s chronicles presented events and themes as a story. [Jason Yuan on Dot · 11:28](https://www.youtube.com/watch?v=heiQlxjQ7qs&t=688s)
+**Source:** [Sam Stephenson on Granola · Dive Club transcript, 21:54](https://www.dive.club/deep-dives/sam-stephenson)
 
-**Remix’s take** People may find it easier to spot a mistaken memory when they see it influence an actual decision.
+### Show what the AI remembers without making people manage a list
 
-**Try** showing what a remembered detail changes in a familiar situation. Plant a plausible mistake. Can someone spot and correct it? A convincing story can hide errors, especially when people need to inspect individual facts.
+**Use when:** an AI remembers details about people over time.
 
-### Put recent activity next to current status
+**Do:** show the memory in a form that is easy to read, and point it out when it changes an answer. Let people correct it there.
 
-**Source summary** Cornell initially separated past activity, present conversation and future work in Muse. He describes bringing recent activity into the status view so people checking on the agent could see what had just happened. [Alex Cornell on Muse · 06:45](https://www.youtube.com/watch?v=2SXW5PuvoiU&t=405s) · [Reconsidering status · 13:14](https://www.youtube.com/watch?v=2SXW5PuvoiU&t=794s)
+**Why:** hidden memory can’t be checked. A long list of facts turns into a chore.
 
-**Remix’s take** Someone returning to an agent’s work may need the last change to make sense of its current status.
+**Skip if:** a wrong detail could do harm. Then let people inspect each fact, because a smooth story can hide mistakes.
 
-**Try** starting with the moment someone returns after an absence. Can they decide whether to intervene? For a disputed action, offer a route to the full record.
+**Example:** Dot, an AI companion, showed what it remembered as chapters about a person’s life. Jason Yuan described the trouble with the other two ways: a hidden memory nobody can check, and a catalog that needs upkeep.
 
-### Vary the content while protecting learned movements
+**Source:** [Jason Yuan on Dot · 11:28](https://www.youtube.com/watch?v=heiQlxjQ7qs&t=688s)
 
-**Source summary** Cornell found that generating an entire feed gave the cards more visual coherence than generating them individually. [Alex Cornell on Muse · 38:57](https://www.youtube.com/watch?v=2SXW5PuvoiU&t=2337s) Yuan separately argued that moving familiar controls can cost people the benefit of knowing where to reach. [Jason Yuan on generative interfaces · 38:06](https://www.youtube.com/watch?v=heiQlxjQ7qs&t=2286s)
+### Show the last thing the AI did next to its status
 
-**Remix’s take** Taken together, these accounts suggest varying a collection while keeping familiar controls in predictable places.
+**Use when:** people leave an AI agent working and come back to check on it.
 
-**Try** varying an unfamiliar collection as a whole. Repeat the same frequent action across variations. If people have to hunt again, anchor that action in a predictable place.
+**Do:** put the most recent action beside the current status. Link to the full history.
 
-### Give people control over the effect they care about
+**Why:** “Working” doesn’t tell people whether to step in. The last action often does.
 
-**Source summary** Puckett found that adjusting three wave settings made a playful introduction feel like work. He linked the settings to a single control and kept color separate. [Josh Puckett on Interface Craft · 14:12](https://www.youtube.com/watch?v=wym3V9FycTk&t=852s) · [Refining the interaction · 19:49](https://www.youtube.com/watch?v=wym3V9FycTk&t=1189s)
+**Example:** Muse first kept past activity, chat and future work apart. The team then moved recent activity into the status view so people could see what had just happened.
 
-**Remix’s take** A single slider may work when people can recognize a result more easily than they can describe the settings that produce it.
+**Source:** [Alex Cornell on Muse · 06:45](https://www.youtube.com/watch?v=2SXW5PuvoiU&t=405s), [Reconsidering status · 13:14](https://www.youtube.com/watch?v=2SXW5PuvoiU&t=794s)
 
-**Try** letting a newcomer explore one meaningful range with immediate feedback. Ask them to reproduce a specific result. If precision is the job, separate controls may be worth the extra effort.
+### Let AI change the content, but keep buttons in the same place
+
+**Use when:** AI generates parts of the screen, such as a feed or cards.
+
+**Do:** vary the content freely. Keep the actions people repeat in one fixed place.
+
+**Why:** people learn where to reach. If a button moves, they have to look for it every time.
+
+**Example:** Jason Yuan, who worked on Dot, argues that moving familiar controls costs people that habit. For the content itself, the Muse team found that cards looked more consistent when AI generated the whole feed at once instead of one card at a time.
+
+**Source:** [Alex Cornell on Muse · 38:57](https://www.youtube.com/watch?v=2SXW5PuvoiU&t=2337s), [Jason Yuan on generative interfaces · 38:06](https://www.youtube.com/watch?v=heiQlxjQ7qs&t=2286s)
+
+### Replace several settings with one slider for the result
+
+**Use when:** people must adjust a few technical settings together to get one effect.
+
+**Do:** link those settings to a single slider that shows the result live.
+
+**Why:** people know the look they want when they see it. They often can’t name the settings behind it.
+
+**Skip if:** people need an exact result. Then keep the separate controls.
+
+**Example:** Josh Puckett let people adjust a wave graphic with three settings, and it felt like work. Puckett linked them to one control and kept color separate.
+
+**Source:** [Josh Puckett on Interface Craft · 14:12](https://www.youtube.com/watch?v=wym3V9FycTk&t=852s), [Refining the interaction · 19:49](https://www.youtube.com/watch?v=wym3V9FycTk&t=1189s)
 
 ## Library: feel
 
 These notes paraphrase published accounts. Timestamps refer to transcripts. We did not verify video playback.
 
-### Accept a reversal while motion is still underway
+### Let people close a panel while it is still opening
 
-**Source summary** Trivedi described reversing a panel while it opens. He explained how carrying its velocity into the new motion can avoid an abrupt change in direction. [Janum Trivedi · 25:37 and 30:11](https://www.dive.club/deep-dives/janum-trivedi)
+**Use when:** a panel, drawer or menu slides in and out.
 
-**Remix’s take** The moment someone changes their mind can reveal a delay that a full animation hides.
+**Do:** respond to a new tap or swipe right away, even halfway through the animation. Carry the current speed into the new direction. Check that keyboard focus follows too.
 
-**Try** opening, dismissing and reopening a panel mid-motion. Check that it settles where the last action asked and that focus follows. A smooth animation can still leave a control unreachable.
+**Why:** people change their minds quickly. Waiting for an animation to finish feels like the product isn’t listening.
 
-### Give a shortcut a visible counterpart
+**Example:** Janum Trivedi shows a panel reversing while it opens. Keeping its speed avoids a sudden jerk.
 
-**Source summary** Nelson discussed how easily someone can miss a swipe to dismiss. He keeps a visible route to the same result and prototypes unfamiliar gestures with realistic behavior early. [Gavin Nelson · 10:08 and 27:08](https://www.dive.club/deep-dives/gavin-nelson)
+**Source:** [Janum Trivedi · 25:37 and 30:11](https://www.dive.club/deep-dives/janum-trivedi)
 
-**Remix’s take** A shortcut can save time for a returning visitor even if a newcomer never discovers it.
+### Give every swipe a visible button too
 
-**Try** a visible action plus a swipe shortcut. Can newcomers finish without hints? Do returning users actually save effort? Remove the shortcut if unintended gestures outweigh the benefit.
+**Use when:** a gesture does something useful, such as swipe to dismiss.
 
-### Fake the rendering to feel the input
+**Do:** keep a visible button that does the same thing. Test the gesture early in a prototype that behaves like the real thing.
 
-**Source summary** Stephen rendered a crank in Blender and varied frame playback in Swift. He could tune acceleration quickly, though playback skipped frames near the end. [Ryan Stephen · 11:00–12:00](https://www.dive.club/deep-dives/ryan-stephen)
+**Why:** many people never discover a hidden gesture.
 
-**Remix’s take** Prepared frames can help a designer judge how a gesture feels before investing in a live rendering system.
+**Skip if:** people keep triggering the gesture by accident. Then remove the gesture and keep the button.
 
-**Try** a temporary speed control and prepared frames for a novel gesture. Test a slow drag and sudden reversal on the device. A recording of the happy path can hide input lag.
+**Example:** Gavin Nelson keeps a visible way to dismiss a screen because a swipe is easy to miss.
 
-### Put an expressive pause where people have time
+**Source:** [Gavin Nelson · 10:08 and 27:08](https://www.dive.club/deep-dives/gavin-nelson)
 
-**Source summary** Retro’s team used haptics to feel the pace of a slideshow. A ten-second introduction delayed signup. Conde recalled fewer starts and a smaller difference by the end, with limited follow-up. [Rafa Conde · 10:00–12:00 and 19:00–20:00](https://www.dive.club/deep-dives/rafa-conde)
+### Test how a gesture feels with pre-made images first
 
-**Remix’s take** Someone who has already tried the product may be more willing to pause for a moment of character.
+**Use when:** you want to try a new gesture that needs expensive graphics.
 
-**Try** placing one expressive moment after the first useful action. Offer a skip and check both completion and what people took from it. A delay alone cannot show that someone felt something.
+**Do:** make the frames ahead of time and play them as the finger moves. Try a slow drag and a sudden change of direction on a real device.
 
-### Make the tempting example usable
+**Why:** you can judge the feel before anyone builds live graphics.
 
-**Source summary** People tried to interact with Miro’s signup animations. Syuma recalled that removing them improved the flow. She also wondered whether a quieter preview might have worked. No effect size was given. [Kate Syuma · 22:00–24:00](https://www.dive.club/deep-dives/kate-syuma)
+**Skip if:** the question is about speed or lag in the final product. Pre-made frames can hide that.
 
-**Remix’s take** A tap on an illustration may be a good clue about where someone expects the real task to begin.
+**Example:** Ryan Stephen made images of a turning crank in Blender, a 3D tool, and played them at different speeds in an app. Tuning was quick, though some frames were skipped near the end.
 
-**Try** replacing an animated example with one real action. Watch where someone taps first. Compare with simply removing the preview to learn whether the action earns the space.
+**Source:** [Ryan Stephen · 11:00–12:00](https://www.dive.club/deep-dives/ryan-stephen)
 
-### Let people change the movement and keep the result
+### Put the slow, emotional moment after sign-up, not before
 
-**Source summary** The episode describes how Gohil uses the Xbox Adaptive Controller. A button under the table lets him accelerate with his knee. A switch on the table lets him steer with his hand. [Vivek Gohil and Chris Kujawski · Microsoft Stories episode 3, the driving setup](https://ukstories.microsoft.com/features/microsoft-stories-podcast-episode-3-xbox-adaptive-controller/)
+**Use when:** you want an intro film or animation to set a mood.
 
-**Remix’s take** Someone who can change a setting with an alternative input should also be able to undo the change with it.
+**Do:** let people do one useful thing first, then show it. Add a Skip button.
 
-**Try** making a studio dial adjustable by dragging, tapping a step button or pressing an arrow key. Reach the same setting and undo it each way. Test the alternatives with people who use them. One player’s setup can’t tell you which inputs other people will need.
+**Why:** before sign-up, people haven’t decided to stay. A delay gives them a reason to leave.
+
+**Example:** Retro showed a ten-second intro before sign-up. Rafa Conde recalled that fewer people started and that the gap was smaller by the end. The team did little follow-up, so treat the numbers as rough.
+
+**Source:** [Rafa Conde · 10:00–12:00 and 19:00–20:00](https://www.dive.club/deep-dives/rafa-conde)
+
+### Don’t show an animation that looks like a button
+
+**Use when:** a sign-up page shows a moving preview of the product.
+
+**Do:** make the preview work, or replace it with something still. Watch where people tap first.
+
+**Why:** people tap what looks alive. If nothing happens, they get stuck.
+
+**Example:** people tried to use the animations on Miro’s sign-up pages. Kate Syuma recalled that removing them helped, but gave no numbers and wondered whether a quieter preview would have worked too.
+
+**Source:** [Kate Syuma · 22:00–24:00](https://www.dive.club/deep-dives/kate-syuma)
+
+### Offer more than one way to move the same control
+
+**Use when:** a control needs a precise movement, such as dragging a dial.
+
+**Do:** let people also tap a step button or press an arrow key to reach the same value. Make sure each way can undo it too. Test with people who need the alternatives.
+
+**Why:** not everyone can drag, but everyone needs the same result.
+
+**Example:** Vivek Gohil plays driving games with the Xbox Adaptive Controller, accelerating with a knee button and steering with a hand switch. That is one player’s setup, so other people will need other inputs.
+
+**Source:** [Vivek Gohil and Chris Kujawski · Microsoft Stories episode 3, the driving setup](https://ukstories.microsoft.com/features/microsoft-stories-podcast-episode-3-xbox-adaptive-controller/)
 
 ## Library: first-test
 
-### Find the moment a broad promise falls apart
+### Ask users about yesterday, not about their habits
 
-**Source summary** Stephenson recalls that Granola’s founders considered organizing a person’s entire knowledge base. Asking people to walk through yesterday’s calendar exposed a trade-off in meetings. People who transcribed could lose track of the discussion. People who wrote very little sometimes struggled to use those notes later. [Sam Stephenson on Granola · Dive Club transcript, 00:00](https://www.dive.club/deep-dives/sam-stephenson)
+**Use when:** an idea is broad, such as “organize everything you know”, and you need a starting point.
 
-**Remix’s take** A calendar can help someone recall exactly when taking a useful note got in the way of listening.
+**Do:** go through someone’s real calendar or files from yesterday. Ask where they had to give up one thing to get another. Then ask about the last time it went badly.
 
-**Try** walking through the last real occurrence with something the person used. Ask where they had to choose between two things they cared about. A routine day can hide rare, expensive failures. Ask for the last exception too.
+**Why:** people describe habits vaguely. A real day shows where the problem is.
 
-### Resolve the decision that makes other questions easier
+**Example:** Granola’s founders first thought about organizing everything a person knows. Going through yesterday’s calendar showed that people who typed everything lost track of the meeting, and people who wrote little couldn’t use their notes later.
 
-**Source summary** Wen laid out open questions at different scales. How closely should FigJam resemble Figma? How should text editing work? She looked for the few decisions that would settle many others and explored extremes to understand the consequences. [Jenny Wen on FigJam · 15:02](https://www.youtube.com/watch?v=kPQgWd0QCY0&t=902s)
+**Source:** [Sam Stephenson on Granola · Dive Club transcript, 00:00](https://www.dive.club/deep-dives/sam-stephenson)
 
-**Remix’s take** A question deserves an early prototype when changing its answer would change several other decisions.
+### Answer the question that settles the others first
 
-**Try** showing the same task under two opposing assumptions. See which downstream choices actually change. If the answers stay the same, move on. The big strategic question can wait.
+**Use when:** a new project has a long list of open questions.
 
-### Give an intriguing interaction a chance to find its job
+**Do:** write them all down. Find the one whose answer changes most of the others, and prototype two opposite answers to it.
 
-**Source summary** Yuan described exploring folding windows in MercuryOS. In Dot, a related pinch gesture let someone move from individual messages to chapters of their life. [Jason Yuan on Dot · 23:55](https://www.youtube.com/watch?v=heiQlxjQ7qs&t=1435s)
+**Why:** settling that one saves you from redesigning the small things later.
 
-**Remix’s take** A gesture becomes useful when the new view answers a question the old one leaves open.
+**Skip if:** both answers lead to the same design. Then move on.
 
-**Try** taking a movement that feels good and asking what useful change of perspective it could express. Sketch the end state first. If it adds no understanding, keep the motion as an experiment. If it matters, give people a visible way to reach it.
+**Example:** the FigJam team listed questions from “how much should this look like Figma?” to “how does text editing work?” They looked for the few that would settle many others, and tried extremes.
 
-### Make one risky behavior real
+**Source:** [Jenny Wen on FigJam · 15:02](https://www.youtube.com/watch?v=kPQgWd0QCY0&t=902s)
 
-**Source summary** Cornell kept a working native prototype alongside the app. When he doubted whether the tab bar could change without restarting, he tried it there and got an answer in about fifteen minutes. [Alex Cornell on Muse · 41:00](https://www.youtube.com/watch?v=2SXW5PuvoiU&t=2460s) · [How he worked · 54:54](https://www.youtube.com/watch?v=2SXW5PuvoiU&t=3294s)
+### Let people pinch to zoom out from messages to the big picture
 
-**Remix’s take** The smallest useful prototype may be the one that settles a single technical doubt.
+**Use when:** people build up a long history of small items, such as messages, notes or photos.
 
-**Try** isolating the one behavior that depends on the device. A mockup can conceal a platform limit. A successful technical test still leaves open whether people can find the behavior or understand what changed.
+**Do:** let a pinch move from single items to a summary, such as chapters or months. Offer a button that does the same.
 
-### Build a way to explore variations quickly
+**Why:** a long list can’t answer “what has been going on?” An overview can.
 
-**Source summary** Puckett wanted many related wave graphics. Instead of drawing each one, he made a small tool for manipulating the underlying parameters and used it to discover promising patterns. [Josh Puckett on Interface Craft · 09:02](https://www.youtube.com/watch?v=wym3V9FycTk&t=542s)
+**Skip if:** the overview tells people nothing the list didn’t.
 
-**Remix’s take** Making variations cheap helps once the designer knows which qualities are worth varying.
+**Example:** in Dot, an AI companion, a pinch moves from single messages to chapters of a person’s life. The idea grew out of an earlier experiment with folding windows.
 
-**Try** making one adjustable example when the alternatives differ along the same dimensions. Keep the controls for yourself at first. If the alternatives solve different problems, a shared tool will likely narrow the search too soon.
+**Source:** [Jason Yuan on Dot · 23:55](https://www.youtube.com/watch?v=heiQlxjQ7qs&t=1435s)
 
-### Separate the first skill from the next one
+### Build only the part you doubt is possible
 
-**Source summary** McFarland describes stripping down a bike for his young son. The lighter bike let a child work on balancing before learning to pedal. [Ryan McFarland · FounderAT, the first Strider and the question about the breakthrough](https://www.founderat.com/ryan-mcfarland/)
+**Use when:** a design depends on something the phone or browser may not allow.
 
-**Remix’s take** Recognizing a good draft and knowing how to adjust it may be two skills a reviewer can learn separately.
+**Do:** build that one behavior by itself on a real device. Leave everything else as a mockup.
 
-**Try** letting a new reviewer compare two real drafts and keep a detail before touching any settings. Then see if they can make the same choice on a fresh draft. The founder’s story leaves open whether a reviewer who already knows what to change would prefer direct controls.
+**Why:** a mockup can’t show a platform limit. A tiny real test can, sometimes in minutes.
 
-### Show people their result before asking them to sign up
+**Example:** Alex Cornell wasn’t sure the tab bar in Muse could change without restarting the app. A test in a small working prototype gave the answer in about fifteen minutes. It doesn’t show whether people will understand the change.
 
-**Source summary** Schwaibold and Epstein reviewed a site that makes a game from a prompt. They looked at the sample games first and missed the prompt box. When they submitted a prompt, the site asked them to sign in before showing anything. Schwaibold said nobody will do that without seeing the game, and that the company has to spend enough credits to let a visitor try once or twice. Epstein proposed asking for an account when someone wants to save or share. [Aaron Epstein · 41:38](https://www.youtube.com/watch?v=eojywvxqoLc&t=2498s) [Marvin Schwaibold · 42:24](https://www.youtube.com/watch?v=eojywvxqoLc&t=2544s) [Marvin Schwaibold · 42:45](https://www.youtube.com/watch?v=eojywvxqoLc&t=2565s) [Aaron Epstein · 43:42](https://www.youtube.com/watch?v=eojywvxqoLc&t=2622s)
+**Source:** [Alex Cornell on Muse · 41:00](https://www.youtube.com/watch?v=2SXW5PuvoiU&t=2460s), [How he worked · 54:54](https://www.youtube.com/watch?v=2SXW5PuvoiU&t=3294s)
 
-**Remix’s take** A sign-up wall in front of the first result asks for trust before the product has earned any. Moving the wall to the moment someone wants to keep the result puts the request after the proof. This was a critique of one site. Neither reviewer saw its sign-up numbers.
+### Build a small tool when you need many versions of one graphic
 
-**Try** letting a first-time visitor finish one real result with no account. Ask for the account when they save, share or return. Compare how many reach a result and how many sign up. Count what each free result costs you.
+**Use when:** you need many versions that differ in the same few ways, such as size, curve and color.
+
+**Do:** make one adjustable version with sliders for those things. Use it to find the good ones.
+
+**Why:** moving a slider is faster than drawing each version, and you find ones you wouldn’t have drawn.
+
+**Skip if:** the versions are different ideas. A tool would lock you into one of them too early.
+
+**Example:** Josh Puckett needed many related wave graphics, so they built a small tool to adjust the wave and picked the best results.
+
+**Source:** [Josh Puckett on Interface Craft · 09:02](https://www.youtube.com/watch?v=wym3V9FycTk&t=542s)
+
+### Teach one skill at a time
+
+**Use when:** beginners have to learn two things at once to use a product.
+
+**Do:** remove the second skill from the first try. For example, let a new user choose between two finished drafts before showing any settings.
+
+**Why:** people get one thing right sooner and then have less left to learn.
+
+**Skip if:** people already have the first skill. Give them the full controls.
+
+**Example:** Ryan McFarland stripped parts off a bike for a young son. The lighter bike let a child work on balance before learning to pedal. Using this for software is our idea.
+
+**Source:** [Ryan McFarland · FounderAT, the first Strider and the question about the breakthrough](https://www.founderat.com/ryan-mcfarland/)
+
+### Don’t ask for sign-up before showing a result
+
+**Use when:** a new visitor can try the product.
+
+**Do:** let them finish one real result, then ask for an account when they save or share.
+
+**Why:** people don’t trust the product yet. Seeing the result gives them a reason to sign up.
+
+**Skip if:** each free result costs too much.
+
+**Example:** two designers reviewed an AI game maker that asked for sign-in before showing the game. That is their opinion. They had no sign-up data.
+
+**Source:** [Aaron Epstein · 41:38](https://www.youtube.com/watch?v=eojywvxqoLc&t=2498s), [Marvin Schwaibold · 42:24](https://www.youtube.com/watch?v=eojywvxqoLc&t=2544s), [42:45](https://www.youtube.com/watch?v=eojywvxqoLc&t=2565s), [Aaron Epstein · 43:42](https://www.youtube.com/watch?v=eojywvxqoLc&t=2622s)
 
 ## Library: revision
 
 These notes paraphrase published accounts. Timestamps refer to transcripts. We did not verify video playback.
 
-### Change the part that is wrong
+### Let people change one part of an AI answer and keep the rest
 
-**Source summary** The interviewer wanted to swap one missing ingredient without rereading the whole recipe. Friedman proposed exposing parts of an answer as separate controls. They were exploring an idea. [Vitaly Friedman · 34:43 and 35:00](https://www.dive.club/deep-dives/vitaly-friedman)
+**Use when:** most of an AI answer is right and one detail is wrong.
 
-**Remix’s take** Someone may be happy with most of a draft and hesitate to ask for a correction if it puts the rest at risk.
+**Do:** make each part editable on its own, such as one ingredient or one photo. Flag other parts the change affects.
 
-**Try** letting someone keep the photo and replace only the line that feels off. Check any connected claims too. A substitution in a recipe can also change the cooking time.
+**Why:** if fixing one thing rewrites everything, people have to check it all again.
 
-### Test a new preference against an old success
+**Example:** Vitaly Friedman and an interviewer discussed swapping one missing ingredient without rereading the whole recipe. It was an idea, not a finished product. A swap can also change the cooking time, which is why related parts need a flag.
 
-**Source summary** Connolly described customers changing Fin’s instructions and inadvertently reducing resolution rates. Intercom built a way to find gaps, teach a response, test it and deploy it. Some controls still needed help. [Emmet Connolly · 06:00–08:00 and 09:24](https://www.dive.club/deep-dives/emmet-connolly)
+**Source:** [Vitaly Friedman · 34:43 and 35:00](https://www.dive.club/deep-dives/vitaly-friedman)
 
-**Remix’s take** A preference that fixes one awkward reply can make a previously good reply worse.
+### Test a new AI instruction on an answer that was already good
 
-**Try** the new instruction on one problem case and one old success. If “skip jokes” improves an apology and flattens a birthday note, narrow the instruction before reusing it.
+**Use when:** someone changes the instructions of an AI assistant to fix one bad reply.
 
-### Say which decision a review will settle
+**Do:** run the new instruction on the bad reply and on a good one from before. If the good one gets worse, make the instruction narrower.
 
-**Source summary** Scott described asking reviewers for different kinds of help depending on whether he needed to identify risks, break a tie or secure approval. [Ryan Scott · 03:39–06:14](https://www.dive.club/deep-dives/ryan-scott)
+**Why:** “no jokes” fixes an apology and can ruin a birthday message.
 
-**Remix’s take** Approving one post gives the team little reason to assume the owner wants every future post to look like it.
+**Example:** customers of Fin, Intercom’s support AI, changed its instructions and by accident it solved fewer cases. Intercom added a step to test changes before they go live.
 
-**Try** separating “use this photo today” from “try this style next time.” Ask the reviewer what their choice will do. A review habit alone tells us little about how stable someone’s preferences are.
+**Source:** [Emmet Connolly · 06:00–08:00 and 09:24](https://www.dive.club/deep-dives/emmet-connolly)
 
-### Give a collaborator room to challenge the fix
+### Tell reviewers what kind of help you need
 
-**Source summary** At Amie, Müller and his engineering partner agreed on a rough layout. The engineer built independently and could challenge individual points of critique. This depended on trust and repeated exchanges. [Dennis Müller · 23:43](https://www.dive.club/deep-dives/dennis-muller)
+**Use when:** you are about to ask people for feedback on a design.
 
-**Remix’s take** A proposed fix can be a useful clue about the problem even when another fix would work better.
+**Do:** say whether you want them to find risks, choose between two options or approve it. Also say how far the answer goes, such as “this photo today” or “this style from now on”.
 
-**Try** treating one critique as a symptom. If “make the button bigger” means people miss it, compare a larger target with a better location. Drop the extra version if both have the same effect.
+**Why:** without that, people comment on everything and you can misread a small yes as a big one.
 
-### Show how one decision travels
+**Example:** Ryan Scott asks reviewers for different help depending on whether the goal is to find risks, break a tie or get approval.
 
-**Source summary** Wang showed leadership how proposed layouts for Twitter threads would affect other parts of the product, including direct messages. The account leaves the specific issue open. [Yuan Wang · 27:42–29:08](https://www.dive.club/deep-dives/yuan-wang)
+**Source:** [Ryan Scott · 03:39–06:14](https://www.dive.club/deep-dives/ryan-scott)
 
-**Remix’s take** Showing the same decision in a second setting can expose a cost that stays hidden in the first.
+### Ask what problem the feedback is trying to solve
 
-**Try** opening the same editing controls beside a poster on desktop and below it on a phone. Can the person still see the part that changes while dragging? Keep the user’s goal the same.
+**Use when:** feedback arrives as a solution, such as “make the button bigger”.
 
-### Preserve the first reaction before the group weighs in
+**Do:** ask what went wrong. Try the suggested fix next to another one that solves the same problem, such as moving the button.
 
-**Source summary** Loftus explains how another witness’s account or an interviewer’s suggestion can alter a person’s later recollection of an event. [Elizabeth Loftus · APA, Speaking of Psychology, question about witness discussions](https://www.apa.org/news/podcasts/speaking-of-psychology/memory-manipulated)
+**Why:** the person noticed something real, but their fix may not be the best one.
 
-**Remix’s take** Capturing individual reactions before a group discussion gives the team a record of what each person noticed independently.
+**Example:** at Amie, designer Dennis Müller and an engineer agreed on a rough layout. The engineer then built it and could argue with single points of feedback. It worked because they trusted each other and talked often.
 
-**Try** letting each founder mark one detail they would keep before anyone sees the others’ picks. Preserve those first reactions alongside the discussion. The research concerns memory. It cannot tell us whether the group ultimately makes a better design decision.
+**Source:** [Dennis Müller · 23:43](https://www.dive.club/deep-dives/dennis-muller)
 
-### Give people something back after a failure
+### Show a design change everywhere it will appear before approving it
 
-**Source summary** Meyer describes staff noticing a problem, owning it, apologizing, fixing it and offering something extra to the guest. [Danny Meyer · Inc. interview with Scott Gerber, answers at 00:31 and 01:16](https://www.inc.com/scott-gerber/danny-meyer-five-step-plan-for-fixing-mistakes.html)
+**Use when:** a change to one screen also affects other screens or sizes.
 
-**Remix’s take** When an upload fails, preserving the work someone already did may be the most valuable way to make amends.
+**Do:** put the change side by side in each place, such as desktop, phone and messages. Check the same task in each.
 
-**Try** restoring the image order, crops and captions when one upload fails. Let the customer replace just that image. If a publication request timed out, check whether it succeeded before offering another send. A duplicate post would make the recovery worse.
+**Why:** a change can look good on one screen and break another.
 
-### Put the hidden values on dials
+**Example:** Yuan Wang showed Twitter’s leaders how new thread layouts would affect other parts of the product, including direct messages.
 
-**Source summary** Schwaibold rebuilt a field of grass as a shader with an agent. A colleague suggested looking at blade length. The agent reported about 217,000 blades that barely differed, so they added a control panel instead of discussing it in chat. The exposed controls also showed that his terrain map had been wrong since several prompts earlier. On a carousel that took 91 prompts, a panel let him tune how hard a fast drag pushes its neighbors. He said he knows when it feels off, and chat alone could not get him there. [Marvin Schwaibold · 24:17](https://www.youtube.com/watch?v=eojywvxqoLc&t=1457s) [Marvin Schwaibold · 24:46](https://www.youtube.com/watch?v=eojywvxqoLc&t=1486s) [Marvin Schwaibold · 27:36](https://www.youtube.com/watch?v=eojywvxqoLc&t=1656s) [Marvin Schwaibold · 27:58](https://www.youtube.com/watch?v=eojywvxqoLc&t=1678s)
+**Source:** [Yuan Wang · 27:42–29:08](https://www.dive.club/deep-dives/yuan-wang)
 
-**Remix’s take** When a correction is a matter of feel, asking for it in words is slow and hides earlier mistakes. Controls let the person who can judge the result make the change directly. They also show which earlier assumption is still in the build.
+### Write down everyone’s opinion before the group talks
 
-**Try** naming the two or three values you keep asking an AI to nudge. Expose them as sliders in the prototype. Check whether you reach a result you accept in fewer rounds, and whether a slider reveals a setting you never chose. Remove the panel before you ship.
+**Use when:** several people will review a design together.
+
+**Do:** have each person write what they would keep and what bothers them, alone. Then discuss. Keep the first answers.
+
+**Why:** once someone speaks, others start to remember and see things their way.
+
+**Example:** Elizabeth Loftus studies memory and explains that hearing another witness can change what a person remembers. That research is about memory. It doesn’t prove that design decisions get better.
+
+**Source:** [Elizabeth Loftus · APA, Speaking of Psychology, question about witness discussions](https://www.apa.org/news/podcasts/speaking-of-psychology/memory-manipulated)
+
+### After a failure, fix it and save the work people already did
+
+**Use when:** something breaks in the middle of a task, such as an upload or a payment.
+
+**Do:** say what went wrong, keep everything the person already did and let them redo only the broken part. Consider a small extra, such as a credit. Before offering “send again”, check that it didn’t already go through.
+
+**Why:** losing work can hurt more than the error itself. A good repair can win back trust.
+
+**Example:** Danny Meyer’s restaurant staff notice a mistake, admit it, apologize, fix it and give the guest something extra. In software, saved work is the first thing to give back. That link is our idea.
+
+**Source:** [Danny Meyer · Inc. interview with Scott Gerber, answers at 00:31 and 01:16](https://www.inc.com/scott-gerber/danny-meyer-five-step-plan-for-fixing-mistakes.html)
+
+### Use sliders when you keep asking AI for “a bit more”
+
+**Use when:** you are fixing how something feels, such as speed or spacing, and chat isn’t getting there.
+
+**Do:** ask the AI to add sliders for the two or three values you keep changing. Adjust them yourself. Remove the sliders before launch.
+
+**Why:** you can feel when it is right but can’t say it in numbers. Sliders also reveal wrong settings nobody mentioned.
+
+**Example:** Marvin Schwaibold took 91 prompts on a carousel and used sliders to tune how a fast drag pushes its neighbors. On a field of grass, the sliders showed that a map had been wrong for several prompts.
+
+**Source:** [Marvin Schwaibold · 24:17](https://www.youtube.com/watch?v=eojywvxqoLc&t=1457s), [24:46](https://www.youtube.com/watch?v=eojywvxqoLc&t=1486s), [27:36](https://www.youtube.com/watch?v=eojywvxqoLc&t=1656s), [27:58](https://www.youtube.com/watch?v=eojywvxqoLc&t=1678s)
 
 ## Library: systems
 
 These notes paraphrase published accounts. Timestamps refer to transcripts. We did not verify video playback.
 
-### Start with familiar parts and leave the distinctive decision open
+### Make the most important choice easy to change in a generated page
 
-**Source summary** Van Dijk described the customization that Framer sections still needed after assembly. He discussed a proposed generator that would choose sections and draft their style, words and imagery. The interview gives no measured time savings. [Jorn van Dijk · 22:20–24:00](https://www.dive.club/deep-dives/jorn-van-dijk)
+**Use when:** a tool or AI builds a page from standard sections.
 
-**Remix’s take** An assembled draft saves little work if changing its most important choice means rebuilding everything around it.
+**Do:** let it assemble the common parts. Make the one choice that sets the page apart, such as the main image, easy to change without rebuilding the rest.
 
-**Try** an assembled first pass with one choice that changes the whole result. Count what the designer must redo to make that change.
+**Why:** a quick first draft saves nothing if you have to redo it to make it yours.
 
-### Carry behavior through visual changes
+**Example:** Framer’s ready-made sections still needed a lot of customizing. Jorn van Dijk described an idea for a generator that would pick sections and draft the style, words and images. The interview gives no measured time savings.
 
-**Source summary** Schirano discussed the need for guidance on motion timing and contrast in a design system used by MagicPath. [Pietro Schirano · 46:27–48:00](https://www.dive.club/deep-dives/pietro-schirano)
+**Source:** [Jorn van Dijk · 22:20–24:00](https://www.dive.club/deep-dives/jorn-van-dijk)
 
-**Remix’s take** Two panels can look identical in a screenshot and behave differently when someone dismisses them.
+### Write rules for motion and contrast, not only for colors
 
-**Try** changing a theme while preserving the panel’s exit behavior and focus return. Check both by interrupting it. A static comparison misses changes to the way the product works.
+**Use when:** people or AI build screens from your design system.
 
-### Automate the repeatable adaptation
+**Do:** add rules for how fast things move, how much contrast text needs and what happens when a panel closes. After a restyle, use the component as well as looking at it.
 
-**Source summary** Evil Rabbit described how repeated resizing held up work at Vercel. Once the billboard grid settled, a tool adapted graphics to different placements. Designers took on the work of maintaining it. [Evil Rabbit · 26:52–30:00](https://www.dive.club/deep-dives/evil-rabbit)
+**Why:** two panels can look the same in a screenshot and behave differently.
 
-**Remix’s take** Once the layout is predictable, the cost of handling exceptions may determine whether automation pays off.
+**Example:** Pietro Schirano, talking about a design system used by the AI design tool MagicPath, said it needs guidance on motion timing and contrast. The rule about closing panels is our addition.
 
-**Try** the widest and narrowest formats first. If both retain the hierarchy, automate the middle. Track ongoing fixes. Frequent art direction at each size can erase the time saved.
+**Source:** [Pietro Schirano · 46:27–48:00](https://www.dive.club/deep-dives/pietro-schirano)
 
-### Expose the exception people keep needing
+### Automate resizing only after the layout is settled
 
-**Source summary** For smaller teams Hellmuth recommended a simple collection of numbers named by use. Recurring choices such as icon sizes could justify their own controls. Larger teams have different coordination costs. [Molly Hellmuth · 11:28–14:51](https://www.dive.club/deep-dives/molly-hellmuth)
+**Use when:** a team makes the same graphic in many sizes.
 
-**Remix’s take** The part people repeatedly change back is a good candidate for its own control.
+**Do:** design the widest and narrowest sizes by hand. If both work, let a tool make the sizes in between. Track how often someone has to fix its output.
 
-**Try** coupling several style changes and watching which one people repeatedly undo. Let them pin that part. One unusual request is weak evidence for a permanent control.
+**Why:** resizing by hand is slow, but automating an unsettled layout creates constant fixes.
 
-### Let comprehension decide how short to go
+**Skip if:** each size needs its own art direction.
 
-**Source summary** Dill first preferred a short Stripe headline because it scanned quickly. Her team pointed out that the broad label could leave readers guessing what Stripe offered. They chose a fuller sentence. Dill described a judgment call. [Katie Dill · 05:00–06:00](https://www.dive.club/deep-dives/katie-dill)
+**Example:** at Vercel, resizing slowed the team down. Once the billboard layout was settled, a tool adapted graphics to each placement. Designers then had to maintain the tool.
 
-**Remix’s take** A few extra words may save a visitor the effort of working out what the company sells.
+**Source:** [Evil Rabbit · 26:52–30:00](https://www.dive.club/deep-dives/evil-rabbit)
 
-**Try** two lengths with first-time visitors. After a glance, ask what they could actually do here. Your audience may understand the shorter version.
+### If people keep overriding a setting, make it an option
 
-### Try the content before choosing the component
+**Use when:** designers keep changing the same detail of a shared component.
 
-**Source summary** Mall starts workshops by asking people to put the actual content in a browser. With the words in place, the team can use its component library to try several ways of presenting the same information. [Dan Mall · Larry Swanson interview, plain text in a browser](https://ellessmedia.com/dpi/dan-mall/)
+**Do:** count which detail they change back most often. Give that one its own setting.
 
-**Remix’s take** Real content can reveal which differences between items people need to compare.
+**Why:** repeated overrides show that the default doesn’t fit real work.
 
-**Try** showing the same six campaign decisions as cards and as a table. Ask someone which campaign needs attention and why. Repeat with a long explanation. A layout that wins with six short labels may bury the one exception that matters.
+**Skip if:** only one person asked. That isn’t enough for a permanent option.
 
-### Share the behavior across platforms
+**Example:** Molly Hellmuth advises small teams to keep a simple set of sizes named by use, and to add a separate setting for choices that keep coming back, such as icon size. Large teams have different needs.
 
-**Source summary** Curtis describes a team that might rebuild a button to avoid importing a whole stylesheet. He explains how a shared design specification can support separate implementations. [Nathan Curtis · SpoolCast, the cost of importing one button](https://archive.uie.com/brainsparks/2015/09/09/nathan-curtis-building-scalable-design-systems-and-style-guides/)
+**Source:** [Molly Hellmuth · 11:28–14:51](https://www.dive.club/deep-dives/molly-hellmuth)
 
-**Remix’s take** Two platforms can share a promise about what happens after approval while using different controls.
+### Use a longer headline if the short one leaves people guessing
 
-**Try** giving web and mobile teams a common promise for approval. One press schedules the campaign once, and both views show the result. Let each team choose its control. Interrupt the connection on both devices. A common label can hide different retry behavior.
+**Use when:** you are choosing between a short, broad headline and a longer, specific one.
 
-### Build the part others cannot finish themselves
+**Do:** show each to new visitors for a few seconds. Ask what they could do here. Pick the shortest one they get right.
 
-**Source summary** Aravena saw families enlarging small homes after moving in. His team designed a structure that could accommodate the larger home and spent the initial budget on work families would struggle to do themselves. [Alejandro Aravena · Alain Elkann interview, the housing subsidy and the frame](https://www.alainelkanninterviews.com/alejandro-aravena/)
+**Why:** a few extra words cost less than a visitor who doesn’t know what you sell.
 
-**Remix’s take** A shared component should handle the parts that individual teams would find hardest to get right on their own.
+**Skip if:** your visitors already know the product.
 
-**Try** building focus management, keyboard dismissal and focus return into a shared dialog. Leave teams room to write the decision in their own words. Give a new team a real task. If they must write custom code for an accessible title, the system left them the wrong work.
+**Example:** Katie Dill first liked a short Stripe headline. The team pointed out that it didn’t say what Stripe does, so they used a full sentence. It was a judgment call, not a test result.
+
+**Source:** [Katie Dill · 05:00–06:00](https://www.dive.club/deep-dives/katie-dill)
+
+### Write the real content before choosing cards or a table
+
+**Use when:** you are deciding how to lay out information.
+
+**Do:** put the real words on a plain page first. Then try the same content as cards, a table and a list. Include one very long item.
+
+**Why:** the content shows what people need to compare. A layout that works with short labels can hide the item that matters.
+
+**Example:** Dan Mall starts workshops by asking people to put the actual content in a browser. Then the team tries different components with it.
+
+**Source:** [Dan Mall · Larry Swanson interview, plain text in a browser](https://ellessmedia.com/dpi/dan-mall/)
+
+### Agree on what a button does and let each platform build its own
+
+**Use when:** web and mobile teams need the same feature but can’t share code.
+
+**Do:** write down what must happen, such as “one tap schedules it once, and both apps show it”. Let each team build its own button. Test both with a bad connection.
+
+**Why:** people expect the same result on every device. The buttons themselves can look different.
+
+**Example:** Nathan Curtis describes a team that would rebuild a button to avoid loading a whole stylesheet. A shared written specification lets separate versions stay consistent.
+
+**Source:** [Nathan Curtis · SpoolCast, the cost of importing one button](https://archive.uie.com/brainsparks/2015/09/09/nathan-curtis-building-scalable-design-systems-and-style-guides/)
+
+### Put the hard parts in the shared component
+
+**Use when:** you are deciding what a design system component should handle.
+
+**Do:** build in what teams usually get wrong, such as keyboard support in a dialog. Leave the easy parts, such as the wording, to them.
+
+**Why:** teams can write their own text. Few will get accessibility right alone.
+
+**Example:** architect Alejandro Aravena saw families enlarge small homes after moving in. With a small budget, the team built the parts families would struggle to build and left room for them to add the rest. Using this for components is our idea.
+
+**Source:** [Alejandro Aravena · Alain Elkann interview, the housing subsidy and the frame](https://www.alainelkanninterviews.com/alejandro-aravena/)
 
 ## Library: unexpected
 
 These notes paraphrase published accounts. Timestamps refer to transcripts. We did not verify video playback.
 
-### Break one of your own taste preferences
+### Try one version in a style you don’t like
 
-**Source summary** Allen liked spare monochrome graphics. While playing with Blender with his kids, he made a colorful monster skin with eyes and a tongue. His children preferred that version. [Andy Allen · 20:55](https://www.dive.club/deep-dives/andy-allen)
+**Use when:** all your options look like your usual style.
 
-**Remix’s take** A designer’s favorite visual style can narrow the options before anyone else gets a say.
+**Do:** make one version you would normally reject on taste. Keep the task the same. Show it to the people who will use it.
 
-**Try** one version you would normally reject on taste alone. Keep the task intact. Check whether the people who will use it prefer it and can still read it. One family’s preference may be different from your audience’s.
+**Why:** your taste removes options before anyone else sees them.
 
-### Keep the rough part that belongs to someone
+**Example:** Andy Allen likes simple black-and-white graphics. While playing in a 3D tool with their kids, Allen made a colorful monster skin with eyes and a tongue, and the kids preferred it. That is one family, so check with your own audience.
 
-**Source summary** One storytelling prototype layered stock images as children narrated. The characters felt lifeless. In a separate demonstration, a research team animated children’s own drawings. [Maheen Sohail · 09:26–12:59](https://www.dive.club/deep-dives/maheen-sohail)
+**Source:** [Andy Allen · 20:55](https://www.dive.club/deep-dives/andy-allen)
 
-**Remix’s take** A rough drawing may contain the exact detail that makes a child recognize the character as their own.
+### Keep a person’s own sketch when AI improves it
 
-**Try** bringing a sketch to life by changing only its behavior. Ask the creator which mark they recognize. If their contribution has disappeared, a more polished result may have cost them authorship.
+**Use when:** AI turns someone’s rough sketch or draft into something polished.
 
-### Take the obvious route to growth away
+**Do:** keep their lines and add only movement or sound. Ask them which part they recognize as theirs.
 
-**Source summary** Soleio imagined what Facebook would do if signups stopped. That put changes for existing members, including the Like button and a more unified News Feed, back into focus. [Soleio · 20:51](https://www.dive.club/deep-dives/soleio)
+**Why:** if their marks are gone, it stops being their work, even if it looks better.
 
-**Remix’s take** Removing signups from the brief can redirect the team toward unfinished work for existing customers.
+**Skip if:** they asked for a finished look and don’t mind losing the original.
 
-**Try** asking what would make tomorrow better for someone who already uses the product if nobody new could join. Check whether they finish something valuable. Activity alone can reward busywork.
+**Example:** one storytelling prototype used stock images while children talked, and the characters felt lifeless. In a separate demonstration, a research team animated the children’s own drawings.
 
-### Protect the unexpected follow-up
+**Source:** [Maheen Sohail · 09:26–12:59](https://www.dive.club/deep-dives/maheen-sohail)
 
-**Source summary** Segal described how a packed half-hour interview leaves little room for a surprising answer. He pilots the guide and sometimes divides topics across groups. [Noam Segal · 21:12](https://www.dive.club/deep-dives/noam-segal)
+### Ask what you would build if nobody new could sign up
 
-**Remix’s take** An interview plan leaves room for discovery only if the interviewer has time to pursue an unexpected answer.
+**Use when:** every idea on the list is about getting more new users.
 
-**Try** dropping a question whose answer would leave the design unchanged. Use the time to ask about the last exception. Keep key questions shared across groups if the comparison matters.
+**Do:** imagine sign-ups stopped today. List what would make tomorrow better for people who already use it. Check that they get something done, not only that they click more.
 
-### Separate the wild idea from the reason it won
+**Why:** it moves attention to problems current users still have.
 
-**Source summary** Madrick explored many modal designs and put working variants into one prototype. Of the three versions released, the conventional one converted best. It also had a larger button. [Andy Madrick · 01:00–02:00 and 08:39–11:00](https://www.dive.club/deep-dives/andy-madrick)
+**Example:** Soleio imagined this for Facebook. It brought the team back to work for existing members, including the Like button and a more unified News Feed.
 
-**Remix’s take** A larger button could explain a higher conversion rate even if the team set out to compare layouts.
+**Source:** [Soleio · 20:51](https://www.dive.club/deep-dives/soleio)
 
-**Try** broadly different approaches first. Once two seem promising, match copy and button size and vary motion alone. If the winner changes, rethink the original explanation.
+### Leave free time in interviews for surprising answers
 
-### Make removing a step a real option
+**Use when:** you are planning a user interview and have many questions.
 
-**Source summary** Adams describes a task where people paid to add bricks to stabilize a structure. Pointing out that removal was free made people more likely to consider taking a brick away. [Gabrielle Adams · Philonomist, the wobbly Lego structure](https://www.philonomist.com/en/interview/we-need-be-nudged-remove-things-our-life)
+**Do:** cut any question whose answer wouldn’t change the design. Use the time to follow surprises. Practice the interview once first.
 
-**Remix’s take** Removing a question helps only if answering it later costs less effort.
+**Why:** a packed half hour leaves no room to ask “why?” when something unexpected comes up.
 
-**Try** replacing a mandatory brand questionnaire with a draft people can correct. Compare time to a usable result, including repairs. If the missing questions force people to correct the same mistake on every draft, the work just moved.
+**Skip if:** you need to compare people. Then keep the main questions the same for everyone.
 
-### Trade sides before choosing a compromise
+**Example:** Noam Segal tests the interview guide first and sometimes splits topics across groups of people.
 
-**Source summary** Guidara describes restaurant colleagues defending each other’s positions during a disagreement. If neither case convinced them, they worked together to invent a third option. [Will Guidara · The Entrepreneur’s Studio, restaurant disagreements](https://www.auris.io/resources/entrepreneurs-studio/podcast/s03-e01-will-guidara/)
+**Source:** [Noam Segal · 21:12](https://www.dive.club/deep-dives/noam-segal)
 
-**Remix’s take** Defending the other person’s position may reveal a concern that neither proposed design addresses.
+### Change one thing at a time when testing designs
 
-**Try** having the person who wants one-click approval defend a detailed review, then swap. If the concern is unexpected edits, highlight only what changed since the last review. This shortcut depends on a reliable record of changes.
+**Use when:** you are comparing two or more designs in a live test.
+
+**Do:** start with very different ideas. Before the final test, make the text and button size the same so that only one thing differs.
+
+**Why:** if the winner also had a bigger button, you don’t know what made it win.
+
+**Example:** Andy Madrick tried many pop-up designs and released three. The most conventional one won, but it also had a larger button.
+
+**Source:** [Andy Madrick · 01:00–02:00 and 08:39–11:00](https://www.dive.club/deep-dives/andy-madrick)
+
+### Ask what you can remove before adding anything
+
+**Use when:** you are fixing a flow by adding a step, a field or a message.
+
+**Do:** list “remove something” as an option every time. Try the flow without the step and count the time people spend fixing mistakes later.
+
+**Why:** people tend to add and forget that removing is possible.
+
+**Skip if:** removing the step only moves the work to later, such as the same correction on every draft.
+
+**Example:** in a study Gabrielle Adams describes, adding bricks to steady a wobbly Lego structure cost money and removing them was free. Pointing that out made more people think of taking one away.
+
+**Source:** [Gabrielle Adams · Philonomist, the wobbly Lego structure](https://www.philonomist.com/en/interview/we-need-be-nudged-remove-things-our-life)
+
+### Argue for the other person’s idea before you compromise
+
+**Use when:** two people on a team disagree about a design.
+
+**Do:** have each one defend the other’s idea. If neither idea wins, design a third one together.
+
+**Why:** defending an idea shows you the worry behind it. A compromise often solves neither worry.
+
+**Example:** Will Guidara had restaurant colleagues defend each other’s side in a disagreement. If neither side convinced them, they invented a third option.
+
+**Source:** [Will Guidara · The Entrepreneur’s Studio, restaurant disagreements](https://www.auris.io/resources/entrepreneurs-studio/podcast/s03-e01-will-guidara/)
 
 ## Library: voice
 
 These notes paraphrase published accounts. Timestamps refer to transcripts. We did not verify video playback.
 
-### Let both sides point
+### Let people point at things while they talk to AI
 
-**Source summary** Litt imagined asking a question aloud while pointing at shared work. An answer could take the form of a chart the person could adjust. He was describing a possibility. [Geoffrey Litt · 17:00–18:22](https://www.dive.club/deep-dives/geoffrey-litt)
+**Use when:** people work with AI by voice on a canvas, page or chart.
 
-**Remix’s take** When people can point to an object, a short spoken question may give the agent enough context to answer on the same canvas.
+**Do:** let them select something and say “make this more like that”. Have the AI highlight what it understood before it changes anything.
 
-**Try** selecting a headline and saying “Make this sound more like that one.” Have the agent highlight both the target and reference before showing the revision. Count how often someone still has to describe where they meant.
+**Why:** “this” and “that” are quicker than describing where something is.
 
-### Make the start of a voice turn obvious
+**Example:** Geoffrey Litt imagined asking a question aloud while pointing at shared work and getting back a chart you can adjust. It was an idea and hadn’t been built.
 
-**Source summary** Perplexity built two ways to begin speaking. Modisett preferred tapping because a wake phrase introduced delay and another way to mishear the user. He gave no comparative measurements. [Henry Modisett · 27:56–30:09](https://www.dive.club/deep-dives/henry-modisett)
+**Source:** [Geoffrey Litt · 17:00–18:22](https://www.dive.club/deep-dives/geoffrey-litt)
 
-**Remix’s take** The best way to start speaking may depend on what someone is already holding.
+### Use a tap to start talking, not only a wake word
 
-**Try** a tap to talk on the selected object. Watch for lost first words and unintended recordings. Repeat with someone carrying a bag. A clear tap target can still be hard to reach.
+**Use when:** people speak to a product.
 
-### Give an ordinary word several visible meanings
+**Do:** give them a clear button to tap before talking. Check that the first word isn’t cut off and that it never records by accident.
 
-**Source summary** Kumar saw people stitch together technical prompt terms they barely understood. Luma’s Brainstorm could take a red kitchen in different directions and let a person follow the color into brick or terracotta. [Tuhin Kumar · 10:44–14:52](https://www.dive.club/deep-dives/tuhin-kumar)
+**Why:** a wake word adds a delay and can be misheard.
 
-**Remix’s take** A few visible alternatives can help someone explain what they meant by a word like “calmer.”
+**Skip if:** people have their hands full. Then a wake word helps.
 
-**Try** interpreting “calmer” through spacing, motion and contrast in three distinct drafts. Let the person pick a detail for the next pass. If every draft feels alike, the person still has to supply all the vocabulary.
+**Example:** Perplexity built both. Henry Modisett preferred the tap, but gave no measurements.
 
-### Show whether the agent is proposing or acting
+**Source:** [Henry Modisett · 27:56–30:09](https://www.dive.club/deep-dives/henry-modisett)
 
-**Source summary** Choi described how Claude Code showed tool activity when early models could wander. The team explored ways to see and switch modes while preserving familiar keyboard shortcuts. [Meaghan Choi · 03:00–05:00](https://www.dive.club/deep-dives/meaghan-choi)
+### Answer a vague word with three different pictures
 
-**Remix’s take** Someone who gives an instruction aloud may need to know how far the agent got before they interrupted.
+**Use when:** someone asks AI for something like “calmer” or “warmer”.
 
-**Try** showing which draft is affected and whether edits are live during a spoken correction. Pause halfway. Can someone tell what has changed and how to intervene without reading a log?
+**Do:** show three versions that read the word differently, such as more space, slower motion or softer contrast. Let them pick one and continue from it.
 
-### Let someone hear the difference before asking for a script
+**Why:** people know what they mean when they see it. They shouldn’t need to learn technical terms.
 
-**Source summary** In his ElevenLabs walkthrough, Tesliuk moved playable samples ahead of writing text and choosing a voice. He then rebalanced the page when the layout drew attention away from playback. This was a design walkthrough before release. [Roman Tesliuk · 21:10–25:00](https://www.dive.club/deep-dives/roman-tesliuk)
+**Skip if:** the three versions look alike. Then the choice doesn’t help.
 
-**Remix’s take** Choosing a voice may be easier once someone has heard it say something close to their own message.
+**Example:** Tuhin Kumar saw people paste together technical prompt words they barely understood. Luma’s Brainstorm could take a “red kitchen” in several directions, such as brick or terracotta.
 
-**Try** offering one short line in two voices beside an editable result. Watch whether people can find playback, choose and replace the line. A polished sample may hide how a voice handles their own words.
+**Source:** [Tuhin Kumar · 10:44–14:52](https://www.dive.club/deep-dives/tuhin-kumar)
 
-### Draw the motion when words fail
+### Show whether the AI is suggesting or already changing things
 
-**Source summary** Schwaibold asked a coding agent for a grid of videos that open on tap and close on a drag. The result made him wait for one item to settle before he could tap the next. He said he could not describe the fix in text or by voice. He drew plain colored boxes in Figma that showed one item being swiped away while the next one opened, and gave the agent that sketch. He believed the agent read the image much as he did. [Marvin Schwaibold · 19:50](https://www.youtube.com/watch?v=eojywvxqoLc&t=1190s) [Marvin Schwaibold · 20:23](https://www.youtube.com/watch?v=eojywvxqoLc&t=1223s) [Marvin Schwaibold · 20:51](https://www.youtube.com/watch?v=eojywvxqoLc&t=1251s)
+**Use when:** an AI agent can both plan and make changes.
 
-**Remix’s take** Some behavior is easier to show than to say. A rough drawing of the states can carry timing and overlap that a paragraph loses. This is one designer’s account of one agent. He did not compare it with a written description.
+**Do:** keep a label in view that says which mode it is in and what it is changing. When someone interrupts, show what is already done.
 
-**Try** the same request two ways when an AI keeps missing a motion or a sequence. Write it once. Draw it once as three or four labeled boxes. Compare how many rounds each takes to reach the behavior you meant.
+**Why:** people need to know how much has changed before they decide to stop it.
+
+**Example:** Claude Code showed each tool the AI used, because early models could go off track. The team then explored ways to see and switch modes while keeping the usual keyboard shortcuts.
+
+**Source:** [Meaghan Choi · 03:00–05:00](https://www.dive.club/deep-dives/meaghan-choi)
+
+### Play voice samples before asking people to write text
+
+**Use when:** people choose an AI voice for the first time.
+
+**Do:** put playable samples first, then the text box and the voice list. Let them replace the sample line with their own words.
+
+**Why:** people can choose by listening right away. Writing a script first is a lot to ask.
+
+**Skip if:** people already know which voice they want.
+
+**Example:** Roman Tesliuk moved samples ahead of the writing step in a design for ElevenLabs. It was shown before release, so there are no results.
+
+**Source:** [Roman Tesliuk · 21:10–25:00](https://www.dive.club/deep-dives/roman-tesliuk)
+
+### Draw the animation when AI doesn’t understand your words
+
+**Use when:** you have asked an AI for a movement several times and it keeps missing it.
+
+**Do:** draw three or four simple boxes that show the steps, label them and give the AI the picture.
+
+**Why:** a drawing can show that two things happen at once. That is hard to explain in text.
+
+**Example:** Marvin Schwaibold wanted to tap the next video while the last one was still closing. Words didn’t work, so Schwaibold drew colored boxes in Figma and gave that to the AI. It’s one person’s account, and they didn’t compare the two ways.
+
+**Source:** [Marvin Schwaibold · 19:50](https://www.youtube.com/watch?v=eojywvxqoLc&t=1190s), [20:23](https://www.youtube.com/watch?v=eojywvxqoLc&t=1223s), [20:51](https://www.youtube.com/watch?v=eojywvxqoLc&t=1251s)
 
 ## Library: what not to do when prototyping
 

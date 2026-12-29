@@ -2,50 +2,78 @@
 
 These notes paraphrase published accounts. Timestamps refer to transcripts. We did not verify video playback.
 
-## Accept a reversal while motion is still underway
+## Let people close a panel while it is still opening
 
-**Source summary** Trivedi described reversing a panel while it opens. He explained how carrying its velocity into the new motion can avoid an abrupt change in direction. [Janum Trivedi · 25:37 and 30:11](https://www.dive.club/deep-dives/janum-trivedi)
+**Use when:** a panel, drawer or menu slides in and out.
 
-**Remix’s take** The moment someone changes their mind can reveal a delay that a full animation hides.
+**Do:** respond to a new tap or swipe right away, even halfway through the animation. Carry the current speed into the new direction. Check that keyboard focus follows too.
 
-**Try** opening, dismissing and reopening a panel mid-motion. Check that it settles where the last action asked and that focus follows. A smooth animation can still leave a control unreachable.
+**Why:** people change their minds quickly. Waiting for an animation to finish feels like the product isn’t listening.
 
-## Give a shortcut a visible counterpart
+**Example:** Janum Trivedi shows a panel reversing while it opens. Keeping its speed avoids a sudden jerk.
 
-**Source summary** Nelson discussed how easily someone can miss a swipe to dismiss. He keeps a visible route to the same result and prototypes unfamiliar gestures with realistic behavior early. [Gavin Nelson · 10:08 and 27:08](https://www.dive.club/deep-dives/gavin-nelson)
+**Source:** [Janum Trivedi · 25:37 and 30:11](https://www.dive.club/deep-dives/janum-trivedi)
 
-**Remix’s take** A shortcut can save time for a returning visitor even if a newcomer never discovers it.
+## Give every swipe a visible button too
 
-**Try** a visible action plus a swipe shortcut. Can newcomers finish without hints? Do returning users actually save effort? Remove the shortcut if unintended gestures outweigh the benefit.
+**Use when:** a gesture does something useful, such as swipe to dismiss.
 
-## Fake the rendering to feel the input
+**Do:** keep a visible button that does the same thing. Test the gesture early in a prototype that behaves like the real thing.
 
-**Source summary** Stephen rendered a crank in Blender and varied frame playback in Swift. He could tune acceleration quickly, though playback skipped frames near the end. [Ryan Stephen · 11:00–12:00](https://www.dive.club/deep-dives/ryan-stephen)
+**Why:** many people never discover a hidden gesture.
 
-**Remix’s take** Prepared frames can help a designer judge how a gesture feels before investing in a live rendering system.
+**Skip if:** people keep triggering the gesture by accident. Then remove the gesture and keep the button.
 
-**Try** a temporary speed control and prepared frames for a novel gesture. Test a slow drag and sudden reversal on the device. A recording of the happy path can hide input lag.
+**Example:** Gavin Nelson keeps a visible way to dismiss a screen because a swipe is easy to miss.
 
-## Put an expressive pause where people have time
+**Source:** [Gavin Nelson · 10:08 and 27:08](https://www.dive.club/deep-dives/gavin-nelson)
 
-**Source summary** Retro’s team used haptics to feel the pace of a slideshow. A ten-second introduction delayed signup. Conde recalled fewer starts and a smaller difference by the end, with limited follow-up. [Rafa Conde · 10:00–12:00 and 19:00–20:00](https://www.dive.club/deep-dives/rafa-conde)
+## Test how a gesture feels with pre-made images first
 
-**Remix’s take** Someone who has already tried the product may be more willing to pause for a moment of character.
+**Use when:** you want to try a new gesture that needs expensive graphics.
 
-**Try** placing one expressive moment after the first useful action. Offer a skip and check both completion and what people took from it. A delay alone cannot show that someone felt something.
+**Do:** make the frames ahead of time and play them as the finger moves. Try a slow drag and a sudden change of direction on a real device.
 
-## Make the tempting example usable
+**Why:** you can judge the feel before anyone builds live graphics.
 
-**Source summary** People tried to interact with Miro’s signup animations. Syuma recalled that removing them improved the flow. She also wondered whether a quieter preview might have worked. No effect size was given. [Kate Syuma · 22:00–24:00](https://www.dive.club/deep-dives/kate-syuma)
+**Skip if:** the question is about speed or lag in the final product. Pre-made frames can hide that.
 
-**Remix’s take** A tap on an illustration may be a good clue about where someone expects the real task to begin.
+**Example:** Ryan Stephen made images of a turning crank in Blender, a 3D tool, and played them at different speeds in an app. Tuning was quick, though some frames were skipped near the end.
 
-**Try** replacing an animated example with one real action. Watch where someone taps first. Compare with simply removing the preview to learn whether the action earns the space.
+**Source:** [Ryan Stephen · 11:00–12:00](https://www.dive.club/deep-dives/ryan-stephen)
 
-## Let people change the movement and keep the result
+## Put the slow, emotional moment after sign-up, not before
 
-**Source summary** The episode describes how Gohil uses the Xbox Adaptive Controller. A button under the table lets him accelerate with his knee. A switch on the table lets him steer with his hand. [Vivek Gohil and Chris Kujawski · Microsoft Stories episode 3, the driving setup](https://ukstories.microsoft.com/features/microsoft-stories-podcast-episode-3-xbox-adaptive-controller/)
+**Use when:** you want an intro film or animation to set a mood.
 
-**Remix’s take** Someone who can change a setting with an alternative input should also be able to undo the change with it.
+**Do:** let people do one useful thing first, then show it. Add a Skip button.
 
-**Try** making a studio dial adjustable by dragging, tapping a step button or pressing an arrow key. Reach the same setting and undo it each way. Test the alternatives with people who use them. One player’s setup can’t tell you which inputs other people will need.
+**Why:** before sign-up, people haven’t decided to stay. A delay gives them a reason to leave.
+
+**Example:** Retro showed a ten-second intro before sign-up. Rafa Conde recalled that fewer people started and that the gap was smaller by the end. The team did little follow-up, so treat the numbers as rough.
+
+**Source:** [Rafa Conde · 10:00–12:00 and 19:00–20:00](https://www.dive.club/deep-dives/rafa-conde)
+
+## Don’t show an animation that looks like a button
+
+**Use when:** a sign-up page shows a moving preview of the product.
+
+**Do:** make the preview work, or replace it with something still. Watch where people tap first.
+
+**Why:** people tap what looks alive. If nothing happens, they get stuck.
+
+**Example:** people tried to use the animations on Miro’s sign-up pages. Kate Syuma recalled that removing them helped, but gave no numbers and wondered whether a quieter preview would have worked too.
+
+**Source:** [Kate Syuma · 22:00–24:00](https://www.dive.club/deep-dives/kate-syuma)
+
+## Offer more than one way to move the same control
+
+**Use when:** a control needs a precise movement, such as dragging a dial.
+
+**Do:** let people also tap a step button or press an arrow key to reach the same value. Make sure each way can undo it too. Test with people who need the alternatives.
+
+**Why:** not everyone can drag, but everyone needs the same result.
+
+**Example:** Vivek Gohil plays driving games with the Xbox Adaptive Controller, accelerating with a knee button and steering with a hand switch. That is one player’s setup, so other people will need other inputs.
+
+**Source:** [Vivek Gohil and Chris Kujawski · Microsoft Stories episode 3, the driving setup](https://ukstories.microsoft.com/features/microsoft-stories-podcast-episode-3-xbox-adaptive-controller/)

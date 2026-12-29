@@ -1,57 +1,93 @@
 # What deserves attention now?
 
-## Good assistance can steal the attention it promises to save
+## Wait for a pause before showing AI suggestions
 
-**Source summary** Stephenson describes Granola suggesting text during meetings. People paused to check the suggestions, even the shorter ones. The team moved more of the writing to after the meeting and let people jot down their own cues as they listened. [Sam Stephenson on Granola · Dive Club transcript, 05:23, 09:08 and 18:37](https://www.dive.club/deep-dives/sam-stephenson)
+**Use when:** people are busy with something live, such as a meeting or a call.
 
-**Remix’s take** An accurate suggestion can still cost someone the next sentence of a conversation.
+**Do:** hold suggestions until the conversation ends or pauses. During it, let people jot their own quick notes.
 
-**Try** delivering the same help now and at the next natural pause. Watch for missed parts of the primary activity. Waiting can be costly when the person needs an answer to act immediately.
+**Why:** checking a suggestion takes attention, even when the suggestion is right. People miss what is said next.
 
-## Let a reaction disappear
+**Skip if:** the person needs the answer right now to act.
 
-**Source summary** Wen’s team tried leaving text on a shared canvas and giving conversation a separate space. They tested versions in meetings. FigJam’s cursor chat showed brief messages beside the speaker’s cursor. [Jenny Wen on FigJam · 09:02](https://www.youtube.com/watch?v=kPQgWd0QCY0&t=542s)
+**Example:** Granola suggested text during meetings, and people paused to check it. The team moved most of the writing to after the meeting.
 
-**Remix’s take** A late arrival may need the decision long after everyone has forgotten the joke.
+**Source:** [Sam Stephenson on Granola · Dive Club transcript, 05:23, 09:08 and 18:37](https://www.dive.club/deep-dives/sam-stephenson)
 
-**Try** asking a late arrival what they need to reconstruct. Let passing reactions fade if they would clutter the work. Give decisions or commitments a deliberate way to survive.
+## Let chat messages fade, but keep decisions
 
-## Let the volume of real content set the visual rhythm
+**Use when:** people talk and work on the same canvas.
 
-**Source summary** Cornell describes a shift from a few large, illustrated goals to compact text as people used Muse to track a changing list of tasks with an agent. [Alex Cornell on Muse · 30:53](https://www.youtube.com/watch?v=2SXW5PuvoiU&t=1853s)
+**Do:** fade casual messages after a few seconds. Give decisions a permanent place.
 
-**Remix’s take** As a collection grows, people may spend more time spotting differences between items than looking at any one of them.
+**Why:** old chatter clutters the work, but people who join late still need the decisions.
 
-**Try** filling a beautiful first screen with a month of plausible activity. Ask someone to find what changed since yesterday. Keep imagery where it helps them distinguish items faster or understand something the label cannot express.
+**Example:** FigJam’s cursor chat shows short messages beside the speaker’s cursor. The team chose it after testing other versions in meetings, including text left on the canvas. Keeping decisions separately is our addition.
 
-## Remove the interruption when its emotional meaning changes
+**Source:** [Jenny Wen on FigJam · 09:02](https://www.youtube.com/watch?v=kPQgWd0QCY0&t=542s)
 
-**Source summary** Dot’s floating cards were meant to show how it connected ideas. Yuan recalls that during a painful personal conversation they felt like advertising. The team removed them. [Jason Yuan on Dot · 11:28](https://www.youtube.com/watch?v=heiQlxjQ7qs&t=688s)
+## Design lists with a month of real content, not three perfect items
 
-**Remix’s take** An unexpected suggestion can feel thoughtful during planning and intrusive during grief.
+**Use when:** a screen will fill up over time, such as tasks, messages or files.
 
-**Try** running the same interaction through an ordinary moment and a difficult one. Look for a shift in how the interruption feels, even when its content is accurate. If the information matters, see whether the person can ask for it on their own terms.
+**Do:** fill the design with a month of believable content. Ask someone to find what changed since yesterday. Remove images that don’t help them find it.
 
-## Make the next action appear where the last one happened
+**Why:** big illustrated cards look good when there are three. With fifty, people need to scan and compare.
 
-**Source summary** In Puckett’s library card example, selecting Edit moves focus to the name. Done replaces Edit in the same place. The instruction changes and the competing action recedes. [Josh Puckett on Interface Craft · 27:47](https://www.youtube.com/watch?v=wym3V9FycTk&t=1667s)
+**Skip if:** the image is how people tell items apart, as with photos or products.
 
-**Remix’s take** When Edit becomes Done in place, a person can finish the task without searching for a second control.
+**Example:** Muse started with a few large illustrated goals. It moved to compact text once people were tracking a changing list of tasks with an AI agent.
 
-**Try** staying on the object while the user makes one reversible edit. Watch where their eyes go when they finish. For a consequential change, keep the effect and the way to cancel visible throughout.
+**Source:** [Alex Cornell on Muse · 30:53](https://www.youtube.com/watch?v=2SXW5PuvoiU&t=1853s)
 
-## Distinguish passing through from staying
+## Test pop-up suggestions in a sad moment, not only a happy one
 
-**Source summary** Gehl describes counting people crossing an intersection and people sitting in a square under comparable conditions. These observations exposed activities that traffic statistics left out. [Jan Gehl · IMAGINE, Cities for People, the Copenhagen street counts in ArchDaily](https://www.archdaily.com/903856/imagine-podcast-launches-first-episode-cities-for-people-featuring-jan-gehl)
+**Use when:** a product shows suggestions on its own while people share personal things.
 
-**Remix’s take** Opening a proposal and returning to compare it are different actions. Counting both as views hides that difference.
+**Do:** run the same suggestion through an ordinary conversation and a painful one. If it feels wrong in the painful one, remove it or let people ask for it.
 
-**Try** watching which proposals people open, which they return to and what they compare. Ask what made them stop. Someone lingering over two designs may be weighing a real choice or trying to find the price.
+**Why:** a suggestion that feels thoughtful while planning a trip can feel like an ad while someone is grieving.
 
-## Choose three things and put the rest one layer down
+**Example:** Dot, an AI companion, showed floating cards to explain how it connected ideas. In a painful personal conversation they felt like advertising, so the team removed them.
 
-**Source summary** Reviewing a site with a long sidebar of feature tabs, Epstein said visitors rarely open every tab, so a team should assume nobody sees what sits behind them. Schwaibold said he sets limits, such as seven lines on a slide. He would reduce the features to the top three, show those, and let each open into more detail. He called the current page a mile wide and an inch deep. Epstein added that a longer page is fine because people scroll. [Aaron Epstein · 35:57](https://www.youtube.com/watch?v=eojywvxqoLc&t=2157s) [Marvin Schwaibold · 36:40](https://www.youtube.com/watch?v=eojywvxqoLc&t=2200s) [Marvin Schwaibold · 37:08](https://www.youtube.com/watch?v=eojywvxqoLc&t=2228s) [Aaron Epstein · 38:06](https://www.youtube.com/watch?v=eojywvxqoLc&t=2286s)
+**Source:** [Jason Yuan on Dot · 11:28](https://www.youtube.com/watch?v=heiQlxjQ7qs&t=688s)
 
-**Remix’s take** Tabs let a team avoid choosing. A fixed limit forces the choice and gives each chosen item room to explain itself. The limit of three is his habit. He gave no evidence for that number.
+## Put the Done button where the Edit button was
 
-**Try** cutting a feature list to the three a new visitor must understand. Give each one a way into more detail. Check whether people can say what the product does after ten seconds, and whether anyone opens the detail.
+**Use when:** one button starts an action and another one finishes it.
+
+**Do:** swap the second button into the same spot as the first. Fade the other actions while the person is editing.
+
+**Why:** people are already looking there, so they don’t have to hunt for a second button.
+
+**Skip if:** the change is serious or hard to undo. Then keep its effect and a Cancel button in view the whole time.
+
+**Example:** on Josh Puckett’s library card, pressing Edit puts the cursor in the name field, and Done replaces Edit in the same place.
+
+**Source:** [Josh Puckett on Interface Craft · 27:47](https://www.youtube.com/watch?v=wym3V9FycTk&t=1667s)
+
+## Count who stays, not only who visits
+
+**Use when:** you are judging a page or feature by its number of views.
+
+**Do:** track separately what people open, what they come back to and what they compare. Then ask a few of them why they stopped there.
+
+**Why:** a quick glance and a careful second look both count as a view, but they mean different things. A long stay can also mean confusion.
+
+**Example:** Jan Gehl’s teams studied cities by counting people crossing an intersection and people sitting in a square. Traffic statistics had missed the people who stayed. Using this for page views is our idea.
+
+**Source:** [Jan Gehl · IMAGINE, Cities for People, the Copenhagen street counts in ArchDaily](https://www.archdaily.com/903856/imagine-podcast-launches-first-episode-cities-for-people-featuring-jan-gehl)
+
+## Show the top three features and link to the rest
+
+**Use when:** a landing page hides a long list of features behind tabs or a sidebar.
+
+**Do:** pick the three a new visitor must understand and show them openly. Let each one open into more detail.
+
+**Why:** most visitors never open every tab, so assume nobody sees what is behind them.
+
+**Skip if:** visitors come to check one specific feature, as on a comparison or documentation page.
+
+**Example:** Aaron Epstein and Marvin Schwaibold reviewed a site with a long sidebar of feature tabs and suggested this. Epstein added that a longer page is fine because people scroll. The number three is Schwaibold’s habit, with no data behind it.
+
+**Source:** [Aaron Epstein · 35:57](https://www.youtube.com/watch?v=eojywvxqoLc&t=2157s), [Marvin Schwaibold · 36:40](https://www.youtube.com/watch?v=eojywvxqoLc&t=2200s), [37:08](https://www.youtube.com/watch?v=eojywvxqoLc&t=2228s), [Aaron Epstein · 38:06](https://www.youtube.com/watch?v=eojywvxqoLc&t=2286s)

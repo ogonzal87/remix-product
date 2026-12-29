@@ -1,41 +1,65 @@
 # What needs to stay visible or stable?
 
-## Protect the author’s words
+## Keep people’s own notes visible next to the AI summary
 
-**Source summary** Stephenson describes how people looked for their own notes when Granola moved them aside to show an automatic summary. The team brought both views onto one sheet and kept a way back to the original. [Sam Stephenson on Granola · Dive Club transcript, 21:54](https://www.dive.club/deep-dives/sam-stephenson)
+**Use when:** AI rewrites or summarizes something a person wrote.
 
-**Remix’s take** People may need to check exactly which words they wrote before they trust a summary enough to share it.
+**Do:** show which words are theirs and which are the AI’s, in the same view. Keep the original one click away.
 
-**Try** asking someone to point to what they wrote and what the system inferred. If they cannot tell, show the distinction at the claim itself. Keep an untouched original when wording carries consequences.
+**Why:** people want to check what they wrote before they trust or share a summary.
 
-## Make memory intelligible without turning it into homework
+**Example:** Granola moved people’s notes aside to show its summary, and people went looking for them. The team put both on one page and kept a way back to the original.
 
-**Source summary** Yuan describes the upkeep a catalog of remembered details would require and the difficulty of knowing what Dot understood if its memory stayed hidden. Dot’s chronicles presented events and themes as a story. [Jason Yuan on Dot · 11:28](https://www.youtube.com/watch?v=heiQlxjQ7qs&t=688s)
+**Source:** [Sam Stephenson on Granola · Dive Club transcript, 21:54](https://www.dive.club/deep-dives/sam-stephenson)
 
-**Remix’s take** People may find it easier to spot a mistaken memory when they see it influence an actual decision.
+## Show what the AI remembers without making people manage a list
 
-**Try** showing what a remembered detail changes in a familiar situation. Plant a plausible mistake. Can someone spot and correct it? A convincing story can hide errors, especially when people need to inspect individual facts.
+**Use when:** an AI remembers details about people over time.
 
-## Put recent activity next to current status
+**Do:** show the memory in a form that is easy to read, and point it out when it changes an answer. Let people correct it there.
 
-**Source summary** Cornell initially separated past activity, present conversation and future work in Muse. He describes bringing recent activity into the status view so people checking on the agent could see what had just happened. [Alex Cornell on Muse · 06:45](https://www.youtube.com/watch?v=2SXW5PuvoiU&t=405s) · [Reconsidering status · 13:14](https://www.youtube.com/watch?v=2SXW5PuvoiU&t=794s)
+**Why:** hidden memory can’t be checked. A long list of facts turns into a chore.
 
-**Remix’s take** Someone returning to an agent’s work may need the last change to make sense of its current status.
+**Skip if:** a wrong detail could do harm. Then let people inspect each fact, because a smooth story can hide mistakes.
 
-**Try** starting with the moment someone returns after an absence. Can they decide whether to intervene? For a disputed action, offer a route to the full record.
+**Example:** Dot, an AI companion, showed what it remembered as chapters about a person’s life. Jason Yuan described the trouble with the other two ways: a hidden memory nobody can check, and a catalog that needs upkeep.
 
-## Vary the content while protecting learned movements
+**Source:** [Jason Yuan on Dot · 11:28](https://www.youtube.com/watch?v=heiQlxjQ7qs&t=688s)
 
-**Source summary** Cornell found that generating an entire feed gave the cards more visual coherence than generating them individually. [Alex Cornell on Muse · 38:57](https://www.youtube.com/watch?v=2SXW5PuvoiU&t=2337s) Yuan separately argued that moving familiar controls can cost people the benefit of knowing where to reach. [Jason Yuan on generative interfaces · 38:06](https://www.youtube.com/watch?v=heiQlxjQ7qs&t=2286s)
+## Show the last thing the AI did next to its status
 
-**Remix’s take** Taken together, these accounts suggest varying a collection while keeping familiar controls in predictable places.
+**Use when:** people leave an AI agent working and come back to check on it.
 
-**Try** varying an unfamiliar collection as a whole. Repeat the same frequent action across variations. If people have to hunt again, anchor that action in a predictable place.
+**Do:** put the most recent action beside the current status. Link to the full history.
 
-## Give people control over the effect they care about
+**Why:** “Working” doesn’t tell people whether to step in. The last action often does.
 
-**Source summary** Puckett found that adjusting three wave settings made a playful introduction feel like work. He linked the settings to a single control and kept color separate. [Josh Puckett on Interface Craft · 14:12](https://www.youtube.com/watch?v=wym3V9FycTk&t=852s) · [Refining the interaction · 19:49](https://www.youtube.com/watch?v=wym3V9FycTk&t=1189s)
+**Example:** Muse first kept past activity, chat and future work apart. The team then moved recent activity into the status view so people could see what had just happened.
 
-**Remix’s take** A single slider may work when people can recognize a result more easily than they can describe the settings that produce it.
+**Source:** [Alex Cornell on Muse · 06:45](https://www.youtube.com/watch?v=2SXW5PuvoiU&t=405s), [Reconsidering status · 13:14](https://www.youtube.com/watch?v=2SXW5PuvoiU&t=794s)
 
-**Try** letting a newcomer explore one meaningful range with immediate feedback. Ask them to reproduce a specific result. If precision is the job, separate controls may be worth the extra effort.
+## Let AI change the content, but keep buttons in the same place
+
+**Use when:** AI generates parts of the screen, such as a feed or cards.
+
+**Do:** vary the content freely. Keep the actions people repeat in one fixed place.
+
+**Why:** people learn where to reach. If a button moves, they have to look for it every time.
+
+**Example:** Jason Yuan, who worked on Dot, argues that moving familiar controls costs people that habit. For the content itself, the Muse team found that cards looked more consistent when AI generated the whole feed at once instead of one card at a time.
+
+**Source:** [Alex Cornell on Muse · 38:57](https://www.youtube.com/watch?v=2SXW5PuvoiU&t=2337s), [Jason Yuan on generative interfaces · 38:06](https://www.youtube.com/watch?v=heiQlxjQ7qs&t=2286s)
+
+## Replace several settings with one slider for the result
+
+**Use when:** people must adjust a few technical settings together to get one effect.
+
+**Do:** link those settings to a single slider that shows the result live.
+
+**Why:** people know the look they want when they see it. They often can’t name the settings behind it.
+
+**Skip if:** people need an exact result. Then keep the separate controls.
+
+**Example:** Josh Puckett let people adjust a wave graphic with three settings, and it felt like work. Puckett linked them to one control and kept color separate.
+
+**Source:** [Josh Puckett on Interface Craft · 14:12](https://www.youtube.com/watch?v=wym3V9FycTk&t=852s), [Refining the interaction · 19:49](https://www.youtube.com/watch?v=wym3V9FycTk&t=1189s)

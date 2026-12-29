@@ -4,9 +4,9 @@ The product skill and Distill read the same index. The shared lookup builds it o
 
 ## Whose idea is it?
 
-Each heading names a lesson Remix draws from the material. **Source summary** paraphrases the linked account. **Remix’s take** explains how we think the decision might apply elsewhere. **Try** describes an experiment we propose. Its outcome is still an open question.
+Each heading says what to do. **Use when** names the situation, **Do** and **Why** give the advice, and **Skip if** names an exception when there is one. **Example** is what a real person or product did, and **Source** links to it. The advice is Remix’s wording unless the example says the person recommended it. An example that starts with “Imagine” is invented. If you share a note, credit the source for what they did or said and Remix for the rest.
 
-For example, [Danny Meyer describes how restaurant staff make amends](decisions/revision.md#give-people-something-back-after-a-failure). Applying that idea to a failed image upload is our suggestion. If you share the example, credit Meyer for the hospitality practice and Remix for the upload experiment.
+For example, [Danny Meyer describes how restaurant staff make up for a mistake](decisions/revision.md#after-a-failure-fix-it-and-save-the-work-people-already-did). Using that for failed uploads is our idea, and the note says so.
 
 ## Find a decision
 
@@ -18,10 +18,10 @@ From the repository root, try the same lookup the skills use.
 
 ```sh
 python3 -B core/library.py index --standard
-python3 -B core/library.py show revision/give-people-something-back-after-a-failure --standard
+python3 -B core/library.py show revision/after-a-failure-fix-it-and-save-the-work-people-already-did --standard
 ```
 
-The first 45 shared notes draw on 30 Dive Club interviews. Another 12 draw on published interviews and features across six fields. Each connects a decision to its source, a way to try it and a reason to question it. A transcript can locate a discussion. Verifying what happened on screen requires viewing the interaction.
+The first 45 shared notes draw on 30 Dive Club interviews. Another 12 draw on published interviews and features across six fields. Each says when to use the idea and links to its source. A transcript can locate a discussion. Verifying what happened on screen requires viewing the interaction.
 
 | What are you deciding? | Start with |
 | --- | --- |
@@ -35,7 +35,7 @@ The first 45 shared notes draw on 30 Dive Club interviews. Another 12 draw on pu
 | [What should stay stable?](decisions/control.md) | Authorship, memory and control |
 | [What gives an interaction character?](decisions/character.md) | Identity, anticipation and relationships |
 
-The [digest format](schema/decision.md) describes how to add personal notes. The shared Markdown sections keep their original IDs, derived from filenames and headings. Preserve those IDs when editing. Private digests have explicit IDs. [Installation and scope](../README.md) explain how to select a library.
+The [digest format](schema/decision.md) describes how to add personal notes. The ID of a shared note comes from its filename and heading. If you change a heading, add the old and new ID to [renamed.json](decisions/renamed.json) so that older links still work. Private digests have explicit IDs. [Installation and scope](../README.md) explain how to select a library.
 
 ## Ideas from six fields
 
@@ -43,12 +43,12 @@ The suggestions in this table are Remix’s interpretations. Follow a name to re
 
 | Field | First example | Second example |
 | --- | --- | --- |
-| Design systems | Try the content before choosing the component. [Dan Mall](decisions/systems.md#try-the-content-before-choosing-the-component) | Share the behavior across platforms. [Nathan Curtis](decisions/systems.md#share-the-behavior-across-platforms) |
-| Architecture | Distinguish passing through from staying. [Jan Gehl](decisions/attention.md#distinguish-passing-through-from-staying) | Build the part others cannot finish themselves. [Alejandro Aravena](decisions/systems.md#build-the-part-others-cannot-finish-themselves) |
-| Psychology | Preserve the first reaction before the group weighs in. [Elizabeth Loftus](decisions/revision.md#preserve-the-first-reaction-before-the-group-weighs-in) | Make removing a step a real option. [Gabrielle Adams](decisions/unexpected.md#make-removing-a-step-a-real-option) |
-| Hospitality | Trade sides before choosing a compromise. [Will Guidara](decisions/unexpected.md#trade-sides-before-choosing-a-compromise) | Give people something back after a failure. [Danny Meyer](decisions/revision.md#give-people-something-back-after-a-failure) |
-| Branding | Check who gets credit for a memorable campaign. [Paula Scher](decisions/character.md#check-who-gets-credit-for-a-memorable-campaign) | Find an identity in a familiar practice. [Michael Bierut](decisions/character.md#find-an-identity-in-a-familiar-practice) |
-| Industrial design | Let people change the movement and keep the result. [Vivek Gohil and Chris Kujawski](decisions/feel.md#let-people-change-the-movement-and-keep-the-result) | Separate the first skill from the next one. [Ryan McFarland](decisions/first-test.md#separate-the-first-skill-from-the-next-one) |
+| Design systems | Write the real content before choosing cards or a table. [Dan Mall](decisions/systems.md#write-the-real-content-before-choosing-cards-or-a-table) | Agree on what a button does and let each platform build its own. [Nathan Curtis](decisions/systems.md#agree-on-what-a-button-does-and-let-each-platform-build-its-own) |
+| Architecture | Count who stays, not only who visits. [Jan Gehl](decisions/attention.md#count-who-stays-not-only-who-visits) | Put the hard parts in the shared component. [Alejandro Aravena](decisions/systems.md#put-the-hard-parts-in-the-shared-component) |
+| Psychology | Write down everyone’s opinion before the group talks. [Elizabeth Loftus](decisions/revision.md#write-down-everyones-opinion-before-the-group-talks) | Ask what you can remove before adding anything. [Gabrielle Adams](decisions/unexpected.md#ask-what-you-can-remove-before-adding-anything) |
+| Hospitality | Argue for the other person’s idea before you compromise. [Will Guidara](decisions/unexpected.md#argue-for-the-other-persons-idea-before-you-compromise) | After a failure, fix it and save the work people already did. [Danny Meyer](decisions/revision.md#after-a-failure-fix-it-and-save-the-work-people-already-did) |
+| Branding | Check that people remember the brand, not only the ad. [Paula Scher](decisions/character.md#check-that-people-remember-the-brand-not-only-the-ad) | Build the brand from something the staff already do. [Michael Bierut](decisions/character.md#build-the-brand-from-something-the-staff-already-do) |
+| Industrial design | Offer more than one way to move the same control. [Vivek Gohil and Chris Kujawski](decisions/feel.md#offer-more-than-one-way-to-move-the-same-control) | Teach one skill at a time. [Ryan McFarland](decisions/first-test.md#teach-one-skill-at-a-time) |
 
 ## Prototype mistakes
 
@@ -56,4 +56,4 @@ The suggestions in this table are Remix’s interpretations. Follow a name to re
 
 ## Reuse the notes
 
-The original summaries and experiments are available under [CC BY 4.0](../LICENSES/CC-BY-4.0.txt). Follow the source links for the creators’ own accounts. See [attribution and exclusions](../NOTICE.md).
+The original notes are available under [CC BY 4.0](../LICENSES/CC-BY-4.0.txt). Follow the source links for the creators’ own accounts. See [attribution and exclusions](../NOTICE.md).

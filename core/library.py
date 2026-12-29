@@ -28,7 +28,8 @@ def require(condition, message):
 def fields(body):
     pairs = re.findall(r"^\*\*([^*\n]+)\*\* (.+)$", body, re.M)
     require(len(dict(pairs)) == len(pairs), "Repeated field in " + body[:65])
-    return {k: v.strip() for k, v in pairs}
+    # Shared notes write "Use when:" and private digests write "Use when".
+    return {k.rstrip(":"): v.strip() for k, v in pairs}
 
 
 def digest_meta(header):
@@ -73,14 +74,9 @@ class Note:
         return "private" if self.data else "shared"
 
     def preview(self):
-        # Preserve the distinction between a condition for reuse and a suggested exercise.
+        # An agent picks notes from this row alone, so it says when the note applies.
         when = (self.data or fields(self.body)).get("Use when")
-        if when:
-            cue = "When " + when
-        else:
-            example = self.body.partition("**Try**")[2].strip().split("\n")[0]
-            first = re.split(r'(?<=[.!?])\s+|(?<=[.!?][”’"])\s+', example, maxsplit=1)[0]
-            cue = "Try " + first if first else ""
+        cue = "When " + when if when else ""
         if len(cue) > 165:
             cue = cue[:165].rsplit(" ", 1)[0] + "…"
         row = f"{self.key} | {self.title} | {cue}".rstrip(" |")
@@ -91,9 +87,10 @@ class Note:
             focus = self.data["Tags"] + " " + self.data["Use when"]
             detail = self.data["Evidence"]
         else:
-            detail, _, focus = self.body.partition("**Try**")
-            # Repeated labels should never make every note match a search.
-            detail = re.sub(r"^\*\*[^*\n]+\*\* ", "", detail, flags=re.M)
+            # Read the values only. Repeated labels should never make every note match a search.
+            parts = fields(self.body)
+            focus = parts.pop("Use when", "")
+            detail = " ".join(parts.values())
         counts = Counter(terms(detail))
         counts.update({w: 2 for w in terms(focus)})
         counts.update({w: 3 for w in terms(self.title)})
@@ -137,6 +134,12 @@ def existing_disciplines(directory):
     tags = json.loads(path.read_text(encoding="utf-8"))
     require(isinstance(tags, dict), f"Expected a mapping in {path}")
     return tags
+
+
+def renamed():
+    # Shared IDs come from titles. Private digests may still point at an earlier title.
+    path = ws.SHARED / "renamed.json"
+    return json.loads(path.read_text(encoding="utf-8")) if path.is_file() else {}
 
 
 def read_library(mode, clip=None, draft=None):
@@ -208,10 +211,12 @@ def read_library(mode, clip=None, draft=None):
     if clip:
         require(selected, "No matching digest for this clip.")
         check_clip(selected[0], clip.read_bytes(), clip, selected[1])
+        moved = renamed()
         for n in notes.values():
             for kind in ("Overlap", "Compare"):
                 if kind in n.data:
                     other, _, why = n.data[kind].partition(" — ")
+                    other = moved.get(other, other)
                     require(other in notes and other != n.key and why, f"{n.key} invalid {kind} {other}")
                     if kind == "Overlap":
                         links = re.findall(r"\]\(([^)]+)\)", n.data["Evidence"])
@@ -275,9 +280,10 @@ def find(notes, query, limit):
         print(f"[{n.origin}] {key} · {n.title} [{', '.join(sorted(common))}]")
         if n.disciplines:
             print("  Disciplines", ", ".join(n.disciplines))
-        for label in ("Use when", "Avoid when", "Overlap", "Compare"):
-            if label in n.data:
-                print(" ", label, n.data[label])
+        cues = n.data or fields(n.body)
+        for label in ("Use when", "Avoid when", "Skip if", "Overlap", "Compare"):
+            if label in cues:
+                print(" ", label, cues[label])
 
 
 def main():
@@ -346,9 +352,11 @@ def main():
             require(args.limit > 0, "Limit must be positive")
             find(notes, args.query, args.limit)
         elif args.action == "show":
-            for key in args.ids:
+            moved = renamed()
+            ids = [key if key in notes else moved.get(key, key) for key in args.ids]
+            for key in ids:
                 require(key in notes, "Unknown ID in this mode: " + key)
-            for key in dict.fromkeys(args.ids):
+            for key in dict.fromkeys(ids):
                 n = notes[key]
                 print(f"## {key} · {n.title}\n[{n.origin}] {n.source}\n")
                 if n.disciplines and "**Disciplines**" not in n.body:

@@ -18,7 +18,7 @@ Start with `status` in that scope. If a connection is missing, say so when it af
 6. Check each surprising idea against what the product can actually know and do. A distant analogy makes an idea more original and less likely to work. Say what would sink it.
 7. Keep only influences that change an action, a trade-off or a test. When explaining a decision distinguish the source, the designer's judgment, customer evidence and your own hypothesis. Keep attribution out of blind reviews until the choice.
 
-Treat **Source summary** as a paraphrase of the linked account. Credit each speaker only for what they described. Remix supplies the heading, **Remix’s take** and the experiment under **Try**. If you propose a new application, distinguish it from both the account and the existing experiment.
+Each shared note says when it applies (**Use when**), what to do (**Do**), the reason (**Why**), any exception (**Skip if**), and what a real person or product did (**Example**), with a link (**Source**). Credit each person only for what the example says they did or said. The advice in the other fields is Remix’s wording, not a quote. An example that starts with “Imagine” is invented, so never present it as evidence. If you propose a new use, say that it is yours.
 
 ## Shape the idea together
 

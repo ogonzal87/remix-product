@@ -2,66 +2,104 @@
 
 These notes paraphrase published accounts. Timestamps refer to transcripts. We did not verify video playback.
 
-## Start with familiar parts and leave the distinctive decision open
+## Make the most important choice easy to change in a generated page
 
-**Source summary** Van Dijk described the customization that Framer sections still needed after assembly. He discussed a proposed generator that would choose sections and draft their style, words and imagery. The interview gives no measured time savings. [Jorn van Dijk · 22:20–24:00](https://www.dive.club/deep-dives/jorn-van-dijk)
+**Use when:** a tool or AI builds a page from standard sections.
 
-**Remix’s take** An assembled draft saves little work if changing its most important choice means rebuilding everything around it.
+**Do:** let it assemble the common parts. Make the one choice that sets the page apart, such as the main image, easy to change without rebuilding the rest.
 
-**Try** an assembled first pass with one choice that changes the whole result. Count what the designer must redo to make that change.
+**Why:** a quick first draft saves nothing if you have to redo it to make it yours.
 
-## Carry behavior through visual changes
+**Example:** Framer’s ready-made sections still needed a lot of customizing. Jorn van Dijk described an idea for a generator that would pick sections and draft the style, words and images. The interview gives no measured time savings.
 
-**Source summary** Schirano discussed the need for guidance on motion timing and contrast in a design system used by MagicPath. [Pietro Schirano · 46:27–48:00](https://www.dive.club/deep-dives/pietro-schirano)
+**Source:** [Jorn van Dijk · 22:20–24:00](https://www.dive.club/deep-dives/jorn-van-dijk)
 
-**Remix’s take** Two panels can look identical in a screenshot and behave differently when someone dismisses them.
+## Write rules for motion and contrast, not only for colors
 
-**Try** changing a theme while preserving the panel’s exit behavior and focus return. Check both by interrupting it. A static comparison misses changes to the way the product works.
+**Use when:** people or AI build screens from your design system.
 
-## Automate the repeatable adaptation
+**Do:** add rules for how fast things move, how much contrast text needs and what happens when a panel closes. After a restyle, use the component as well as looking at it.
 
-**Source summary** Evil Rabbit described how repeated resizing held up work at Vercel. Once the billboard grid settled, a tool adapted graphics to different placements. Designers took on the work of maintaining it. [Evil Rabbit · 26:52–30:00](https://www.dive.club/deep-dives/evil-rabbit)
+**Why:** two panels can look the same in a screenshot and behave differently.
 
-**Remix’s take** Once the layout is predictable, the cost of handling exceptions may determine whether automation pays off.
+**Example:** Pietro Schirano, talking about a design system used by the AI design tool MagicPath, said it needs guidance on motion timing and contrast. The rule about closing panels is our addition.
 
-**Try** the widest and narrowest formats first. If both retain the hierarchy, automate the middle. Track ongoing fixes. Frequent art direction at each size can erase the time saved.
+**Source:** [Pietro Schirano · 46:27–48:00](https://www.dive.club/deep-dives/pietro-schirano)
 
-## Expose the exception people keep needing
+## Automate resizing only after the layout is settled
 
-**Source summary** For smaller teams Hellmuth recommended a simple collection of numbers named by use. Recurring choices such as icon sizes could justify their own controls. Larger teams have different coordination costs. [Molly Hellmuth · 11:28–14:51](https://www.dive.club/deep-dives/molly-hellmuth)
+**Use when:** a team makes the same graphic in many sizes.
 
-**Remix’s take** The part people repeatedly change back is a good candidate for its own control.
+**Do:** design the widest and narrowest sizes by hand. If both work, let a tool make the sizes in between. Track how often someone has to fix its output.
 
-**Try** coupling several style changes and watching which one people repeatedly undo. Let them pin that part. One unusual request is weak evidence for a permanent control.
+**Why:** resizing by hand is slow, but automating an unsettled layout creates constant fixes.
 
-## Let comprehension decide how short to go
+**Skip if:** each size needs its own art direction.
 
-**Source summary** Dill first preferred a short Stripe headline because it scanned quickly. Her team pointed out that the broad label could leave readers guessing what Stripe offered. They chose a fuller sentence. Dill described a judgment call. [Katie Dill · 05:00–06:00](https://www.dive.club/deep-dives/katie-dill)
+**Example:** at Vercel, resizing slowed the team down. Once the billboard layout was settled, a tool adapted graphics to each placement. Designers then had to maintain the tool.
 
-**Remix’s take** A few extra words may save a visitor the effort of working out what the company sells.
+**Source:** [Evil Rabbit · 26:52–30:00](https://www.dive.club/deep-dives/evil-rabbit)
 
-**Try** two lengths with first-time visitors. After a glance, ask what they could actually do here. Your audience may understand the shorter version.
+## If people keep overriding a setting, make it an option
 
-## Try the content before choosing the component
+**Use when:** designers keep changing the same detail of a shared component.
 
-**Source summary** Mall starts workshops by asking people to put the actual content in a browser. With the words in place, the team can use its component library to try several ways of presenting the same information. [Dan Mall · Larry Swanson interview, plain text in a browser](https://ellessmedia.com/dpi/dan-mall/)
+**Do:** count which detail they change back most often. Give that one its own setting.
 
-**Remix’s take** Real content can reveal which differences between items people need to compare.
+**Why:** repeated overrides show that the default doesn’t fit real work.
 
-**Try** showing the same six campaign decisions as cards and as a table. Ask someone which campaign needs attention and why. Repeat with a long explanation. A layout that wins with six short labels may bury the one exception that matters.
+**Skip if:** only one person asked. That isn’t enough for a permanent option.
 
-## Share the behavior across platforms
+**Example:** Molly Hellmuth advises small teams to keep a simple set of sizes named by use, and to add a separate setting for choices that keep coming back, such as icon size. Large teams have different needs.
 
-**Source summary** Curtis describes a team that might rebuild a button to avoid importing a whole stylesheet. He explains how a shared design specification can support separate implementations. [Nathan Curtis · SpoolCast, the cost of importing one button](https://archive.uie.com/brainsparks/2015/09/09/nathan-curtis-building-scalable-design-systems-and-style-guides/)
+**Source:** [Molly Hellmuth · 11:28–14:51](https://www.dive.club/deep-dives/molly-hellmuth)
 
-**Remix’s take** Two platforms can share a promise about what happens after approval while using different controls.
+## Use a longer headline if the short one leaves people guessing
 
-**Try** giving web and mobile teams a common promise for approval. One press schedules the campaign once, and both views show the result. Let each team choose its control. Interrupt the connection on both devices. A common label can hide different retry behavior.
+**Use when:** you are choosing between a short, broad headline and a longer, specific one.
 
-## Build the part others cannot finish themselves
+**Do:** show each to new visitors for a few seconds. Ask what they could do here. Pick the shortest one they get right.
 
-**Source summary** Aravena saw families enlarging small homes after moving in. His team designed a structure that could accommodate the larger home and spent the initial budget on work families would struggle to do themselves. [Alejandro Aravena · Alain Elkann interview, the housing subsidy and the frame](https://www.alainelkanninterviews.com/alejandro-aravena/)
+**Why:** a few extra words cost less than a visitor who doesn’t know what you sell.
 
-**Remix’s take** A shared component should handle the parts that individual teams would find hardest to get right on their own.
+**Skip if:** your visitors already know the product.
 
-**Try** building focus management, keyboard dismissal and focus return into a shared dialog. Leave teams room to write the decision in their own words. Give a new team a real task. If they must write custom code for an accessible title, the system left them the wrong work.
+**Example:** Katie Dill first liked a short Stripe headline. The team pointed out that it didn’t say what Stripe does, so they used a full sentence. It was a judgment call, not a test result.
+
+**Source:** [Katie Dill · 05:00–06:00](https://www.dive.club/deep-dives/katie-dill)
+
+## Write the real content before choosing cards or a table
+
+**Use when:** you are deciding how to lay out information.
+
+**Do:** put the real words on a plain page first. Then try the same content as cards, a table and a list. Include one very long item.
+
+**Why:** the content shows what people need to compare. A layout that works with short labels can hide the item that matters.
+
+**Example:** Dan Mall starts workshops by asking people to put the actual content in a browser. Then the team tries different components with it.
+
+**Source:** [Dan Mall · Larry Swanson interview, plain text in a browser](https://ellessmedia.com/dpi/dan-mall/)
+
+## Agree on what a button does and let each platform build its own
+
+**Use when:** web and mobile teams need the same feature but can’t share code.
+
+**Do:** write down what must happen, such as “one tap schedules it once, and both apps show it”. Let each team build its own button. Test both with a bad connection.
+
+**Why:** people expect the same result on every device. The buttons themselves can look different.
+
+**Example:** Nathan Curtis describes a team that would rebuild a button to avoid loading a whole stylesheet. A shared written specification lets separate versions stay consistent.
+
+**Source:** [Nathan Curtis · SpoolCast, the cost of importing one button](https://archive.uie.com/brainsparks/2015/09/09/nathan-curtis-building-scalable-design-systems-and-style-guides/)
+
+## Put the hard parts in the shared component
+
+**Use when:** you are deciding what a design system component should handle.
+
+**Do:** build in what teams usually get wrong, such as keyboard support in a dialog. Leave the easy parts, such as the wording, to them.
+
+**Why:** teams can write their own text. Few will get accessibility right alone.
+
+**Example:** architect Alejandro Aravena saw families enlarge small homes after moving in. With a small budget, the team built the parts families would struggle to build and left room for them to add the rest. Using this for components is our idea.
+
+**Source:** [Alejandro Aravena · Alain Elkann interview, the housing subsidy and the frame](https://www.alainelkanninterviews.com/alejandro-aravena/)

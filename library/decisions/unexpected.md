@@ -2,58 +2,92 @@
 
 These notes paraphrase published accounts. Timestamps refer to transcripts. We did not verify video playback.
 
-## Break one of your own taste preferences
+## Try one version in a style you don’t like
 
-**Source summary** Allen liked spare monochrome graphics. While playing with Blender with his kids, he made a colorful monster skin with eyes and a tongue. His children preferred that version. [Andy Allen · 20:55](https://www.dive.club/deep-dives/andy-allen)
+**Use when:** all your options look like your usual style.
 
-**Remix’s take** A designer’s favorite visual style can narrow the options before anyone else gets a say.
+**Do:** make one version you would normally reject on taste. Keep the task the same. Show it to the people who will use it.
 
-**Try** one version you would normally reject on taste alone. Keep the task intact. Check whether the people who will use it prefer it and can still read it. One family’s preference may be different from your audience’s.
+**Why:** your taste removes options before anyone else sees them.
 
-## Keep the rough part that belongs to someone
+**Example:** Andy Allen likes simple black-and-white graphics. While playing in a 3D tool with their kids, Allen made a colorful monster skin with eyes and a tongue, and the kids preferred it. That is one family, so check with your own audience.
 
-**Source summary** One storytelling prototype layered stock images as children narrated. The characters felt lifeless. In a separate demonstration, a research team animated children’s own drawings. [Maheen Sohail · 09:26–12:59](https://www.dive.club/deep-dives/maheen-sohail)
+**Source:** [Andy Allen · 20:55](https://www.dive.club/deep-dives/andy-allen)
 
-**Remix’s take** A rough drawing may contain the exact detail that makes a child recognize the character as their own.
+## Keep a person’s own sketch when AI improves it
 
-**Try** bringing a sketch to life by changing only its behavior. Ask the creator which mark they recognize. If their contribution has disappeared, a more polished result may have cost them authorship.
+**Use when:** AI turns someone’s rough sketch or draft into something polished.
 
-## Take the obvious route to growth away
+**Do:** keep their lines and add only movement or sound. Ask them which part they recognize as theirs.
 
-**Source summary** Soleio imagined what Facebook would do if signups stopped. That put changes for existing members, including the Like button and a more unified News Feed, back into focus. [Soleio · 20:51](https://www.dive.club/deep-dives/soleio)
+**Why:** if their marks are gone, it stops being their work, even if it looks better.
 
-**Remix’s take** Removing signups from the brief can redirect the team toward unfinished work for existing customers.
+**Skip if:** they asked for a finished look and don’t mind losing the original.
 
-**Try** asking what would make tomorrow better for someone who already uses the product if nobody new could join. Check whether they finish something valuable. Activity alone can reward busywork.
+**Example:** one storytelling prototype used stock images while children talked, and the characters felt lifeless. In a separate demonstration, a research team animated the children’s own drawings.
 
-## Protect the unexpected follow-up
+**Source:** [Maheen Sohail · 09:26–12:59](https://www.dive.club/deep-dives/maheen-sohail)
 
-**Source summary** Segal described how a packed half-hour interview leaves little room for a surprising answer. He pilots the guide and sometimes divides topics across groups. [Noam Segal · 21:12](https://www.dive.club/deep-dives/noam-segal)
+## Ask what you would build if nobody new could sign up
 
-**Remix’s take** An interview plan leaves room for discovery only if the interviewer has time to pursue an unexpected answer.
+**Use when:** every idea on the list is about getting more new users.
 
-**Try** dropping a question whose answer would leave the design unchanged. Use the time to ask about the last exception. Keep key questions shared across groups if the comparison matters.
+**Do:** imagine sign-ups stopped today. List what would make tomorrow better for people who already use it. Check that they get something done, not only that they click more.
 
-## Separate the wild idea from the reason it won
+**Why:** it moves attention to problems current users still have.
 
-**Source summary** Madrick explored many modal designs and put working variants into one prototype. Of the three versions released, the conventional one converted best. It also had a larger button. [Andy Madrick · 01:00–02:00 and 08:39–11:00](https://www.dive.club/deep-dives/andy-madrick)
+**Example:** Soleio imagined this for Facebook. It brought the team back to work for existing members, including the Like button and a more unified News Feed.
 
-**Remix’s take** A larger button could explain a higher conversion rate even if the team set out to compare layouts.
+**Source:** [Soleio · 20:51](https://www.dive.club/deep-dives/soleio)
 
-**Try** broadly different approaches first. Once two seem promising, match copy and button size and vary motion alone. If the winner changes, rethink the original explanation.
+## Leave free time in interviews for surprising answers
 
-## Make removing a step a real option
+**Use when:** you are planning a user interview and have many questions.
 
-**Source summary** Adams describes a task where people paid to add bricks to stabilize a structure. Pointing out that removal was free made people more likely to consider taking a brick away. [Gabrielle Adams · Philonomist, the wobbly Lego structure](https://www.philonomist.com/en/interview/we-need-be-nudged-remove-things-our-life)
+**Do:** cut any question whose answer wouldn’t change the design. Use the time to follow surprises. Practice the interview once first.
 
-**Remix’s take** Removing a question helps only if answering it later costs less effort.
+**Why:** a packed half hour leaves no room to ask “why?” when something unexpected comes up.
 
-**Try** replacing a mandatory brand questionnaire with a draft people can correct. Compare time to a usable result, including repairs. If the missing questions force people to correct the same mistake on every draft, the work just moved.
+**Skip if:** you need to compare people. Then keep the main questions the same for everyone.
 
-## Trade sides before choosing a compromise
+**Example:** Noam Segal tests the interview guide first and sometimes splits topics across groups of people.
 
-**Source summary** Guidara describes restaurant colleagues defending each other’s positions during a disagreement. If neither case convinced them, they worked together to invent a third option. [Will Guidara · The Entrepreneur’s Studio, restaurant disagreements](https://www.auris.io/resources/entrepreneurs-studio/podcast/s03-e01-will-guidara/)
+**Source:** [Noam Segal · 21:12](https://www.dive.club/deep-dives/noam-segal)
 
-**Remix’s take** Defending the other person’s position may reveal a concern that neither proposed design addresses.
+## Change one thing at a time when testing designs
 
-**Try** having the person who wants one-click approval defend a detailed review, then swap. If the concern is unexpected edits, highlight only what changed since the last review. This shortcut depends on a reliable record of changes.
+**Use when:** you are comparing two or more designs in a live test.
+
+**Do:** start with very different ideas. Before the final test, make the text and button size the same so that only one thing differs.
+
+**Why:** if the winner also had a bigger button, you don’t know what made it win.
+
+**Example:** Andy Madrick tried many pop-up designs and released three. The most conventional one won, but it also had a larger button.
+
+**Source:** [Andy Madrick · 01:00–02:00 and 08:39–11:00](https://www.dive.club/deep-dives/andy-madrick)
+
+## Ask what you can remove before adding anything
+
+**Use when:** you are fixing a flow by adding a step, a field or a message.
+
+**Do:** list “remove something” as an option every time. Try the flow without the step and count the time people spend fixing mistakes later.
+
+**Why:** people tend to add and forget that removing is possible.
+
+**Skip if:** removing the step only moves the work to later, such as the same correction on every draft.
+
+**Example:** in a study Gabrielle Adams describes, adding bricks to steady a wobbly Lego structure cost money and removing them was free. Pointing that out made more people think of taking one away.
+
+**Source:** [Gabrielle Adams · Philonomist, the wobbly Lego structure](https://www.philonomist.com/en/interview/we-need-be-nudged-remove-things-our-life)
+
+## Argue for the other person’s idea before you compromise
+
+**Use when:** two people on a team disagree about a design.
+
+**Do:** have each one defend the other’s idea. If neither idea wins, design a third one together.
+
+**Why:** defending an idea shows you the worry behind it. A compromise often solves neither worry.
+
+**Example:** Will Guidara had restaurant colleagues defend each other’s side in a disagreement. If neither side convinced them, they invented a third option.
+
+**Source:** [Will Guidara · The Entrepreneur’s Studio, restaurant disagreements](https://www.auris.io/resources/entrepreneurs-studio/podcast/s03-e01-will-guidara/)
