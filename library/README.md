@@ -50,6 +50,10 @@ The suggestions in this table are Remix’s interpretations. Follow a name to re
 | Branding | Check who gets credit for a memorable campaign. [Paula Scher](decisions/character.md#check-who-gets-credit-for-a-memorable-campaign) | Find an identity in a familiar practice. [Michael Bierut](decisions/character.md#find-an-identity-in-a-familiar-practice) |
 | Industrial design | Let people change the movement and keep the result. [Vivek Gohil and Chris Kujawski](decisions/feel.md#let-people-change-the-movement-and-keep-the-result) | Separate the first skill from the next one. [Ryan McFarland](decisions/first-test.md#separate-the-first-skill-from-the-next-one) |
 
+## Prototype mistakes
+
+[What not to do when prototyping](prototype-mistakes.md) lists visual habits that make an interface look generated, with what to do instead. `remix-product` reads it before styling a prototype. It comes from one article and is not counted among the notes above.
+
 ## Reuse the notes
 
 The original summaries and experiments are available under [CC BY 4.0](../LICENSES/CC-BY-4.0.txt). Follow the source links for the creators’ own accounts. See [attribution and exclusions](../NOTICE.md).

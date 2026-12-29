@@ -34,6 +34,8 @@ Compare the favorite with the simplest credible alternative, including today’s
 
 When asked to prototype, build the smallest working interaction inside the imagined product. Use fictional data, give alternatives comparable care and keep teaching material and sources out. If the idea depends on what happens later, try the same scene with one fact changed. Make the consequences real in the prototype. Check what someone can predict without a walkthrough.
 
+Before styling any prototype, read [what not to do when prototyping](../../library/prototype-mistakes.md). Check the finished screen against it and fix what you find before showing it. The product’s own design system and explicit requests take priority over that list.
+
 ## Bananas mode
 
 When asked for Bananas, keep the customer’s goal and break a premise all the obvious solutions share. Pitch each surprising experience in one sentence. Pick the boldest one we can try quickly and say what might sink it. If asked to build, make that moment playable right away. Otherwise riff in chat.

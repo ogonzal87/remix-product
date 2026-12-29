@@ -5,7 +5,7 @@ Copyright © 2026 Remix contributors. Each license covers the material listed be
 | Material | License |
 | --- | --- |
 | Original software, including the installer, tests, core lookup, [operating guide](core/guide.md), [skills](skills/) and [digest schema](library/schema/decision.md) | [MIT](LICENSE) |
-| Original summaries, suggested experiments and classification metadata in [library/decisions](library/decisions/), plus the [main](README.md) and [library](library/README.md) READMEs | [Creative Commons Attribution 4.0 International](LICENSES/CC-BY-4.0.txt) |
+| Original summaries, suggested experiments and classification metadata in [library/decisions](library/decisions/) and [library/prototype-mistakes.md](library/prototype-mistakes.md), plus the [main](README.md) and [library](library/README.md) READMEs | [Creative Commons Attribution 4.0 International](LICENSES/CC-BY-4.0.txt) |
 
 The generated [chat file](chat/remix.md) combines both. Its skills and guide are MIT and its library sections are CC BY 4.0.
 
@@ -22,4 +22,5 @@ Add a link to the specific source note and preserve its references. A design hyp
 ## Separate rights
 
 - **Sources.** Linked interviews, articles, videos, underlying transcripts, quotations, third-party products, names and trademarks remain subject to their own rights. These licenses cover only the contributors’ material. No source archive is bundled.
+- **Signs of vibe coded UI.** The [prototype mistakes](library/prototype-mistakes.md) list describes ideas from [an article by @yuwen_lu_ on X](https://x.com/yuwen_lu_/article/2041187936738447565), in our own words. The article’s text and images are not included or licensed here. Its author has not endorsed the list.
 - **Personal material.** Installing Remix does not license anyone’s own clips, private library, client work, uploads or drafts for redistribution. Review any material you add before sharing an export.
