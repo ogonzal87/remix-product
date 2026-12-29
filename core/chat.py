@@ -33,6 +33,7 @@ def build():
     parts.append(section(ws.ROOT / "core/guide.md", "Evidence guide"))
     parts.append(section(ws.ROOT / "library/schema/decision.md", "Digest format"))
     parts += [section(path, "Library: " + path.stem) for path in sorted(ws.SHARED.glob("*.md"))]
+    parts.append(section(ws.ROOT / "library/prototype-mistakes.md", "Library: what not to do when prototyping"))
     return "\n".join(parts)
 
 
