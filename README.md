@@ -18,7 +18,7 @@ Remix is two skills and a library of notes. A skill is a plain text file of inst
 2. **Bring a problem.** Type “Use remix-product” and describe who is stuck and what they do today.
 3. **Get three ideas.** Remix restates the problem as three possible explanations. It looks through the library, borrows from fields far from your problem and shows each idea as a short scene. It recommends one, names the trade-off and asks you one question.
 4. **Riff.** Answer the question, push back or change a constraint. Ask “Where did the second idea come from?” to see the source and how it was adapted. Say “We chose this one. Design the first five minutes” to narrow down.
-5. **Add your own notes.** Give `remix-distill` an interview or article you saved. It extracts the decisions worth reusing and saves them to a private library on your computer. Remix draws on your notes and the shared ones from then on.
+5. **Add your own notes.** Give `remix-distill` an interview or article you saved. It lists the decisions worth reusing, you pick the ones you want, and it saves those to a private library on your computer. Remix draws on your notes and the shared ones from then on.
 
 ## Set up
 
@@ -118,7 +118,7 @@ This is for maintainers. Ask Distill to publish, from a git clone of this reposi
 
 > Use remix-distill. Read the attached clip and publish the product design decisions to the shared library.
 
-Distill writes each decision in the shared format, updates the index, rebuilds the chat file, runs the tests and opens a pull request. Nothing reaches the main branch until you merge it. If a decision belongs to Remix Brand or Remix Design Systems, Distill says so and continues there when you have a clone of it.
+Distill first lists the notes in the chat, numbered, and waits for you to pick. It writes only your picks in the shared format, updates the index, rebuilds the chat file, runs the tests and opens a pull request. Nothing reaches the main branch until you merge it. If a decision belongs to Remix Brand or Remix Design Systems, Distill says so and continues there when you have a clone of it.
 
 ## Where things live
 
